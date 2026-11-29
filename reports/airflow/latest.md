@@ -1,20 +1,19 @@
-# Salar Cafe daily health report — 2026-11-28
+# Salar Cafe daily health report — 2026-11-29
 
-- Catalog URLs: **3266** (snapshot 2026-11-28T10:33:18+00:00)
-- Checked today: **125** (rotating batch 17/28)
-- HTTP 200: **123**; other/no response: **2**
-- Pages with one or more flags: **2**
+- Catalog URLs: **3266** (snapshot 2026-11-29T10:32:56+00:00)
+- Checked today: **125** (rotating batch 18/28)
+- HTTP 200: **125**; other/no response: **0**
+- Pages with one or more flags: **0**
 - WordPress public pages/posts: **2525 / 529**
 - GA4: **not_configured**
 
 ## Issue counts
 
-- request_failure: 2
+No issues detected in sampled pages.
 
 ## Flagged pages (first 40)
 
-- HTTP unknown | https://onlineinternetcafe.com/pitch-class-set-calculator/ | request_failure
-- HTTP unknown | https://onlineinternetcafe.com/pitch-speed-calculator/ | request_failure
+No flagged pages in this batch.
 
 ## Coverage and interpretation
 
