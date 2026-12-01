@@ -1,7 +1,7 @@
-# Salar Cafe daily health report — 2026-11-30
+# Salar Cafe daily health report — 2026-12-01
 
-- Catalog URLs: **3266** (snapshot 2026-11-30T11:45:00+00:00)
-- Checked today: **125** (rotating batch 19/28)
+- Catalog URLs: **3266** (snapshot 2026-12-01T19:27:21+00:00)
+- Checked today: **125** (rotating batch 20/28)
 - HTTP 200: **125**; other/no response: **0**
 - Pages with one or more flags: **0**
 - WordPress public pages/posts: **2525 / 529**
