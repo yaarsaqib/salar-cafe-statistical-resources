@@ -1,20 +1,19 @@
-# Salar Cafe daily health report — 2026-12-03
+# Salar Cafe daily health report — 2026-12-04
 
-- Catalog URLs: **3266** (snapshot 2026-12-03T00:37:01+00:00)
-- Checked today: **125** (rotating batch 22/28)
+- Catalog URLs: **3266** (snapshot 2026-12-04T03:16:40+00:00)
+- Checked today: **125** (rotating batch 23/28)
 - HTTP 200: **125**; other/no response: **0**
-- Pages with one or more flags: **2**
+- Pages with one or more flags: **1**
 - WordPress public pages/posts: **2525 / 529**
 - GA4: **not_configured**
 
 ## Issue counts
 
-- missing_meta_description: 2
+- missing_meta_description: 1
 
 ## Flagged pages (first 40)
 
-- HTTP 200 | https://onlineinternetcafe.com/staff-statement-markaz-06-admin/ | missing_meta_description
-- HTTP 200 | https://onlineinternetcafe.com/staff-statement-markaz-06/ | missing_meta_description
+- HTTP 200 | https://onlineinternetcafe.com/statistical-calculator-accuracy-benchmark/ | missing_meta_description
 
 ## Coverage and interpretation
 
