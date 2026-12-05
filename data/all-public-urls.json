@@ -1,7 +1,7 @@
 {
   "website": "https://onlineinternetcafe.com",
-  "generated_utc": "2026-12-04T03:16:40+00:00",
-  "url_count": 3268,
+  "generated_utc": "2026-12-05T10:50:41+00:00",
+  "url_count": 3167,
   "sitemaps_read": [
     "https://onlineinternetcafe.com/calculator-sitemap.xml",
     "https://onlineinternetcafe.com/category-sitemap.xml",
@@ -841,12 +841,6 @@
       "last_modified": "2026-07-26T11:36:05+00:00"
     },
     {
-      "title": "Cochran C Test",
-      "url": "https://onlineinternetcafe.com/cochran-c-test/",
-      "category": "Assumptions, diagnostics and transformations",
-      "last_modified": "2026-06-20T14:43:48+00:00"
-    },
-    {
       "title": "Cochran C Test 2",
       "url": "https://onlineinternetcafe.com/cochran-c-test-2/",
       "category": "Assumptions, diagnostics and transformations",
@@ -1375,12 +1369,6 @@
       "last_modified": "2026-07-26T11:41:19+00:00"
     },
     {
-      "title": "Kendall’s Tau B 2",
-      "url": "https://onlineinternetcafe.com/kendalls-tau-b-2/",
-      "category": "Correlation and association",
-      "last_modified": "2026-07-26T11:41:19+00:00"
-    },
-    {
       "title": "Kendall’s Tau C",
       "url": "https://onlineinternetcafe.com/kendalls-tau-c/",
       "category": "Correlation and association",
@@ -1413,12 +1401,6 @@
     {
       "title": "Point Biserial Correlation",
       "url": "https://onlineinternetcafe.com/point-biserial-correlation/",
-      "category": "Correlation and association",
-      "last_modified": "2026-07-26T11:41:19+00:00"
-    },
-    {
-      "title": "Point Biserial Correlation 2",
-      "url": "https://onlineinternetcafe.com/point-biserial-correlation-2/",
       "category": "Correlation and association",
       "last_modified": "2026-07-26T11:41:19+00:00"
     },
@@ -1499,12 +1481,6 @@
       "url": "https://onlineinternetcafe.com/12-tone-matrix-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:24:52+00:00"
-    },
-    {
-      "title": "12 Tone Matrix Calculator 3",
-      "url": "https://onlineinternetcafe.com/12-tone-matrix-calculator-3/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-31T20:30:42+00:00"
     },
     {
       "title": "2 Stone Calculator",
@@ -1625,12 +1601,6 @@
       "url": "https://onlineinternetcafe.com/acceleration-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:27:08+00:00"
-    },
-    {
-      "title": "Acceleration Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/acceleration-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Accent Wall Calculator",
@@ -1963,22 +1933,10 @@
       "last_modified": "2026-10-09T18:27:10+00:00"
     },
     {
-      "title": "Aspect Ratio Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/aspect-ratio-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Asphalt Calculator",
       "url": "https://onlineinternetcafe.com/asphalt-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:26:44+00:00"
-    },
-    {
-      "title": "Asphalt Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/asphalt-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Atbash Cipher Calculator",
@@ -2047,12 +2005,6 @@
       "last_modified": "2026-10-09T18:27:13+00:00"
     },
     {
-      "title": "Average Atomic Mass Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/average-atomic-mass-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Average Inventory Calculator",
       "url": "https://onlineinternetcafe.com/practical-calculators/average-inventory-calculator/",
       "category": "General calculators and solvers",
@@ -2099,12 +2051,6 @@
       "url": "https://onlineinternetcafe.com/bakers-percentage-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:07:40+00:00"
-    },
-    {
-      "title": "Bakers Percentage Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/bakers-percentage-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Baking Pan Volume Calculator",
@@ -2257,12 +2203,6 @@
       "last_modified": "2026-10-09T21:38:59+00:00"
     },
     {
-      "title": "Beer Lambert Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/beer-lambert-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Beneish M Score Calculator",
       "url": "https://onlineinternetcafe.com/beneish-m-score-calculator/",
       "category": "General calculators and solvers",
@@ -2371,12 +2311,6 @@
       "last_modified": "2026-10-09T18:26:45+00:00"
     },
     {
-      "title": "Board Foot Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/board-foot-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
-    },
-    {
       "title": "Body Fat Calculator",
       "url": "https://onlineinternetcafe.com/body-fat-calculator/",
       "category": "General calculators and solvers",
@@ -2411,12 +2345,6 @@
       "url": "https://onlineinternetcafe.com/boiling-point-elevation-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:39:06+00:00"
-    },
-    {
-      "title": "Boiling Point Elevation Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/boiling-point-elevation-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Bond Convexity Calculator",
@@ -2479,12 +2407,6 @@
       "last_modified": "2026-10-09T21:39:09+00:00"
     },
     {
-      "title": "Boyles Law Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/boyles-law-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Bra Size Calculator",
       "url": "https://onlineinternetcafe.com/bra-size-calculator/",
       "category": "General calculators and solvers",
@@ -2519,12 +2441,6 @@
       "url": "https://onlineinternetcafe.com/brick-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:27:52+00:00"
-    },
-    {
-      "title": "Brick Calculator",
-      "url": "https://onlineinternetcafe.com/web-calculators/brick-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:31:04+00:00"
     },
     {
       "title": "Bridge Loan Calculator",
@@ -2695,12 +2611,6 @@
       "last_modified": "2026-10-09T18:26:09+00:00"
     },
     {
-      "title": "Candle Wax Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/candle-wax-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
-    },
-    {
       "title": "Cantilever Deflection Calculator",
       "url": "https://onlineinternetcafe.com/cantilever-deflection-calculator/",
       "category": "General calculators and solvers",
@@ -2711,12 +2621,6 @@
       "url": "https://onlineinternetcafe.com/capacitive-reactance-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:39:17+00:00"
-    },
-    {
-      "title": "Capacitive Reactance Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/capacitive-reactance-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
     },
     {
       "title": "Capacitor Discharge Calculator",
@@ -2783,12 +2687,6 @@
       "url": "https://onlineinternetcafe.com/carpet-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:27:52+00:00"
-    },
-    {
-      "title": "Carpet Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/carpet-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Cash Conversion Cycle Calculator",
@@ -2867,12 +2765,6 @@
       "url": "https://onlineinternetcafe.com/centripetal-force-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:39:24+00:00"
-    },
-    {
-      "title": "Centripetal Force Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/centripetal-force-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
     },
     {
       "title": "Cfu Plating Calculator",
@@ -2957,12 +2849,6 @@
       "url": "https://onlineinternetcafe.com/cinder-block-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:26:10+00:00"
-    },
-    {
-      "title": "Cinder Block Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/cinder-block-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
     },
     {
       "title": "Cipher Calculators",
@@ -3053,12 +2939,6 @@
       "url": "https://onlineinternetcafe.com/coast-fire-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:27:15+00:00"
-    },
-    {
-      "title": "Coast Fire Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/coast-fire-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Coax Cable Loss Calculator",
@@ -3181,12 +3061,6 @@
       "last_modified": "2026-10-09T18:27:17+00:00"
     },
     {
-      "title": "Compression Ratio Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/compression-ratio-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Concrete Column Material Calculator",
       "url": "https://onlineinternetcafe.com/concrete-column-material-calculator/",
       "category": "General calculators and solvers",
@@ -3239,12 +3113,6 @@
       "url": "https://onlineinternetcafe.com/conduit-fill-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:39:40+00:00"
-    },
-    {
-      "title": "Conduit Fill Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/conduit-fill-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Cone Volume Calculator",
@@ -3379,12 +3247,6 @@
       "last_modified": "2026-10-09T18:27:18+00:00"
     },
     {
-      "title": "Cpm Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/cpm-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Crawl Ratio Calculator",
       "url": "https://onlineinternetcafe.com/crawl-ratio-calculator/",
       "category": "General calculators and solvers",
@@ -3409,12 +3271,6 @@
       "last_modified": "2026-10-09T21:39:48+00:00"
     },
     {
-      "title": "Credit Utilization Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/credit-utilization-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Cribbage Score Calculator",
       "url": "https://onlineinternetcafe.com/cribbage-score-calculator/",
       "category": "General calculators and solvers",
@@ -3431,12 +3287,6 @@
       "url": "https://onlineinternetcafe.com/cross-stitch-fabric-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:26:47+00:00"
-    },
-    {
-      "title": "Cross Stitch Fabric Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/cross-stitch-fabric-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
     },
     {
       "title": "Crosswind Calculator",
@@ -3757,12 +3607,6 @@
       "last_modified": "2026-10-09T18:26:35+00:00"
     },
     {
-      "title": "Dilution Ratio Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/dilution-ratio-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
-    },
-    {
       "title": "Dimensional Weight Calculator",
       "url": "https://onlineinternetcafe.com/dimensional-weight-calculator/",
       "category": "General calculators and solvers",
@@ -3809,12 +3653,6 @@
       "url": "https://onlineinternetcafe.com/dividend-yield-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:40:09+00:00"
-    },
-    {
-      "title": "Dividend Yield Calculator",
-      "url": "https://onlineinternetcafe.com/web-calculators/dividend-yield-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:31:04+00:00"
     },
     {
       "title": "Dna Concentration Calculator",
@@ -4093,12 +3931,6 @@
       "last_modified": "2026-10-09T21:48:09+00:00"
     },
     {
-      "title": "Emergency Fund Calculator",
-      "url": "https://onlineinternetcafe.com/web-calculators/emergency-fund-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:31:04+00:00"
-    },
-    {
       "title": "Empirical Formula Calculator",
       "url": "https://onlineinternetcafe.com/specialized-calculators/empirical-formula-calculator/",
       "category": "General calculators and solvers",
@@ -4111,28 +3943,10 @@
       "last_modified": "2026-10-09T21:48:09+00:00"
     },
     {
-      "title": "Engine Displacement Calculator",
-      "url": "https://onlineinternetcafe.com/engine-displacement-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-10-09T21:48:10+00:00"
-    },
-    {
-      "title": "Engine Displacement Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/engine-displacement-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Enterprise Value Calculator",
       "url": "https://onlineinternetcafe.com/enterprise-value-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-08-01T04:15:41+00:00"
-    },
-    {
-      "title": "Enterprise Value Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/enterprise-value-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Entropy Change Calculator",
@@ -4309,12 +4123,6 @@
       "last_modified": "2026-10-09T18:26:36+00:00"
     },
     {
-      "title": "Exponential Growth Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/exponential-growth-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
-    },
-    {
       "title": "Exterior Paint Calculator",
       "url": "https://onlineinternetcafe.com/exterior-paint-calculator/",
       "category": "General calculators and solvers",
@@ -4397,12 +4205,6 @@
       "url": "https://onlineinternetcafe.com/fence-post-depth-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:26:37+00:00"
-    },
-    {
-      "title": "Fence Post Depth Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/fence-post-depth-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
     },
     {
       "title": "Fence Post Spacing Calculator",
@@ -4489,12 +4291,6 @@
       "last_modified": "2026-10-09T18:27:20+00:00"
     },
     {
-      "title": "Flooring Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/flooring-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Flow Rate Calculator",
       "url": "https://onlineinternetcafe.com/specialized-calculators/flow-rate-calculator/",
       "category": "General calculators and solvers",
@@ -4513,12 +4309,6 @@
       "last_modified": "2026-10-09T18:27:21+00:00"
     },
     {
-      "title": "Force Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/force-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Forex Pip Value Calculator",
       "url": "https://onlineinternetcafe.com/forex-pip-value-calculator/",
       "category": "General calculators and solvers",
@@ -4529,12 +4319,6 @@
       "url": "https://onlineinternetcafe.com/formal-charge-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:38:36+00:00"
-    },
-    {
-      "title": "Formal Charge Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/formal-charge-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Formula Rearrangement Calculator",
@@ -4609,12 +4393,6 @@
       "last_modified": "2026-10-09T21:48:34+00:00"
     },
     {
-      "title": "Freezing Point Depression Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/freezing-point-depression-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Freight Class Calculator",
       "url": "https://onlineinternetcafe.com/freight-class-calculator/",
       "category": "General calculators and solvers",
@@ -4643,12 +4421,6 @@
       "url": "https://onlineinternetcafe.com/friction-force-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:48:35+00:00"
-    },
-    {
-      "title": "Friction Force Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/friction-force-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Fuel Cost Calculator",
@@ -4751,12 +4523,6 @@
       "url": "https://onlineinternetcafe.com/gas-spring-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:26:18+00:00"
-    },
-    {
-      "title": "Gas Spring Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/gas-spring-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
     },
     {
       "title": "Gauss Jordan Calculator",
@@ -5029,12 +4795,6 @@
       "last_modified": "2026-10-09T18:28:53+00:00"
     },
     {
-      "title": "Heat Index Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/heat-index-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Heat Pump Cop Calculator",
       "url": "https://onlineinternetcafe.com/heat-pump-cop-calculator/",
       "category": "General calculators and solvers",
@@ -5293,12 +5053,6 @@
       "last_modified": "2026-10-09T18:26:19+00:00"
     },
     {
-      "title": "Impact Force Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/impact-force-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
-    },
-    {
       "title": "Impulse Momentum Calculator",
       "url": "https://onlineinternetcafe.com/impulse-momentum-calculator/",
       "category": "General calculators and solvers",
@@ -5329,12 +5083,6 @@
       "last_modified": "2026-10-08T16:25:46+00:00"
     },
     {
-      "title": "Inductive Reactance Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/inductive-reactance-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
-    },
-    {
       "title": "Inductor Energy Calculator",
       "url": "https://onlineinternetcafe.com/inductor-energy-calculator/",
       "category": "General calculators and solvers",
@@ -5363,12 +5111,6 @@
       "url": "https://onlineinternetcafe.com/insulation-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:27:22+00:00"
-    },
-    {
-      "title": "Insulation Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/insulation-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Insulation R Value Calculator",
@@ -5423,12 +5165,6 @@
       "url": "https://onlineinternetcafe.com/inventory-turnover-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-08T16:25:32+00:00"
-    },
-    {
-      "title": "Inventory Turnover Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/inventory-turnover-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Inverse Function Calculator",
@@ -5615,12 +5351,6 @@
       "url": "https://onlineinternetcafe.com/knitting-gauge-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:26:32+00:00"
-    },
-    {
-      "title": "Knitting Gauge Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/knitting-gauge-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
     },
     {
       "title": "Kva To Amps Calculator",
@@ -5827,12 +5557,6 @@
       "last_modified": "2026-10-09T21:49:07+00:00"
     },
     {
-      "title": "Limiting Reagent Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/limiting-reagent-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Linear Equation Calculator",
       "url": "https://onlineinternetcafe.com/web-calculators/linear-equation-calculator/",
       "category": "General calculators and solvers",
@@ -5887,12 +5611,6 @@
       "last_modified": "2026-10-09T21:38:39+00:00"
     },
     {
-      "title": "Loan Comparison Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/loan-comparison-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Long Division Calculator",
       "url": "https://onlineinternetcafe.com/long-division-calculator/",
       "category": "General calculators and solvers",
@@ -5923,12 +5641,6 @@
       "last_modified": "2026-10-09T21:49:09+00:00"
     },
     {
-      "title": "Mach Number Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/mach-number-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
-    },
-    {
       "title": "Macro Calculator",
       "url": "https://onlineinternetcafe.com/macro-calculator/",
       "category": "General calculators and solvers",
@@ -5951,12 +5663,6 @@
       "url": "https://onlineinternetcafe.com/map-scale-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-08-01T04:19:15+00:00"
-    },
-    {
-      "title": "Map Scale Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/map-scale-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Marathon Pace Calculator",
@@ -5999,12 +5705,6 @@
       "url": "https://onlineinternetcafe.com/markup-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:27:33+00:00"
-    },
-    {
-      "title": "Markup Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/markup-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Mash Efficiency Calculator",
@@ -6053,12 +5753,6 @@
       "url": "https://onlineinternetcafe.com/mean-absolute-deviation-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:27:34+00:00"
-    },
-    {
-      "title": "Mean Absolute Deviation Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/mean-absolute-deviation-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Mean Arterial Pressure Calculator",
@@ -6391,12 +6085,6 @@
       "last_modified": "2026-10-09T21:38:42+00:00"
     },
     {
-      "title": "Net Worth Calculator",
-      "url": "https://onlineinternetcafe.com/web-calculators/net-worth-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:31:04+00:00"
-    },
-    {
       "title": "Ngram Cipher Analysis Calculator",
       "url": "https://onlineinternetcafe.com/ngram-cipher-analysis-calculator/",
       "category": "General calculators and solvers",
@@ -6485,12 +6173,6 @@
       "url": "https://onlineinternetcafe.com/oee-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:25:48+00:00"
-    },
-    {
-      "title": "Oee Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/oee-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
     },
     {
       "title": "Ohms Law Calculator",
@@ -6587,12 +6269,6 @@
       "url": "https://onlineinternetcafe.com/osmotic-pressure-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:49:32+00:00"
-    },
-    {
-      "title": "Osmotic Pressure Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/osmotic-pressure-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Ottendorf Cipher Calculator",
@@ -6809,12 +6485,6 @@
       "url": "https://onlineinternetcafe.com/percent-yield-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:10:40+00:00"
-    },
-    {
-      "title": "Percent Yield Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/percent-yield-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Percentage Calculator",
@@ -7315,12 +6985,6 @@
       "last_modified": "2026-10-09T18:27:01+00:00"
     },
     {
-      "title": "Plywood Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/plywood-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Pmi Calculator",
       "url": "https://onlineinternetcafe.com/pmi-calculator/",
       "category": "General calculators and solvers",
@@ -7375,12 +7039,6 @@
       "last_modified": "2026-10-09T18:26:52+00:00"
     },
     {
-      "title": "Polynomial Long Division Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/polynomial-long-division-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
-    },
-    {
       "title": "Polynomial Zeros Calculator",
       "url": "https://onlineinternetcafe.com/polynomial-zeros-calculator/",
       "category": "General calculators and solvers",
@@ -7391,12 +7049,6 @@
       "url": "https://onlineinternetcafe.com/pond-liner-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:26:39+00:00"
-    },
-    {
-      "title": "Pond Liner Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/pond-liner-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
     },
     {
       "title": "Pool Calcium Dose Calculator",
@@ -7451,12 +7103,6 @@
       "url": "https://onlineinternetcafe.com/pool-volume-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:27:37+00:00"
-    },
-    {
-      "title": "Pool Volume Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/pool-volume-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Pool Water Loss Calculator",
@@ -7573,12 +7219,6 @@
       "last_modified": "2026-10-09T18:27:02+00:00"
     },
     {
-      "title": "Pressure Altitude Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/pressure-altitude-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Pressure Calculator",
       "url": "https://onlineinternetcafe.com/specialized-calculators/pressure-calculator/",
       "category": "General calculators and solvers",
@@ -7676,12 +7316,6 @@
     },
     {
       "title": "Projectile Motion Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/projectile-motion-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
-    },
-    {
-      "title": "Projectile Motion Calculator",
       "url": "https://onlineinternetcafe.com/projectile-motion-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:26:15+00:00"
@@ -7697,12 +7331,6 @@
       "url": "https://onlineinternetcafe.com/propane-orifice-size-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:25:52+00:00"
-    },
-    {
-      "title": "Propeller Slip Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/propeller-slip-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
     },
     {
       "title": "Propeller Slip Calculator",
@@ -7963,12 +7591,6 @@
       "last_modified": "2026-10-09T21:49:50+00:00"
     },
     {
-      "title": "Reading Time Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/reading-time-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Realtor Commission Calculator",
       "url": "https://onlineinternetcafe.com/realtor-commission-calculator/",
       "category": "General calculators and solvers",
@@ -8000,12 +7622,6 @@
     },
     {
       "title": "Recessed Lighting Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/recessed-lighting-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
-    },
-    {
-      "title": "Recessed Lighting Calculator",
       "url": "https://onlineinternetcafe.com/recessed-lighting-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:26:15+00:00"
@@ -8015,12 +7631,6 @@
       "url": "https://onlineinternetcafe.com/recipe-scaling-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:49:53+00:00"
-    },
-    {
-      "title": "Recipe Scaling Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/recipe-scaling-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Recreational Vehicle Loan Calculator",
@@ -8131,12 +7741,6 @@
       "last_modified": "2026-10-09T18:27:41+00:00"
     },
     {
-      "title": "Retained Earnings Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/retained-earnings-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Retaining Wall Block Calculator",
       "url": "https://onlineinternetcafe.com/retaining-wall-block-calculator/",
       "category": "General calculators and solvers",
@@ -8207,12 +7811,6 @@
       "url": "https://onlineinternetcafe.com/reynolds-number-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:50:02+00:00"
-    },
-    {
-      "title": "Reynolds Number Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/reynolds-number-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Rice Water Ratio Calculator",
@@ -8467,12 +8065,6 @@
       "last_modified": "2026-10-09T18:28:37+00:00"
     },
     {
-      "title": "Rule Of 72 Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/rule-of-72-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Running Key Cipher Calculator",
       "url": "https://onlineinternetcafe.com/running-key-cipher-calculator/",
       "category": "General calculators and solvers",
@@ -8489,12 +8081,6 @@
       "url": "https://onlineinternetcafe.com/running-pace-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:50:15+00:00"
-    },
-    {
-      "title": "Running Record Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/running-record-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
     },
     {
       "title": "Running Record Calculator",
@@ -8827,12 +8413,6 @@
       "last_modified": "2026-10-09T18:27:42+00:00"
     },
     {
-      "title": "Siding Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/siding-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
       "title": "Sigma Calculator",
       "url": "https://onlineinternetcafe.com/sigma-calculator/",
       "category": "General calculators and solvers",
@@ -8921,12 +8501,6 @@
       "url": "https://onlineinternetcafe.com/snells-law-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:50:38+00:00"
-    },
-    {
-      "title": "Snells Law Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/snells-law-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Snells Law Calculator 2",
@@ -9085,12 +8659,6 @@
       "last_modified": "2026-10-09T21:50:52+00:00"
     },
     {
-      "title": "Solubility Product Calculator 2",
-      "url": "https://onlineinternetcafe.com/solubility-product-calculator-2/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-31T20:25:11+00:00"
-    },
-    {
       "title": "Solution Molality Calculator",
       "url": "https://onlineinternetcafe.com/solution-molality-calculator/",
       "category": "General calculators and solvers",
@@ -9125,12 +8693,6 @@
       "url": "https://onlineinternetcafe.com/sound-distance-level-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:50:55+00:00"
-    },
-    {
-      "title": "Sound Distance Level Calculator 2",
-      "url": "https://onlineinternetcafe.com/sound-distance-level-calculator-2/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-31T20:25:06+00:00"
     },
     {
       "title": "Sound Intensity Level Calculator",
@@ -9197,12 +8759,6 @@
       "url": "https://onlineinternetcafe.com/specific-heat-energy-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:51:01+00:00"
-    },
-    {
-      "title": "Specific Heat Energy Calculator 2",
-      "url": "https://onlineinternetcafe.com/specific-heat-energy-calculator-2/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-31T20:17:16+00:00"
     },
     {
       "title": "Speech Time Calculator",
@@ -9323,12 +8879,6 @@
       "url": "https://onlineinternetcafe.com/step-length-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:51:04+00:00"
-    },
-    {
-      "title": "Steps To Miles Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/steps-to-miles-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Steps To Miles Calculator",
@@ -9584,12 +9134,6 @@
     },
     {
       "title": "Thermal Expansion Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/thermal-expansion-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
-    },
-    {
-      "title": "Thermal Expansion Calculator",
       "url": "https://onlineinternetcafe.com/thermal-expansion-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:51:07+00:00"
@@ -9611,12 +9155,6 @@
       "url": "https://onlineinternetcafe.com/thin-lens-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:51:07+00:00"
-    },
-    {
-      "title": "Three Phase Power Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/three-phase-power-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
     },
     {
       "title": "Three Phase Power Calculator",
@@ -9761,12 +9299,6 @@
       "url": "https://onlineinternetcafe.com/transformer-kva-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T21:51:08+00:00"
-    },
-    {
-      "title": "Transformer Turns Ratio Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/transformer-turns-ratio-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
     },
     {
       "title": "Transformer Turns Ratio Calculator",
@@ -10183,12 +9715,6 @@
       "last_modified": "2026-10-09T18:27:48+00:00"
     },
     {
-      "title": "Wacc Calculator",
-      "url": "https://onlineinternetcafe.com/web-calculators/wacc-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:31:04+00:00"
-    },
-    {
       "title": "Wainscoting Calculator",
       "url": "https://onlineinternetcafe.com/practical-calculators/wainscoting-calculator/",
       "category": "General calculators and solvers",
@@ -10232,21 +9758,9 @@
     },
     {
       "title": "Wall Stud Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/wall-stud-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
-    },
-    {
-      "title": "Wall Stud Calculator",
       "url": "https://onlineinternetcafe.com/wall-stud-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:26:43+00:00"
-    },
-    {
-      "title": "Wallpaper Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/wallpaper-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Wallpaper Calculator",
@@ -10285,18 +9799,6 @@
       "last_modified": "2026-10-09T21:38:50+00:00"
     },
     {
-      "title": "Water Intake Calculator",
-      "url": "https://onlineinternetcafe.com/web-calculators/water-intake-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:31:04+00:00"
-    },
-    {
-      "title": "Water Potential Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/water-potential-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
-    },
-    {
       "title": "Water Potential Calculator",
       "url": "https://onlineinternetcafe.com/water-potential-calculator/",
       "category": "General calculators and solvers",
@@ -10307,12 +9809,6 @@
       "url": "https://onlineinternetcafe.com/water-softener-size-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:26:05+00:00"
-    },
-    {
-      "title": "Watts To Amps Calculator",
-      "url": "https://onlineinternetcafe.com/practical-calculators/watts-to-amps-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:29:07+00:00"
     },
     {
       "title": "Watts To Amps Calculator",
@@ -10409,12 +9905,6 @@
       "url": "https://onlineinternetcafe.com/wheel-backspacing-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-10-09T18:12:58+00:00"
-    },
-    {
-      "title": "Wheel Offset Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/wheel-offset-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
     },
     {
       "title": "Wheel Offset Calculator",
@@ -10521,12 +10011,6 @@
     {
       "title": "Words Per Minute Calculator",
       "url": "https://onlineinternetcafe.com/specialized-calculators/words-per-minute-calculator/",
-      "category": "General calculators and solvers",
-      "last_modified": "2026-07-22T15:27:32+00:00"
-    },
-    {
-      "title": "Working Capital Calculator",
-      "url": "https://onlineinternetcafe.com/specialized-calculators/working-capital-calculator/",
       "category": "General calculators and solvers",
       "last_modified": "2026-07-22T15:27:32+00:00"
     },
@@ -17329,12 +16813,6 @@
       "last_modified": "2026-08-03T08:01:36+00:00"
     },
     {
-      "title": "Confidence Interval Calculator",
-      "url": "https://onlineinternetcafe.com/statistical-calculators/confidence-interval-calculator/",
-      "category": "Statistical calculators",
-      "last_modified": "2026-08-03T08:01:36+00:00"
-    },
-    {
       "title": "Conover Post Hoc Test Calculator",
       "url": "https://onlineinternetcafe.com/statistical-calculators/conover-post-hoc-test-calculator/",
       "category": "Statistical calculators",
@@ -17947,12 +17425,6 @@
       "last_modified": "2026-08-03T08:01:36+00:00"
     },
     {
-      "title": "Mean Calculator",
-      "url": "https://onlineinternetcafe.com/statistical-calculators/mean-calculator/",
-      "category": "Statistical calculators",
-      "last_modified": "2026-08-03T08:01:36+00:00"
-    },
-    {
       "title": "Mean Median Mode Calculator",
       "url": "https://onlineinternetcafe.com/statistical-calculators/mean-median-mode-calculator/",
       "category": "Statistical calculators",
@@ -18115,12 +17587,6 @@
       "last_modified": "2026-08-03T08:01:36+00:00"
     },
     {
-      "title": "P Value Calculator",
-      "url": "https://onlineinternetcafe.com/statistical-calculators/p-value-calculator/",
-      "category": "Statistical calculators",
-      "last_modified": "2026-08-03T08:01:36+00:00"
-    },
-    {
       "title": "Page Trend Test Calculator",
       "url": "https://onlineinternetcafe.com/statistical-calculators/page-trend-test-calculator/",
       "category": "Statistical calculators",
@@ -18279,12 +17745,6 @@
     {
       "title": "Prevalence Calculator",
       "url": "https://onlineinternetcafe.com/statistical-calculators/prevalence-calculator/",
-      "category": "Statistical calculators",
-      "last_modified": "2026-08-03T08:01:36+00:00"
-    },
-    {
-      "title": "Probability Calculator",
-      "url": "https://onlineinternetcafe.com/statistical-calculators/probability-calculator/",
       "category": "Statistical calculators",
       "last_modified": "2026-08-03T08:01:36+00:00"
     },
@@ -18541,12 +18001,6 @@
       "last_modified": "2026-08-03T08:01:36+00:00"
     },
     {
-      "title": "Standard Error Calculator",
-      "url": "https://onlineinternetcafe.com/statistical-calculators/standard-error-calculator/",
-      "category": "Statistical calculators",
-      "last_modified": "2026-08-03T08:01:36+00:00"
-    },
-    {
       "title": "Standard Error Measurement Calculator",
       "url": "https://onlineinternetcafe.com/statistical-calculators/standard-error-measurement-calculator/",
       "category": "Statistical calculators",
@@ -18799,12 +18253,6 @@
       "last_modified": "2026-08-03T08:01:36+00:00"
     },
     {
-      "title": "Z Score Calculator",
-      "url": "https://onlineinternetcafe.com/statistical-calculators/z-score-calculator/",
-      "category": "Statistical calculators",
-      "last_modified": "2026-08-03T08:01:36+00:00"
-    },
-    {
       "title": "Z Test Statistic Calculator",
       "url": "https://onlineinternetcafe.com/statistical-calculators/z-test-statistic-calculator/",
       "category": "Statistical calculators",
@@ -18893,12 +18341,6 @@
       "url": "https://onlineinternetcafe.com/calculadoras-mx/calculadora-de-media-mediana-y-moda/",
       "category": "Statistical foundations and probability",
       "last_modified": "2026-07-22T15:28:32+00:00"
-    },
-    {
-      "title": "Central Limit Theorem",
-      "url": "https://onlineinternetcafe.com/central-limit-theorem/",
-      "category": "Statistical foundations and probability",
-      "last_modified": "2026-07-26T11:19:01+00:00"
     },
     {
       "title": "Central Limit Theorem 2",
@@ -19153,12 +18595,6 @@
       "last_modified": "2026-09-05T07:26:24+00:00"
     },
     {
-      "title": "Normal Distribution",
-      "url": "https://onlineinternetcafe.com/normal-distribution/",
-      "category": "Statistical foundations and probability",
-      "last_modified": "2026-07-26T11:21:02+00:00"
-    },
-    {
       "title": "Normal Distribution 2",
       "url": "https://onlineinternetcafe.com/normal-distribution-2/",
       "category": "Statistical foundations and probability",
@@ -19381,12 +18817,6 @@
       "last_modified": "2026-09-18T14:31:56+00:00"
     },
     {
-      "title": "Confidence Interval",
-      "url": "https://onlineinternetcafe.com/confidence-interval/",
-      "category": "T tests, Z tests and statistical inference",
-      "last_modified": "2026-07-26T11:19:01+00:00"
-    },
-    {
       "title": "Confidence Interval 2",
       "url": "https://onlineinternetcafe.com/confidence-interval-2/",
       "category": "T tests, Z tests and statistical inference",
@@ -19423,22 +18853,10 @@
       "last_modified": "2026-08-14T13:03:59+00:00"
     },
     {
-      "title": "One Proportion Z Test",
-      "url": "https://onlineinternetcafe.com/one-proportion-z-test/",
-      "category": "T tests, Z tests and statistical inference",
-      "last_modified": "2026-06-22T05:13:32+00:00"
-    },
-    {
       "title": "One Proportion Z Test 2",
       "url": "https://onlineinternetcafe.com/one-proportion-z-test-2/",
       "category": "T tests, Z tests and statistical inference",
       "last_modified": "2026-08-14T13:05:45+00:00"
-    },
-    {
-      "title": "One Proportion Z Test 3",
-      "url": "https://onlineinternetcafe.com/one-proportion-z-test-3/",
-      "category": "T tests, Z tests and statistical inference",
-      "last_modified": "2026-07-26T11:19:00+00:00"
     },
     {
       "title": "One Sample T Interval 2",
@@ -19447,34 +18865,16 @@
       "last_modified": "2026-08-14T13:04:33+00:00"
     },
     {
-      "title": "One Sample T Test",
-      "url": "https://onlineinternetcafe.com/one-sample-t-test/",
-      "category": "T tests, Z tests and statistical inference",
-      "last_modified": "2026-06-24T12:34:40+00:00"
-    },
-    {
       "title": "One Sample T Test 2",
       "url": "https://onlineinternetcafe.com/one-sample-t-test-2/",
       "category": "T tests, Z tests and statistical inference",
       "last_modified": "2026-08-14T13:07:14+00:00"
     },
     {
-      "title": "One Sample Z Test",
-      "url": "https://onlineinternetcafe.com/one-sample-z-test/",
-      "category": "T tests, Z tests and statistical inference",
-      "last_modified": "2026-06-22T05:15:00+00:00"
-    },
-    {
       "title": "One Sample Z Test 2",
       "url": "https://onlineinternetcafe.com/one-sample-z-test-2/",
       "category": "T tests, Z tests and statistical inference",
       "last_modified": "2026-07-26T11:19:00+00:00"
-    },
-    {
-      "title": "One Tailed T Test",
-      "url": "https://onlineinternetcafe.com/one-tailed-t-test/",
-      "category": "T tests, Z tests and statistical inference",
-      "last_modified": "2026-07-07T15:37:32+00:00"
     },
     {
       "title": "One Tailed T Test 2",
@@ -19571,12 +18971,6 @@
       "url": "https://onlineinternetcafe.com/two-proportion-z-interval-2/",
       "category": "T tests, Z tests and statistical inference",
       "last_modified": "2026-08-14T13:04:32+00:00"
-    },
-    {
-      "title": "Two Proportion Z Test",
-      "url": "https://onlineinternetcafe.com/two-proportion-z-test/",
-      "category": "T tests, Z tests and statistical inference",
-      "last_modified": "2026-06-22T05:11:40+00:00"
     },
     {
       "title": "Two Proportion Z Test 2",
