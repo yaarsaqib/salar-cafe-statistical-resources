@@ -1,19 +1,20 @@
-# Salar Cafe daily health report — 2026-12-04
+# Salar Cafe daily health report — 2026-12-05
 
-- Catalog URLs: **3266** (snapshot 2026-12-04T03:16:40+00:00)
-- Checked today: **125** (rotating batch 23/28)
+- Catalog URLs: **3165** (snapshot 2026-12-05T10:50:41+00:00)
+- Checked today: **125** (rotating batch 25/27)
 - HTTP 200: **125**; other/no response: **0**
-- Pages with one or more flags: **1**
+- Pages with one or more flags: **2**
 - WordPress public pages/posts: **2525 / 529**
 - GA4: **not_configured**
 
 ## Issue counts
 
-- missing_meta_description: 1
+- canonical_mismatch: 2
 
 ## Flagged pages (first 40)
 
-- HTTP 200 | https://onlineinternetcafe.com/statistical-calculator-accuracy-benchmark/ | missing_meta_description
+- HTTP 200 | https://onlineinternetcafe.com/surface-feet-per-minute-calculator/ | canonical_mismatch
+- HTTP 200 | https://onlineinternetcafe.com/timecode-calculator/ | canonical_mismatch
 
 ## Coverage and interpretation
 
