@@ -1,19 +1,19 @@
-# Salar Cafe daily health report — 2026-12-06
+# Salar Cafe daily health report — 2026-12-07
 
-- Catalog URLs: **3165** (snapshot 2026-12-06T10:30:24+00:00)
-- Checked today: **125** (rotating batch 26/27)
-- HTTP 200: **125**; other/no response: **0**
-- Pages with one or more flags: **0**
+- Catalog URLs: **7** (snapshot 2026-12-07T11:55:23+00:00)
+- Checked today: **7** (rotating batch 1/1)
+- HTTP 200: **6**; other/no response: **1**
+- Pages with one or more flags: **1**
 - WordPress public pages/posts: **2525 / 529**
 - GA4: **not_configured**
 
 ## Issue counts
 
-No issues detected in sampled pages.
+- http_404: 1
 
 ## Flagged pages (first 40)
 
-No flagged pages in this batch.
+- HTTP 404 | https://onlineinternetcafe.com/chemical-reaction-calculator/ | http_404
 
 ## Coverage and interpretation
 
