@@ -1,19 +1,20 @@
-# Salar Cafe daily health report — 2026-12-08
+# Salar Cafe daily health report — 2026-12-09
 
-- Catalog URLs: **3165** (snapshot 2026-12-08T13:21:33+00:00)
-- Checked today: **125** (rotating batch 1/27)
+- Catalog URLs: **3165** (snapshot 2026-12-09T14:58:35+00:00)
+- Checked today: **125** (rotating batch 2/27)
 - HTTP 200: **125**; other/no response: **0**
-- Pages with one or more flags: **1**
+- Pages with one or more flags: **2**
 - WordPress public pages/posts: **2525 / 529**
 - GA4: **not_configured**
 
 ## Issue counts
 
-- canonical_mismatch: 1
+- multiple_h1: 2
 
 ## Flagged pages (first 40)
 
-- HTTP 200 | https://onlineinternetcafe.com/acres-per-hour-calculator/ | canonical_mismatch
+- HTTP 200 | https://onlineinternetcafe.com/ap-physics-1/score-calculator/ | multiple_h1
+- HTTP 200 | https://onlineinternetcafe.com/ap-physics-2/score-calculator/ | multiple_h1
 
 ## Coverage and interpretation
 
