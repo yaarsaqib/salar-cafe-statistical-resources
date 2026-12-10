@@ -1,7 +1,7 @@
 # Complete Salar Cafe Website Directory
 
 **Public URLs cataloged: 3,167**  
-**Generated automatically: 2026-12-09T14:58:35+00:00**
+**Generated automatically: 2026-12-10T16:56:38+00:00**
 
 This directory is generated from the public XML sitemap families of [Salar Cafe](https://onlineinternetcafe.com/). It is designed to cover the complete indexable website rather than a small hand-selected group of pages. New public URLs are added automatically when the website sitemap is refreshed.
 
@@ -517,20 +517,20 @@ This directory is generated from the public XML sitemap families of [Salar Cafe]
 
 ## AP Statistics learning resources
 
-- [AP Statistics Book](https://onlineinternetcafe.com/ap-statistics-book/) — last modified 2026-08-14T12:40:26+00:00
+- [AP Statistics Book](https://onlineinternetcafe.com/ap-statistics-book/) — last modified 2026-12-10T15:44:18+00:00
 - [AP Statistics Course And Exam Description](https://onlineinternetcafe.com/ap-statistics-course-and-exam-description/) — last modified 2026-08-14T12:47:16+00:00
-- [AP Statistics Exam](https://onlineinternetcafe.com/ap-statistics-exam/) — last modified 2026-10-09T13:56:49+00:00
+- [AP Statistics Exam](https://onlineinternetcafe.com/ap-statistics-exam/) — last modified 2026-12-10T15:44:10+00:00
 - [AP Statistics Exam 2025](https://onlineinternetcafe.com/ap-statistics-exam-2025/) — last modified 2026-08-14T12:48:19+00:00
 - [AP Statistics Exam Date](https://onlineinternetcafe.com/ap-statistics-exam-date/) — last modified 2026-08-14T12:41:16+00:00
 - [AP Statistics Exam Format](https://onlineinternetcafe.com/ap-statistics-exam-format/) — last modified 2026-08-14T12:41:51+00:00
-- [AP Statistics Exam Practice Test](https://onlineinternetcafe.com/ap-statistics-exam-practice-test/) — last modified 2026-08-14T12:43:19+00:00
+- [AP Statistics Exam Practice Test](https://onlineinternetcafe.com/ap-statistics-exam-practice-test/) — last modified 2026-12-10T15:43:55+00:00
 - [AP Statistics Exam Review](https://onlineinternetcafe.com/ap-statistics-exam-review/) — last modified 2026-08-14T12:46:19+00:00
 - [AP Statistics Final Exam Review](https://onlineinternetcafe.com/ap-statistics-final-exam-review/) — last modified 2026-08-14T12:47:15+00:00
 - [AP Statistics Formula Sheet](https://onlineinternetcafe.com/ap-statistics-formula-sheet/) — last modified 2026-10-09T11:12:30+00:00
-- [AP Statistics Frq Practice](https://onlineinternetcafe.com/ap-statistics-frq-practice/) — last modified 2026-08-14T12:44:34+00:00
-- [AP Statistics Multiple Choice Practice](https://onlineinternetcafe.com/ap-statistics-multiple-choice-practice/) — last modified 2026-08-14T12:44:33+00:00
+- [AP Statistics Frq Practice](https://onlineinternetcafe.com/ap-statistics-frq-practice/) — last modified 2026-12-10T15:44:41+00:00
+- [AP Statistics Multiple Choice Practice](https://onlineinternetcafe.com/ap-statistics-multiple-choice-practice/) — last modified 2026-12-10T15:44:26+00:00
 - [AP Statistics Online Resources](https://onlineinternetcafe.com/ap-statistics-online-resources/) — last modified 2026-08-07T17:33:47+00:00
-- [AP Statistics Past Exams](https://onlineinternetcafe.com/ap-statistics-past-exams/) — last modified 2026-08-07T17:24:17+00:00
+- [AP Statistics Past Exams](https://onlineinternetcafe.com/ap-statistics-past-exams/) — last modified 2026-12-10T15:44:33+00:00
 - [AP Statistics Practice Questions By Topic](https://onlineinternetcafe.com/ap-statistics-practice-questions-by-topic/) — last modified 2026-08-07T17:37:14+00:00
 - [AP Statistics Teacher Review Activities](https://onlineinternetcafe.com/ap-statistics-teacher-review-activities/) — last modified 2026-08-14T12:49:07+00:00
 - [AP Statistics Test Day Rules](https://onlineinternetcafe.com/ap-statistics-test-day-rules/) — last modified 2026-08-14T12:50:20+00:00
@@ -1002,7 +1002,7 @@ This directory is generated from the public XML sitemap families of [Salar Cafe]
 - [Batch Calculator](https://onlineinternetcafe.com/practical-calculators/batch-calculator/) — last modified 2026-07-22T15:29:07+00:00
 - [Bathroom Remodel Cost Calculator](https://onlineinternetcafe.com/bathroom-remodel-cost-calculator/) — last modified 2026-10-09T18:25:19+00:00
 - [Battery C Rate Calculator](https://onlineinternetcafe.com/battery-c-rate-calculator/) — last modified 2026-10-09T21:38:56+00:00
-- [Battery Capacity Runtime Calculator](https://onlineinternetcafe.com/battery-capacity-runtime-calculator/) — last modified 2026-08-01T04:12:43+00:00
+- [Battery Capacity Runtime Calculator](https://onlineinternetcafe.com/battery-capacity-runtime-calculator/) — last modified 2026-12-10T15:39:12+00:00
 - [Battery Charge Time Calculator](https://onlineinternetcafe.com/battery-charge-time-calculator/) — last modified 2026-10-09T21:38:57+00:00
 - [Batting Average Calculator](https://onlineinternetcafe.com/batting-average-calculator/) — last modified 2026-10-09T18:26:57+00:00
 - [Bbq Calculator](https://onlineinternetcafe.com/web-calculators/bbq-calculator/) — last modified 2026-07-22T15:31:04+00:00
@@ -2233,7 +2233,7 @@ This directory is generated from the public XML sitemap families of [Salar Cafe]
 - [Unit Price Calculator](https://onlineinternetcafe.com/unit-price-calculator/) — last modified 2026-10-09T18:27:47+00:00
 - [Units Production Depreciation Calculator](https://onlineinternetcafe.com/units-production-depreciation-calculator/) — last modified 2026-10-09T18:12:45+00:00
 - [Unix Timestamp Calculator](https://onlineinternetcafe.com/specialized-calculators/unix-timestamp-calculator/) — last modified 2026-07-22T15:27:32+00:00
-- [Ups Runtime Calculator](https://onlineinternetcafe.com/ups-runtime-calculator/) — last modified 2026-10-09T18:12:45+00:00
+- [Ups Runtime Calculator](https://onlineinternetcafe.com/ups-runtime-calculator/) — last modified 2026-12-10T15:39:05+00:00
 - [Us Auto Loan Calculator](https://onlineinternetcafe.com/us-auto-loan-calculator/) — last modified 2026-10-09T18:24:20+00:00
 - [Us Personal Loan Calculator](https://onlineinternetcafe.com/us-personal-loan-calculator/) — last modified 2026-10-09T18:24:21+00:00
 - [Va To Watts Calculator](https://onlineinternetcafe.com/va-to-watts-calculator/) — last modified 2026-10-09T18:12:46+00:00
@@ -2331,14 +2331,14 @@ This directory is generated from the public XML sitemap families of [Salar Cafe]
 
 ## Public archive pages
 
-- [Academic Support](https://onlineinternetcafe.com/category/academic-support/) — last modified 2026-10-09T11:12:30+00:00
-- [AP Statistics](https://onlineinternetcafe.com/category/ap-statistics/) — last modified 2026-10-09T11:12:30+00:00
-- [AP Statistics Exam](https://onlineinternetcafe.com/category/ap-statistics-exam/) — last modified 2026-10-09T13:56:49+00:00
+- [Academic Support](https://onlineinternetcafe.com/category/academic-support/) — last modified 2026-12-10T15:44:41+00:00
+- [AP Statistics](https://onlineinternetcafe.com/category/ap-statistics/) — last modified 2026-12-10T15:44:41+00:00
+- [AP Statistics Exam](https://onlineinternetcafe.com/category/ap-statistics-exam/) — last modified 2026-12-10T15:44:10+00:00
 - [Blog](https://onlineinternetcafe.com/category/blog/) — last modified 2026-08-30T11:29:11+00:00
 - [Clinical Trials Using R](https://onlineinternetcafe.com/category/clinical-trials-using-r/) — last modified 2026-09-30T09:56:37+00:00
 - [Data Design](https://onlineinternetcafe.com/category/data-design/) — last modified 2026-09-30T09:56:37+00:00
 - [Digital Publishing](https://onlineinternetcafe.com/category/digital-publishing/) — last modified 2026-09-30T09:56:37+00:00
-- [Exam Administration Preparation And Resources](https://onlineinternetcafe.com/category/exam-administration-preparation-and-resources/) — last modified 2026-10-09T11:12:30+00:00
+- [Exam Administration Preparation And Resources](https://onlineinternetcafe.com/category/exam-administration-preparation-and-resources/) — last modified 2026-12-10T15:44:41+00:00
 - [Legacy And Enrichment](https://onlineinternetcafe.com/category/legacy-and-enrichment/) — last modified 2026-08-14T13:09:32+00:00
 - [Legacy Enrichment](https://onlineinternetcafe.com/category/legacy-enrichment/) — last modified 2026-08-14T13:09:32+00:00
 - [Local Services](https://onlineinternetcafe.com/category/local-services/) — last modified 2026-09-30T09:56:37+00:00
@@ -2372,7 +2372,7 @@ This directory is generated from the public XML sitemap families of [Salar Cafe]
 - [Acid Base Speciation Buffer Design Investigation](https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/acid-base-speciation-buffer-design-investigation/) — last modified 2026-09-18T14:24:36+00:00
 - [Adjusted Goodness Of Fit Index](https://onlineinternetcafe.com/adjusted-goodness-of-fit-index/) — last modified 2026-08-01T14:54:19+00:00
 - [Adjusted Goodness Of Fit Index In Python](https://onlineinternetcafe.com/adjusted-goodness-of-fit-index-in-python/) — last modified 2026-08-02T08:55:01+00:00
-- [Advertising Disclosure](https://onlineinternetcafe.com/advertising-disclosure/) — last modified 2026-07-26T12:53:02+00:00
+- [Advertising Disclosure](https://onlineinternetcafe.com/advertising-disclosure/) — last modified 2026-12-10T15:38:56+00:00
 - [Age Counter](https://onlineinternetcafe.com/age-counter/) — last modified 2026-08-01T04:11:52+00:00
 - [Altersrechner](https://onlineinternetcafe.com/rechner-de/altersrechner/) — last modified 2026-07-22T15:25:44+00:00
 - [Altersvorsorge Rechner](https://onlineinternetcafe.com/rechner-de/altersvorsorge-rechner/) — last modified 2026-07-22T15:25:44+00:00
@@ -2380,7 +2380,7 @@ This directory is generated from the public XML sitemap families of [Salar Cafe]
 - [Angular Momentum Angular Impulse](https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/angular-momentum-angular-impulse/) — last modified 2026-09-11T18:41:15+00:00
 - [Angular Momentum Impulse](https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/angular-momentum-impulse/) — last modified 2026-08-30T19:36:10+00:00
 - [Anlagerechner](https://onlineinternetcafe.com/rechner-de/anlagerechner/) — last modified 2026-07-22T15:25:44+00:00
-- [AP](https://onlineinternetcafe.com/ap/) — last modified 2026-10-09T03:14:47+00:00
+- [AP](https://onlineinternetcafe.com/ap/) — last modified 2026-12-10T15:47:23+00:00
 - [AP Biology](https://onlineinternetcafe.com/ap/ap-biology/) — last modified 2026-10-09T13:06:09+00:00
 - [AP Calculus](https://onlineinternetcafe.com/ap/ap-calculus/) — last modified 2026-10-09T13:08:12+00:00
 - [AP Chemistry](https://onlineinternetcafe.com/ap/ap-chemistry/) — last modified 2026-10-09T13:08:08+00:00
