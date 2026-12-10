@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-09",
-  "generated_utc": "2026-12-09T16:42:10.653376+00:00",
+  "date": "2026-12-10",
+  "generated_utc": "2026-12-10T18:09:12.780401+00:00",
   "website": "https://onlineinternetcafe.com",
   "catalog_url_count": 3165,
-  "catalog_generated_utc": "2026-12-09T14:58:35+00:00",
+  "catalog_generated_utc": "2026-12-10T16:56:38+00:00",
   "catalog_warnings": [],
-  "batch_slot": 1,
+  "batch_slot": 2,
   "batch_count": 27,
   "checked": 125,
   "http_200": 125,
-  "flagged": 2,
+  "flagged": 108,
   "issue_counts": {
-    "multiple_h1": 2
+    "missing_h1": 108
   },
   "wordpress": {
     "pages": 2525,
@@ -20,13 +20,13 @@
   "ga4": {
     "status": "not_configured"
   },
-  "previous_report_date": "2026-12-08",
+  "previous_report_date": "2026-12-09",
   "pages": [
     {
       "url": "https://onlineinternetcafe.com/",
       "status": 200,
-      "elapsed_ms": 428,
-      "bytes_read": 116184,
+      "elapsed_ms": 126,
+      "bytes_read": 117343,
       "issues": [],
       "title": "Statistical Analysis Online: Free Tools & Guides | Salar Cafe",
       "h1_count": 1,
@@ -37,8 +37,8 @@
     {
       "url": "https://onlineinternetcafe.com/statistical-calculators/",
       "status": 200,
-      "elapsed_ms": 421,
-      "bytes_read": 1831700,
+      "elapsed_ms": 5694,
+      "bytes_read": 1832859,
       "issues": [],
       "title": "Free Online Statistical Calculators & Analysis Studio",
       "h1_count": 1,
@@ -49,8 +49,8 @@
     {
       "url": "https://onlineinternetcafe.com/web-calculators/",
       "status": 200,
-      "elapsed_ms": 426,
-      "bytes_read": 111883,
+      "elapsed_ms": 1181,
+      "bytes_read": 113040,
       "issues": [],
       "title": "Web Calculators | Salar Cafe",
       "h1_count": 1,
@@ -61,8 +61,8 @@
     {
       "url": "https://onlineinternetcafe.com/ap-score-calculator/",
       "status": 200,
-      "elapsed_ms": 427,
-      "bytes_read": 108339,
+      "elapsed_ms": 1008,
+      "bytes_read": 109498,
       "issues": [],
       "title": "AP Score Calculator 2027: 40 Subject Guides | Salar Cafe",
       "h1_count": 1,
@@ -73,8 +73,8 @@
     {
       "url": "https://onlineinternetcafe.com/differential-equation-solver/",
       "status": 200,
-      "elapsed_ms": 907,
-      "bytes_read": 87337,
+      "elapsed_ms": 1130,
+      "bytes_read": 88496,
       "issues": [],
       "title": "Differential Equation Solver: ODE, PDE & Derivatives",
       "h1_count": 1,
@@ -83,1446 +83,1658 @@
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/formula-sheet/",
+      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/",
       "status": 200,
-      "elapsed_ms": 1598,
-      "bytes_read": 367768,
+      "elapsed_ms": 1090,
+      "bytes_read": 96074,
       "issues": [],
-      "title": "AP Physics 1 Formula Sheet 2027: 138 Relationships",
+      "title": "AP Physics 2 Unit 14: Waves, Sound, and Physical Optics",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/formula-sheet/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/frq-atlas/",
+      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/boundary-behavior-polarization/",
       "status": 200,
-      "elapsed_ms": 1713,
-      "bytes_read": 135497,
+      "elapsed_ms": 947,
+      "bytes_read": 99063,
       "issues": [],
-      "title": "AP Physics 1 FRQ Atlas 2015–2026 by Topic",
+      "title": "AP Physics 2 14.3: Wave Boundaries & Polarization",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/frq-atlas/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/boundary-behavior-polarization/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/frq-practice/",
-      "status": 200,
-      "elapsed_ms": 1155,
-      "bytes_read": 96467,
-      "issues": [],
-      "title": "AP Physics 1 FRQ Practice 2027: 4 per Topic",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/frq-practice/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/frq-self-grader/",
-      "status": 200,
-      "elapsed_ms": 1376,
-      "bytes_read": 102519,
-      "issues": [],
-      "title": "AP Physics 1 FRQ Self-Grader 2027",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/frq-self-grader/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/glossary/",
-      "status": 200,
-      "elapsed_ms": 423,
-      "bytes_read": 291522,
-      "issues": [],
-      "title": "AP Physics 1 Glossary 2027: Terms & Definitions",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/glossary/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/is-it-hard/",
-      "status": 200,
-      "elapsed_ms": 1061,
-      "bytes_read": 104583,
-      "issues": [],
-      "title": "Is AP Physics 1 Hard? 2027 Difficulty Guide",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/is-it-hard/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/kinematics/",
-      "status": 200,
-      "elapsed_ms": 1043,
-      "bytes_read": 108204,
-      "issues": [],
-      "title": "AP Physics 1 Kinematics 2027: Unit 1 Study Guide",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/kinematics/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/kinematics/displacement-velocity-acceleration/",
-      "status": 200,
-      "elapsed_ms": 1020,
-      "bytes_read": 125753,
-      "issues": [],
-      "title": "AP Physics 1 Displacement, Velocity & Acceleration 2027",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/kinematics/displacement-velocity-acceleration/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/kinematics/projectile-motion/",
-      "status": 200,
-      "elapsed_ms": 1034,
-      "bytes_read": 114562,
-      "issues": [],
-      "title": "AP Physics 1 Projectile Motion 2027: Topic 1.5 2D Vectors",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/kinematics/projectile-motion/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/kinematics/relative-motion/",
-      "status": 200,
-      "elapsed_ms": 1003,
-      "bytes_read": 112193,
-      "issues": [],
-      "title": "AP Physics 1 Relative Motion 2027: Topic 1.4",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/kinematics/relative-motion/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/kinematics/representing-motion/",
-      "status": 200,
-      "elapsed_ms": 1061,
-      "bytes_read": 129457,
-      "issues": [],
-      "title": "AP Physics 1 Representing Motion 2027: Topic 1.3",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/kinematics/representing-motion/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/kinematics/scalars-vectors/",
-      "status": 200,
-      "elapsed_ms": 956,
-      "bytes_read": 121021,
-      "issues": [],
-      "title": "AP Physics 1 Scalars & Vectors 2027: Topic 1.1",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/kinematics/scalars-vectors/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/labs/",
-      "status": 200,
-      "elapsed_ms": 1014,
-      "bytes_read": 180511,
-      "issues": [],
-      "title": "AP Physics 1 Labs 2027: 8 Interactive Experiments",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/labs/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/linear-momentum/",
-      "status": 200,
-      "elapsed_ms": 1302,
-      "bytes_read": 89124,
-      "issues": [],
-      "title": "AP Physics 1 Linear Momentum 2027: Unit 4 Guide",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/linear-momentum/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/linear-momentum/collisions/",
-      "status": 200,
-      "elapsed_ms": 3393,
-      "bytes_read": 104837,
-      "issues": [],
-      "title": "AP Physics 1 Collisions 2027: Topic 4.4",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/linear-momentum/collisions/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/linear-momentum/conservation-linear-momentum/",
-      "status": 200,
-      "elapsed_ms": 2659,
-      "bytes_read": 105501,
-      "issues": [],
-      "title": "AP Physics 1 Conservation of Linear Momentum 2027: Topic 4.3",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/linear-momentum/conservation-linear-momentum/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/linear-momentum/impulse/",
-      "status": 200,
-      "elapsed_ms": 2585,
-      "bytes_read": 102821,
-      "issues": [],
-      "title": "AP Physics 1 Change in Momentum and Impulse 2027: Topic 4.2",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/linear-momentum/impulse/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/linear-momentum/momentum/",
-      "status": 200,
-      "elapsed_ms": 1405,
-      "bytes_read": 103659,
-      "issues": [],
-      "title": "AP Physics 1 Linear Momentum 2027: Topic 4.1",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/linear-momentum/momentum/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/mcq-practice/",
-      "status": 200,
-      "elapsed_ms": 1422,
-      "bytes_read": 94687,
-      "issues": [],
-      "title": "AP Physics 1 MCQ Practice 2027: 42 per Topic",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/mcq-practice/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/oscillations/",
-      "status": 200,
-      "elapsed_ms": 1325,
-      "bytes_read": 89171,
-      "issues": [],
-      "title": "AP Physics 1 Oscillations 2027: Unit 7 Guide",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/oscillations/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/oscillations/representing-shm/",
-      "status": 200,
-      "elapsed_ms": 1290,
-      "bytes_read": 103306,
-      "issues": [],
-      "title": "AP Physics 1 Representing and Analyzing SHM 2027: Topic 7.3",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/oscillations/representing-shm/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/oscillations/shm-energy/",
-      "status": 200,
-      "elapsed_ms": 1692,
-      "bytes_read": 102702,
-      "issues": [],
-      "title": "AP Physics 1 SHM Energy 2027: Topic 7.4",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/oscillations/shm-energy/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/oscillations/shm-frequency-period/",
-      "status": 200,
-      "elapsed_ms": 1330,
-      "bytes_read": 103892,
-      "issues": [],
-      "title": "AP Physics 1 Frequency and Period of SHM 2027: Topic 7.2",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/oscillations/shm-frequency-period/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/oscillations/simple-harmonic-motion/",
-      "status": 200,
-      "elapsed_ms": 1374,
-      "bytes_read": 104324,
-      "issues": [],
-      "title": "AP Physics 1 Simple Harmonic Motion 2027: Topic 7.1",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/oscillations/simple-harmonic-motion/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/pass-rate/",
-      "status": 200,
-      "elapsed_ms": 1261,
-      "bytes_read": 95721,
-      "issues": [],
-      "title": "AP Physics 1 Pass Rate 2026: Scores & 2015–2026 Trend",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/pass-rate/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/past-papers/",
-      "status": 200,
-      "elapsed_ms": 1155,
-      "bytes_read": 134606,
-      "issues": [],
-      "title": "AP Physics 1 Past Papers & Practice PDFs 2019–2026",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/past-papers/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/practice-test/",
-      "status": 200,
-      "elapsed_ms": 1389,
-      "bytes_read": 165996,
-      "issues": [],
-      "title": "AP Physics 1 Practice Test 2027: 5 Full Exams",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/practice-test/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/practice-test/frq-practice/",
-      "status": 200,
-      "elapsed_ms": 1258,
-      "bytes_read": 95013,
-      "issues": [],
-      "title": "AP Physics 1 FRQ Practice 2027: 4 per Topic",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/practice-test/frq-practice/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/practice-test/mcq-practice/",
-      "status": 200,
-      "elapsed_ms": 425,
-      "bytes_read": 95150,
-      "issues": [],
-      "title": "AP Physics 1 MCQ Practice 2027: 42 per Topic",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/practice-test/mcq-practice/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/",
-      "status": 200,
-      "elapsed_ms": 1213,
-      "bytes_read": 91863,
-      "issues": [],
-      "title": "AP Physics 1 Rotating Systems 2027: Unit 6 Guide",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/angular-momentum-impulse/",
-      "status": 200,
-      "elapsed_ms": 1077,
-      "bytes_read": 105165,
-      "issues": [],
-      "title": "AP Physics 1 Angular Momentum & Impulse 2027: Topic 6.3",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/angular-momentum-impulse/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/conservation-angular-momentum/",
-      "status": 200,
-      "elapsed_ms": 1013,
-      "bytes_read": 105003,
-      "issues": [],
-      "title": "AP Physics 1 Angular Momentum Conservation 2027: Topic 6.4",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/conservation-angular-momentum/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/orbiting-satellites/",
-      "status": 200,
-      "elapsed_ms": 1147,
-      "bytes_read": 108070,
-      "issues": [],
-      "title": "AP Physics 1 Motion of Orbiting Satellites 2027: Topic 6.6",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/orbiting-satellites/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/rolling/",
-      "status": 200,
-      "elapsed_ms": 1156,
-      "bytes_read": 105042,
-      "issues": [],
-      "title": "AP Physics 1 Rolling 2027: Topic 6.5",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/rolling/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/rotational-kinetic-energy/",
-      "status": 200,
-      "elapsed_ms": 1110,
-      "bytes_read": 103869,
-      "issues": [],
-      "title": "AP Physics 1 Rotational Kinetic Energy 2027: Topic 6.1",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/rotational-kinetic-energy/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/torque-work/",
-      "status": 200,
-      "elapsed_ms": 1213,
-      "bytes_read": 103621,
-      "issues": [],
-      "title": "AP Physics 1 Torque and Work 2027: Topic 6.2",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/rotating-systems-energy-momentum/torque-work/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/score-calculator/",
-      "status": 200,
-      "elapsed_ms": 1072,
-      "bytes_read": 89150,
-      "issues": [
-        "multiple_h1"
-      ],
-      "title": "AP Physics 1 Score Calculator 2027: Estimate 1–5",
-      "h1_count": 2,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/score-calculator/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/study-plan/",
-      "status": 200,
-      "elapsed_ms": 1381,
-      "bytes_read": 87153,
-      "issues": [],
-      "title": "AP Physics 1 Study Plan 2027: Adaptive Review",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/study-plan/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/study-plan/30-day/",
-      "status": 200,
-      "elapsed_ms": 1507,
-      "bytes_read": 88215,
-      "issues": [],
-      "title": "AP Physics 1 30-Day Study Plan 2027",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/study-plan/30-day/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/study-plan/last-minute-review/",
-      "status": 200,
-      "elapsed_ms": 426,
-      "bytes_read": 86434,
-      "issues": [],
-      "title": "AP Physics 1 Last-Minute Review 2027: 24–48 Hours",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/study-plan/last-minute-review/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/study-plan/one-week-review/",
-      "status": 200,
-      "elapsed_ms": 1176,
-      "bytes_read": 85721,
-      "issues": [],
-      "title": "AP Physics 1 One-Week Review Plan 2027",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/study-plan/one-week-review/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/syllabus/",
-      "status": 200,
-      "elapsed_ms": 1370,
-      "bytes_read": 101186,
-      "issues": [],
-      "title": "AP Physics 1 Syllabus 2027: 8 Units & 43 Topics",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/syllabus/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/torque-rotational-dynamics/",
-      "status": 200,
-      "elapsed_ms": 1283,
-      "bytes_read": 91745,
-      "issues": [],
-      "title": "AP Physics 1 Torque & Rotation 2027: Unit 5 Guide",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/torque-rotational-dynamics/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/torque-rotational-dynamics/linear-rotational-motion/",
-      "status": 200,
-      "elapsed_ms": 1112,
-      "bytes_read": 104097,
-      "issues": [],
-      "title": "AP Physics 1 Linear & Rotational Motion 2027: Topic 5.2",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/torque-rotational-dynamics/linear-rotational-motion/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/torque-rotational-dynamics/rotational-equilibrium/",
-      "status": 200,
-      "elapsed_ms": 1096,
-      "bytes_read": 104101,
-      "issues": [],
-      "title": "AP Physics 1 Rotational Equilibrium 2027: Topic 5.5",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/torque-rotational-dynamics/rotational-equilibrium/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/torque-rotational-dynamics/rotational-inertia/",
-      "status": 200,
-      "elapsed_ms": 1226,
-      "bytes_read": 105340,
-      "issues": [],
-      "title": "AP Physics 1 Rotational Inertia 2027: Topic 5.4",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/torque-rotational-dynamics/rotational-inertia/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/torque-rotational-dynamics/rotational-kinematics/",
-      "status": 200,
-      "elapsed_ms": 1341,
-      "bytes_read": 103545,
-      "issues": [],
-      "title": "AP Physics 1 Rotational Kinematics 2027: Topic 5.1",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/torque-rotational-dynamics/rotational-kinematics/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/torque-rotational-dynamics/rotational-newtons-second-law/",
-      "status": 200,
-      "elapsed_ms": 1241,
-      "bytes_read": 104495,
-      "issues": [],
-      "title": "AP Physics 1 Rotational Dynamics 2027: Topic 5.6",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/torque-rotational-dynamics/rotational-newtons-second-law/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/torque-rotational-dynamics/torque/",
-      "status": 200,
-      "elapsed_ms": 1070,
-      "bytes_read": 102858,
-      "issues": [],
-      "title": "AP Physics 1 Torque 2027: Topic 5.3",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/torque-rotational-dynamics/torque/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/units/",
-      "status": 200,
-      "elapsed_ms": 2986,
-      "bytes_read": 92591,
-      "issues": [],
-      "title": "AP Physics 1 Units 2027: All 8 Units & Exam Weightings",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/units/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/work-energy-power/",
-      "status": 200,
-      "elapsed_ms": 5520,
-      "bytes_read": 90220,
-      "issues": [],
-      "title": "AP Physics 1 Work, Energy & Power 2027: Unit 3",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/work-energy-power/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/work-energy-power/conservation-energy/",
-      "status": 200,
-      "elapsed_ms": 4163,
-      "bytes_read": 104986,
-      "issues": [],
-      "title": "AP Physics 1 Conservation of Energy 2027: Topic 3.4",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/work-energy-power/conservation-energy/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/work-energy-power/potential-energy/",
-      "status": 200,
-      "elapsed_ms": 4078,
-      "bytes_read": 105991,
-      "issues": [],
-      "title": "AP Physics 1 Potential Energy 2027: Topic 3.3",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/work-energy-power/potential-energy/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/work-energy-power/power/",
-      "status": 200,
-      "elapsed_ms": 2482,
-      "bytes_read": 103232,
-      "issues": [],
-      "title": "AP Physics 1 Power 2027: Topic 3.5",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/work-energy-power/power/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/work-energy-power/translational-kinetic-energy/",
-      "status": 200,
-      "elapsed_ms": 2560,
-      "bytes_read": 105250,
-      "issues": [],
-      "title": "AP Physics 1 Translational Kinetic Energy 2027: Topic 3.1",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/work-energy-power/translational-kinetic-energy/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-1/work-energy-power/work/",
-      "status": 200,
-      "elapsed_ms": 2935,
-      "bytes_read": 104217,
-      "issues": [],
-      "title": "AP Physics 1 Work 2027: Topic 3.2",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-1/work-energy-power/work/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2-score-calculator/",
-      "status": 200,
-      "elapsed_ms": 2481,
-      "bytes_read": 97490,
-      "issues": [],
-      "title": "AP Physics 2 Score Calculator 2027 | Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2-score-calculator/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/",
-      "status": 200,
-      "elapsed_ms": 2224,
-      "bytes_read": 105224,
-      "issues": [],
-      "title": "AP Physics 2 2027 Study Guide: Units & Practice",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/ap-physics-1-vs-2/",
-      "status": 200,
-      "elapsed_ms": 1739,
-      "bytes_read": 92938,
-      "issues": [],
-      "title": "AP Physics 1 vs 2: Differences for 2027",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/ap-physics-1-vs-2/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/",
-      "status": 200,
-      "elapsed_ms": 1173,
-      "bytes_read": 95267,
-      "issues": [],
-      "title": "AP Physics 2 Unit 11: Electric Circuits",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/compound-dc-circuits/",
-      "status": 200,
-      "elapsed_ms": 1287,
-      "bytes_read": 96947,
-      "issues": [],
-      "title": "AP Physics 2 11.5: Compound DC Circuits",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/compound-dc-circuits/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/electric-current/",
-      "status": 200,
-      "elapsed_ms": 1185,
-      "bytes_read": 96721,
-      "issues": [],
-      "title": "AP Physics 2 11.1: Electric Current",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/electric-current/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/electric-power/",
-      "status": 200,
-      "elapsed_ms": 1220,
-      "bytes_read": 96217,
-      "issues": [],
-      "title": "AP Physics 2 11.4: Electric Power",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/electric-power/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/kirchhoffs-junction-rule/",
-      "status": 200,
-      "elapsed_ms": 1234,
-      "bytes_read": 96791,
-      "issues": [],
-      "title": "AP Physics 2 11.7: Kirchhoff’s Junction Rule",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/kirchhoffs-junction-rule/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/kirchhoffs-loop-rule/",
-      "status": 200,
-      "elapsed_ms": 1035,
-      "bytes_read": 96767,
-      "issues": [],
-      "title": "AP Physics 2 11.6: Kirchhoff’s Loop Rule",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/kirchhoffs-loop-rule/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/rc-circuits/",
-      "status": 200,
-      "elapsed_ms": 1063,
-      "bytes_read": 98133,
-      "issues": [],
-      "title": "AP Physics 2 11.8: Resistor-Capacitor (RC) Circuits",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/rc-circuits/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/resistance-resistivity-ohms-law/",
-      "status": 200,
-      "elapsed_ms": 1028,
-      "bytes_read": 97335,
-      "issues": [],
-      "title": "AP Physics 2 11.3: Resistance, Resistivity & Ohm’s Law",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/resistance-resistivity-ohms-law/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/simple-circuits/",
-      "status": 200,
-      "elapsed_ms": 1018,
-      "bytes_read": 96488,
-      "issues": [],
-      "title": "AP Physics 2 11.2: Simple Circuits",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-circuits/simple-circuits/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/",
-      "status": 200,
-      "elapsed_ms": 1412,
-      "bytes_read": 100783,
-      "issues": [],
-      "title": "AP Physics 2 Unit 10: Electric Force, Field & Potential",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/capacitors/",
+      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/diffraction/",
       "status": 200,
       "elapsed_ms": 1092,
-      "bytes_read": 99287,
+      "bytes_read": 97821,
       "issues": [],
-      "title": "AP Physics 2 10.6: Capacitors",
+      "title": "AP Physics 2 14.7: Diffraction",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/capacitors/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/diffraction/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/conservation-electric-charge-charging/",
+      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/doppler-effect/",
       "status": 200,
-      "elapsed_ms": 1028,
-      "bytes_read": 99965,
+      "elapsed_ms": 1013,
+      "bytes_read": 98141,
       "issues": [],
-      "title": "AP Physics 2 10.2: Charge Conservation & Charging",
+      "title": "AP Physics 2 14.5: The Doppler Effect",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/conservation-electric-charge-charging/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/doppler-effect/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/conservation-electric-energy/",
+      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/double-slit-diffraction-gratings/",
       "status": 200,
-      "elapsed_ms": 1032,
-      "bytes_read": 98951,
+      "elapsed_ms": 1099,
+      "bytes_read": 98630,
       "issues": [],
-      "title": "AP Physics 2 10.7: Conservation of Electric Energy",
+      "title": "AP Physics 2 14.8: Double-Slit Interference & Gratings",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/conservation-electric-energy/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/double-slit-diffraction-gratings/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/electric-charge-electric-force/",
+      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/electromagnetic-waves/",
       "status": 200,
-      "elapsed_ms": 999,
-      "bytes_read": 99726,
+      "elapsed_ms": 942,
+      "bytes_read": 98571,
       "issues": [],
-      "title": "AP Physics 2 10.1: Electric Charge & Electric Force",
+      "title": "AP Physics 2 14.4: Electromagnetic Waves",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/electric-charge-electric-force/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/electromagnetic-waves/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/electric-fields/",
+      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/periodic-waves/",
       "status": 200,
-      "elapsed_ms": 952,
-      "bytes_read": 99982,
+      "elapsed_ms": 824,
+      "bytes_read": 97538,
       "issues": [],
-      "title": "AP Physics 2 10.3: Electric Fields",
+      "title": "AP Physics 2 14.2: Periodic Waves",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/electric-fields/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/periodic-waves/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/electric-potential-energy/",
+      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/thin-film-interference/",
       "status": 200,
-      "elapsed_ms": 995,
-      "bytes_read": 98770,
+      "elapsed_ms": 977,
+      "bytes_read": 99582,
       "issues": [],
-      "title": "AP Physics 2 10.4: Electric Potential Energy",
+      "title": "AP Physics 2 14.9: Thin-Film Interference",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/electric-potential-energy/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/thin-film-interference/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/electric-potential/",
+      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/wave-interference-standing-waves/",
       "status": 200,
-      "elapsed_ms": 1063,
-      "bytes_read": 98611,
+      "elapsed_ms": 930,
+      "bytes_read": 99016,
       "issues": [],
-      "title": "AP Physics 2 10.5: Electric Potential",
+      "title": "AP Physics 2 14.6: Interference & Standing Waves",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/electric-force-field-potential/electric-potential/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/wave-interference-standing-waves/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/exam-date/",
+      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/wave-pulses-waves/",
       "status": 200,
-      "elapsed_ms": 1197,
-      "bytes_read": 88080,
+      "elapsed_ms": 992,
+      "bytes_read": 99312,
       "issues": [],
-      "title": "AP Physics 2 Exam Date 2027: May 6, Session 1",
+      "title": "AP Physics 2 14.1: Properties of Wave Pulses and Waves",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/exam-date/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/wave-pulses-waves/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/exam-format/",
-      "status": 200,
-      "elapsed_ms": 2116,
-      "bytes_read": 92898,
-      "issues": [],
-      "title": "AP Physics 2 Exam Format 2027: Length & Sections",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/exam-format/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/formula-sheet/",
-      "status": 200,
-      "elapsed_ms": 2151,
-      "bytes_read": 263199,
-      "issues": [],
-      "title": "AP Physics 2 Equation & Formula Sheet 2027",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/formula-sheet/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/frq-practice/",
-      "status": 200,
-      "elapsed_ms": 1609,
-      "bytes_read": 93495,
-      "issues": [],
-      "title": "AP Physics 2 FRQ Practice: 4 FRQs per Topic",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/frq-practice/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/frq-self-grader/",
-      "status": 200,
-      "elapsed_ms": 1697,
-      "bytes_read": 100666,
-      "issues": [],
-      "title": "AP Physics 2 FRQ Self-Grader",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/frq-self-grader/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/geometric-optics/",
-      "status": 200,
-      "elapsed_ms": 1453,
-      "bytes_read": 91340,
-      "issues": [],
-      "title": "AP Physics 2 Unit 13: Geometric Optics",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/geometric-optics/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/geometric-optics/images-formed-lenses/",
-      "status": 200,
-      "elapsed_ms": 1156,
-      "bytes_read": 98604,
-      "issues": [],
-      "title": "AP Physics 2 13.4: Images Formed by Lenses",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/geometric-optics/images-formed-lenses/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/geometric-optics/images-formed-mirrors/",
-      "status": 200,
-      "elapsed_ms": 1350,
-      "bytes_read": 98308,
-      "issues": [],
-      "title": "AP Physics 2 13.2: Images Formed by Mirrors",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/geometric-optics/images-formed-mirrors/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/geometric-optics/reflection/",
-      "status": 200,
-      "elapsed_ms": 1390,
-      "bytes_read": 97576,
-      "issues": [],
-      "title": "AP Physics 2 13.1: Reflection",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/geometric-optics/reflection/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/geometric-optics/refraction/",
-      "status": 200,
-      "elapsed_ms": 1205,
-      "bytes_read": 97725,
-      "issues": [],
-      "title": "AP Physics 2 13.3: Refraction",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/geometric-optics/refraction/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/glossary/",
-      "status": 200,
-      "elapsed_ms": 1371,
-      "bytes_read": 391485,
-      "issues": [],
-      "title": "AP Physics 2 Glossary 2027: Terms & Definitions",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/glossary/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/is-it-hard/",
-      "status": 200,
-      "elapsed_ms": 1007,
-      "bytes_read": 93778,
-      "issues": [],
-      "title": "Is AP Physics 2 Hard? Difficulty Guide 2027",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/is-it-hard/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/labs/",
-      "status": 200,
-      "elapsed_ms": 1302,
-      "bytes_read": 277219,
-      "issues": [],
-      "title": "AP Physics 2 Labs: 15 Investigations",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/labs/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/magnetism-electromagnetism/",
-      "status": 200,
-      "elapsed_ms": 1054,
-      "bytes_read": 92670,
-      "issues": [],
-      "title": "AP Physics 2 Unit 12: Magnetism and Electromagnetism",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/magnetism-electromagnetism/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/magnetism-electromagnetism/electromagnetic-induction-faradays-law/",
-      "status": 200,
-      "elapsed_ms": 1028,
-      "bytes_read": 98703,
-      "issues": [],
-      "title": "AP Physics 2 12.4: Faraday’s Law & Electromagnetic Induction",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/magnetism-electromagnetism/electromagnetic-induction-faradays-law/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/magnetism-electromagnetism/magnetic-fields/",
-      "status": 200,
-      "elapsed_ms": 1026,
-      "bytes_read": 98333,
-      "issues": [],
-      "title": "AP Physics 2 12.1: Magnetic Fields",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/magnetism-electromagnetism/magnetic-fields/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/magnetism-electromagnetism/magnetism-current-carrying-wires/",
-      "status": 200,
-      "elapsed_ms": 1039,
-      "bytes_read": 98298,
-      "issues": [],
-      "title": "AP Physics 2 12.3: Magnetism & Current-Carrying Wires",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/magnetism-electromagnetism/magnetism-current-carrying-wires/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/magnetism-electromagnetism/magnetism-moving-charges/",
-      "status": 200,
-      "elapsed_ms": 963,
-      "bytes_read": 98938,
-      "issues": [],
-      "title": "AP Physics 2 12.2: Magnetism and Moving Charges",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/magnetism-electromagnetism/magnetism-moving-charges/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/mcq-practice/",
-      "status": 200,
-      "elapsed_ms": 919,
-      "bytes_read": 208372,
-      "issues": [],
-      "title": "AP Physics 2 MCQ Practice: 42 Questions per Topic",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/mcq-practice/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/",
-      "status": 200,
-      "elapsed_ms": 937,
-      "bytes_read": 93131,
-      "issues": [],
-      "title": "AP Physics 2 Unit 15: Modern Physics",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/blackbody-radiation/",
-      "status": 200,
-      "elapsed_ms": 1032,
-      "bytes_read": 94861,
-      "issues": [],
-      "title": "AP Physics 2 15.4: Blackbody Radiation",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/blackbody-radiation/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/bohr-model-atomic-structure/",
-      "status": 200,
-      "elapsed_ms": 1050,
-      "bytes_read": 95662,
-      "issues": [],
-      "title": "AP Physics 2 15.2: Bohr Model of Atomic Structure",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/bohr-model-atomic-structure/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/compton-scattering/",
-      "status": 200,
-      "elapsed_ms": 1008,
-      "bytes_read": 95133,
-      "issues": [],
-      "title": "AP Physics 2 15.6: Compton Scattering",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/compton-scattering/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/emission-absorption-spectra/",
-      "status": 200,
-      "elapsed_ms": 1029,
-      "bytes_read": 95095,
-      "issues": [],
-      "title": "AP Physics 2 15.3: Emission and Absorption Spectra",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/emission-absorption-spectra/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/fission-fusion-nuclear-decay/",
-      "status": 200,
-      "elapsed_ms": 1045,
-      "bytes_read": 96047,
-      "issues": [],
-      "title": "AP Physics 2 15.7: Fission, Fusion & Nuclear Decay",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/fission-fusion-nuclear-decay/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/photoelectric-effect/",
-      "status": 200,
-      "elapsed_ms": 1329,
-      "bytes_read": 95230,
-      "issues": [],
-      "title": "AP Physics 2 15.5: The Photoelectric Effect",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/photoelectric-effect/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/quantum-theory-wave-particle-duality/",
-      "status": 200,
-      "elapsed_ms": 1095,
-      "bytes_read": 95694,
-      "issues": [],
-      "title": "AP Physics 2 15.1: Quantum Theory & Wave-Particle Duality",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/quantum-theory-wave-particle-duality/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/types-radioactive-decay/",
-      "status": 200,
-      "elapsed_ms": 1057,
-      "bytes_read": 95490,
-      "issues": [],
-      "title": "AP Physics 2 15.8: Types of Radioactive Decay",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/modern-physics/types-radioactive-decay/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/practice-test/",
-      "status": 200,
-      "elapsed_ms": 1104,
-      "bytes_read": 208158,
-      "issues": [],
-      "title": "AP Physics 2 Practice Test 2027: 5 Full Exams",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/practice-test/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/review/",
-      "status": 200,
-      "elapsed_ms": 1219,
-      "bytes_read": 94762,
-      "issues": [],
-      "title": "AP Physics 2 Review 2027: All 7 Units",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/review/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/score-calculator/",
-      "status": 200,
-      "elapsed_ms": 972,
-      "bytes_read": 88820,
-      "issues": [
-        "multiple_h1"
-      ],
-      "title": "AP Physics 2 Score Calculator 2027: Estimate 1–5",
-      "h1_count": 2,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/score-calculator/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/study-plan/",
-      "status": 200,
-      "elapsed_ms": 1051,
-      "bytes_read": 98445,
-      "issues": [],
-      "title": "AP Physics 2 Study Plan 2027: 30-Day & Review",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/study-plan/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/study-plan/30-day/",
-      "status": 200,
-      "elapsed_ms": 1086,
-      "bytes_read": 109451,
-      "issues": [],
-      "title": "AP Physics 2 30-Day Study Plan 2027",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/study-plan/30-day/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/study-plan/last-minute-review/",
-      "status": 200,
-      "elapsed_ms": 1031,
-      "bytes_read": 97663,
-      "issues": [],
-      "title": "AP Physics 2 Last-Minute Review 2027",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/study-plan/last-minute-review/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/study-plan/one-week-review/",
-      "status": 200,
-      "elapsed_ms": 933,
-      "bytes_read": 102850,
-      "issues": [],
-      "title": "AP Physics 2 One-Week Review Plan 2027",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/study-plan/one-week-review/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/syllabus/",
-      "status": 200,
-      "elapsed_ms": 1063,
-      "bytes_read": 132639,
-      "issues": [],
-      "title": "AP Physics 2 Syllabus & Curriculum 2027",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/syllabus/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/thermodynamics/",
-      "status": 200,
-      "elapsed_ms": 1010,
-      "bytes_read": 95233,
-      "issues": [],
-      "title": "AP Physics 2 Unit 9: Thermodynamics 2027",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/thermodynamics/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/thermodynamics/entropy-second-law/",
-      "status": 200,
-      "elapsed_ms": 1057,
-      "bytes_read": 98694,
-      "issues": [],
-      "title": "AP Physics 2 9.6: Entropy & Second Law",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/thermodynamics/entropy-second-law/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/thermodynamics/first-law-thermodynamics/",
-      "status": 200,
-      "elapsed_ms": 1027,
-      "bytes_read": 98749,
-      "issues": [],
-      "title": "AP Physics 2 9.4: First Law of Thermodynamics",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/thermodynamics/first-law-thermodynamics/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/thermodynamics/ideal-gas-law/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c-electricity-magnetism-score-calculator/",
       "status": 200,
       "elapsed_ms": 957,
-      "bytes_read": 97627,
+      "bytes_read": 99576,
       "issues": [],
-      "title": "AP Physics 2 9.2: Ideal Gas Law",
+      "title": "AP Physics C: Electricity and Magnetism Score Calculator 2027 | Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/thermodynamics/ideal-gas-law/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c-electricity-magnetism-score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/thermodynamics/kinetic-theory-temperature-pressure/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c-mechanics-score-calculator/",
       "status": 200,
-      "elapsed_ms": 1145,
-      "bytes_read": 98597,
+      "elapsed_ms": 731,
+      "bytes_read": 99133,
       "issues": [],
-      "title": "AP Physics 2 9.1: Kinetic Theory",
+      "title": "AP Physics C: Mechanics Score Calculator 2027 | Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/thermodynamics/kinetic-theory-temperature-pressure/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c-mechanics-score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/thermodynamics/specific-heat-thermal-conductivity/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c/",
       "status": 200,
-      "elapsed_ms": 2594,
-      "bytes_read": 98462,
-      "issues": [],
-      "title": "AP Physics 2 9.5: Specific Heat & Conductivity",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/thermodynamics/specific-heat-thermal-conductivity/",
+      "elapsed_ms": 1882,
+      "bytes_read": 120893,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C 2027: Mechanics & E&M Guide",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/thermodynamics/thermal-energy-transfer-equilibrium/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/",
       "status": 200,
-      "elapsed_ms": 2897,
-      "bytes_read": 98128,
-      "issues": [],
-      "title": "AP Physics 2 9.3: Thermal Transfer & Equilibrium",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/thermodynamics/thermal-energy-transfer-equilibrium/",
+      "elapsed_ms": 1867,
+      "bytes_read": 109029,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C: Electricity & Magnetism 2027 Study Guide",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/units/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/",
       "status": 200,
-      "elapsed_ms": 2568,
-      "bytes_read": 102935,
-      "issues": [],
-      "title": "AP Physics 2 Units 2027: All 7 Units & 46 Topics",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/units/",
+      "elapsed_ms": 1877,
+      "bytes_read": 99266,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 10.1: Electrostatics with Conductors",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/capacitors/",
+      "status": 200,
+      "elapsed_ms": 1793,
+      "bytes_read": 114367,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 10.3: Capacitors",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/capacitors/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/dielectrics/",
+      "status": 200,
+      "elapsed_ms": 1698,
+      "bytes_read": 116026,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 10.4: Dielectrics",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/dielectrics/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/redistribution-charge-between-conductors/",
+      "status": 200,
+      "elapsed_ms": 1989,
+      "bytes_read": 114153,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 10.2: Charge Redistribution",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/redistribution-charge-between-conductors/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/",
+      "status": 200,
+      "elapsed_ms": 1794,
+      "bytes_read": 117357,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M Unit 8: Charges, Fields & Gauss’s Law 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/conservation-charge-charging/",
+      "status": 200,
+      "elapsed_ms": 1870,
+      "bytes_read": 108386,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 8.2: Conservation of Charge & Charging",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/conservation-charge-charging/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-charge-force/",
+      "status": 200,
+      "elapsed_ms": 1854,
+      "bytes_read": 109277,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 8.1: Electric Charge and Electric Force",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-charge-force/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-fields-charge-distributions/",
+      "status": 200,
+      "elapsed_ms": 1929,
+      "bytes_read": 109010,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 8.4: Electric Fields of Charge Distributions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-fields-charge-distributions/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-fields/",
+      "status": 200,
+      "elapsed_ms": 1748,
+      "bytes_read": 109483,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 8.3: Electric Fields",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-fields/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-flux/",
+      "status": 200,
+      "elapsed_ms": 1730,
+      "bytes_read": 107101,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 8.5: Electric Flux",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-flux/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/gauss-law/",
+      "status": 200,
+      "elapsed_ms": 1792,
+      "bytes_read": 108864,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 8.6: Gauss's Law",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/gauss-law/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/",
+      "status": 200,
+      "elapsed_ms": 1709,
+      "bytes_read": 99550,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 11.2: Simple Circuits",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/compound-direct-current-circuits/",
+      "status": 200,
+      "elapsed_ms": 1605,
+      "bytes_read": 119975,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 11.5: Compound Direct Current Circuits",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/compound-direct-current-circuits/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/electric-current/",
+      "status": 200,
+      "elapsed_ms": 1615,
+      "bytes_read": 114704,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 11.1: Electric Current",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/electric-current/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/electric-power/",
+      "status": 200,
+      "elapsed_ms": 3702,
+      "bytes_read": 114690,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 11.4: Electric Power",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/electric-power/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/kirchhoffs-junction-rule/",
+      "status": 200,
+      "elapsed_ms": 3102,
+      "bytes_read": 117361,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 11.7: Kirchhoff’s Junction Rule",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/kirchhoffs-junction-rule/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/kirchhoffs-loop-rule/",
+      "status": 200,
+      "elapsed_ms": 2286,
+      "bytes_read": 119549,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 11.6: Kirchhoff’s Loop Rule",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/kirchhoffs-loop-rule/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/resistance-resistivity-ohms-law/",
+      "status": 200,
+      "elapsed_ms": 1895,
+      "bytes_read": 117714,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 11.3: Resistance, Resistivity, and Ohm’s Law",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/resistance-resistivity-ohms-law/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/resistor-capacitor-circuits/",
+      "status": 200,
+      "elapsed_ms": 1813,
+      "bytes_read": 123548,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 11.8: Resistor-Capacitor (RC) Circuits",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/resistor-capacitor-circuits/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-potential/",
+      "status": 200,
+      "elapsed_ms": 1756,
+      "bytes_read": 99126,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 9.2: Electric Potential",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-potential/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-potential/conservation-electric-energy/",
+      "status": 200,
+      "elapsed_ms": 1780,
+      "bytes_read": 114576,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 9.3: Conservation of Electric Energy",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-potential/conservation-electric-energy/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-potential/electric-potential-energy/",
+      "status": 200,
+      "elapsed_ms": 1662,
+      "bytes_read": 113791,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 9.1: Electric Potential Energy",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-potential/electric-potential-energy/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/",
+      "status": 200,
+      "elapsed_ms": 1737,
+      "bytes_read": 104359,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 13.1: Magnetic Flux",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/faradays-law-electromagnetic-induction/",
+      "status": 200,
+      "elapsed_ms": 1694,
+      "bytes_read": 123592,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 13.2: Electromagnetic Induction",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/faradays-law-electromagnetic-induction/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/induced-currents-magnetic-forces/",
+      "status": 200,
+      "elapsed_ms": 1840,
+      "bytes_read": 125152,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 13.3: Induced Currents and Magnetic Forces",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/induced-currents-magnetic-forces/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/inductance/",
+      "status": 200,
+      "elapsed_ms": 1615,
+      "bytes_read": 119431,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 13.4: Inductance",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/inductance/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/lc-circuits/",
+      "status": 200,
+      "elapsed_ms": 1708,
+      "bytes_read": 123570,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 13.6: LC Circuits",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/lc-circuits/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/lr-circuits/",
+      "status": 200,
+      "elapsed_ms": 1717,
+      "bytes_read": 119849,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 13.5: LR Circuits",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/lr-circuits/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/exam-date/",
+      "status": 200,
+      "elapsed_ms": 1700,
+      "bytes_read": 96197,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M Exam Date 2027: May 5",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/exam-date/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/exam-format/",
+      "status": 200,
+      "elapsed_ms": 1682,
+      "bytes_read": 100832,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M Exam Format 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/exam-format/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/formula-sheet/",
+      "status": 200,
+      "elapsed_ms": 1867,
+      "bytes_read": 165502,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M Formula Sheet 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/formula-sheet/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/frq-practice/",
+      "status": 200,
+      "elapsed_ms": 1727,
+      "bytes_read": 87239,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M FRQ Practice 2027 | 124 Questions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/frq-practice/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/",
+      "status": 200,
+      "elapsed_ms": 1606,
+      "bytes_read": 104862,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 12.1: Magnetic Fields",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/amperes-law/",
+      "status": 200,
+      "elapsed_ms": 1553,
+      "bytes_read": 125378,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 12.4: Ampère’s Law",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/amperes-law/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/magnetic-fields-current-carrying-wires-biot-savart-law/",
+      "status": 200,
+      "elapsed_ms": 1620,
+      "bytes_read": 123755,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 12.3: Current-Generated Magnetic Fields",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/magnetic-fields-current-carrying-wires-biot-savart-law/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/magnetism-moving-charges/",
+      "status": 200,
+      "elapsed_ms": 1597,
+      "bytes_read": 124022,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M 12.2: Magnetism and Moving Charges",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/magnetism-moving-charges/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/mcq-practice/",
+      "status": 200,
+      "elapsed_ms": 1479,
+      "bytes_read": 86894,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M MCQ Practice 2027 | 1,302 Questions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/mcq-practice/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/model-exams/",
+      "status": 200,
+      "elapsed_ms": 1508,
+      "bytes_read": 85031,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M Model Exams 2027 | 5 Full Tests",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/model-exams/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-10-conductors-capacitors/",
+      "status": 200,
+      "elapsed_ms": 1849,
+      "bytes_read": 100639,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M Unit 10: Conductors & Capacitors 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-10-conductors-capacitors/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-11-electric-circuits/",
+      "status": 200,
+      "elapsed_ms": 1586,
+      "bytes_read": 104232,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M Unit 11: Electric Circuits 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-11-electric-circuits/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-12-magnetic-fields-electromagnetism/",
+      "status": 200,
+      "elapsed_ms": 1467,
+      "bytes_read": 100493,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M Unit 12: Magnetic Fields & Electromagnetism 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-12-magnetic-fields-electromagnetism/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-13-electromagnetic-induction/",
+      "status": 200,
+      "elapsed_ms": 1483,
+      "bytes_read": 102776,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M Unit 13: Electromagnetic Induction 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-13-electromagnetic-induction/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-9-electric-potential/",
+      "status": 200,
+      "elapsed_ms": 1527,
+      "bytes_read": 99348,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M Unit 9: Electric Potential 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-9-electric-potential/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/units/",
+      "status": 200,
+      "elapsed_ms": 1527,
+      "bytes_read": 107111,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C E&M Units 2027: All 6 Units",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/units/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/exam-date/",
+      "status": 200,
+      "elapsed_ms": 4148,
+      "bytes_read": 96533,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Exam Dates 2027: Mechanics & E&M",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/exam-date/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/exam-format/",
+      "status": 200,
+      "elapsed_ms": 1838,
+      "bytes_read": 98943,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Exam Format 2027: Both Exams",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/exam-format/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/formula-sheet/",
+      "status": 200,
+      "elapsed_ms": 1896,
+      "bytes_read": 235525,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Formula & Equation Sheet 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/formula-sheet/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/frq-self-grader/",
+      "status": 200,
+      "elapsed_ms": 1750,
+      "bytes_read": 85954,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C FRQ Self-Grader 2027 | Rubric Practice",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/frq-self-grader/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/frq/",
+      "status": 200,
+      "elapsed_ms": 1557,
+      "bytes_read": 108004,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C FRQ Guide 2027: All 4 Question Types",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/frq/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/is-it-hard/",
+      "status": 200,
+      "elapsed_ms": 1794,
+      "bytes_read": 100039,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "Is AP Physics C Hard? Mechanics vs E&M 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/is-it-hard/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/labs/",
+      "status": 200,
+      "elapsed_ms": 2009,
+      "bytes_read": 262195,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Labs & Investigations 2027: Mechanics + E&M",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/labs/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/",
+      "status": 200,
+      "elapsed_ms": 1724,
+      "bytes_read": 105277,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C: Mechanics 2027 Study Guide",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/",
+      "status": 200,
+      "elapsed_ms": 1473,
+      "bytes_read": 98331,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 6.1: Rotational Kinetic Energy",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/angular-momentum-angular-impulse/",
+      "status": 200,
+      "elapsed_ms": 1695,
+      "bytes_read": 115165,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 6.3: Angular Momentum and Angular Impulse",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/angular-momentum-angular-impulse/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/conservation-angular-momentum/",
+      "status": 200,
+      "elapsed_ms": 1528,
+      "bytes_read": 114413,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 6.4: Conservation of Angular Momentum",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/conservation-angular-momentum/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/motion-orbiting-satellites/",
+      "status": 200,
+      "elapsed_ms": 1463,
+      "bytes_read": 115715,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 6.6: Motion of Orbiting Satellites",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/motion-orbiting-satellites/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/rolling/",
+      "status": 200,
+      "elapsed_ms": 1733,
+      "bytes_read": 115552,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 6.5: Rolling",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/rolling/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/torque-work/",
+      "status": 200,
+      "elapsed_ms": 1443,
+      "bytes_read": 113950,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 6.2: Torque and Work",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/torque-work/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/exam-date/",
+      "status": 200,
+      "elapsed_ms": 2760,
+      "bytes_read": 95892,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics Exam Date 2027: May 3",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/exam-date/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/exam-format/",
+      "status": 200,
+      "elapsed_ms": 3864,
+      "bytes_read": 99620,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics Exam Format 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/exam-format/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/",
+      "status": 200,
+      "elapsed_ms": 2541,
+      "bytes_read": 116296,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics Unit 2: Force & Dynamics 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/circular-motion/",
+      "status": 200,
+      "elapsed_ms": 4276,
+      "bytes_read": 110239,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 2.10: Circular Motion",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/circular-motion/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/forces-free-body-diagrams/",
+      "status": 200,
+      "elapsed_ms": 4412,
+      "bytes_read": 107685,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 2.2: Forces and Free-Body Diagrams",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/forces-free-body-diagrams/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/gravitational-force/",
+      "status": 200,
+      "elapsed_ms": 1940,
+      "bytes_read": 109394,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 2.6: Gravitational Force",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/gravitational-force/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/kinetic-static-friction/",
+      "status": 200,
+      "elapsed_ms": 1744,
+      "bytes_read": 107847,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 2.7: Kinetic and Static Friction",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/kinetic-static-friction/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/newtons-first-law/",
+      "status": 200,
+      "elapsed_ms": 1607,
+      "bytes_read": 102781,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 2.4: Newton's First Law",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/newtons-first-law/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/newtons-second-law/",
+      "status": 200,
+      "elapsed_ms": 1543,
+      "bytes_read": 107881,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 2.5: Newton's Second Law",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/newtons-second-law/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/newtons-third-law/",
+      "status": 200,
+      "elapsed_ms": 1441,
+      "bytes_read": 107087,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 2.3: Newton's Third Law",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/newtons-third-law/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/resistive-forces/",
+      "status": 200,
+      "elapsed_ms": 1611,
+      "bytes_read": 108020,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 2.9: Resistive Forces",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/resistive-forces/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/spring-forces/",
+      "status": 200,
+      "elapsed_ms": 1721,
+      "bytes_read": 106760,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 2.8: Spring Forces",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/spring-forces/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/systems-center-of-mass/",
+      "status": 200,
+      "elapsed_ms": 2583,
+      "bytes_read": 108582,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 2.1: Systems and Center of Mass",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/systems-center-of-mass/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/formula-sheet/",
+      "status": 200,
+      "elapsed_ms": 1865,
+      "bytes_read": 167938,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics Formula Sheet 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/formula-sheet/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/frq-practice/",
+      "status": 200,
+      "elapsed_ms": 1739,
+      "bytes_read": 86959,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics FRQ Practice 2027 | 164 Questions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/frq-practice/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/",
+      "status": 200,
+      "elapsed_ms": 1583,
+      "bytes_read": 112445,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics Unit 1: Kinematics 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/displacement-velocity-acceleration/",
+      "status": 200,
+      "elapsed_ms": 1862,
+      "bytes_read": 111889,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 1.2: Displacement, Velocity & Acceleration",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/displacement-velocity-acceleration/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/motion-two-three-dimensions/",
+      "status": 200,
+      "elapsed_ms": 1714,
+      "bytes_read": 103555,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 1.5: Motion in Two or Three Dimensions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/motion-two-three-dimensions/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/reference-frames-relative-motion/",
+      "status": 200,
+      "elapsed_ms": 1930,
+      "bytes_read": 103747,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 1.4: Reference Frames and Relative Motion",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/reference-frames-relative-motion/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/representing-motion/",
+      "status": 200,
+      "elapsed_ms": 1789,
+      "bytes_read": 106880,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 1.3: Representing Motion",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/representing-motion/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/scalars-vectors/",
+      "status": 200,
+      "elapsed_ms": 1566,
+      "bytes_read": 112675,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 1.1: Scalars and Vectors",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/scalars-vectors/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/",
+      "status": 200,
+      "elapsed_ms": 1597,
+      "bytes_read": 96911,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 4.1: Linear Momentum",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/change-momentum-impulse/",
+      "status": 200,
+      "elapsed_ms": 1517,
+      "bytes_read": 111637,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 4.2: Change in Momentum and Impulse",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/change-momentum-impulse/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/conservation-linear-momentum/",
+      "status": 200,
+      "elapsed_ms": 1581,
+      "bytes_read": 113786,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 4.3: Conservation of Linear Momentum",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/conservation-linear-momentum/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/elastic-inelastic-collisions/",
+      "status": 200,
+      "elapsed_ms": 1569,
+      "bytes_read": 113436,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 4.4: Elastic and Inelastic Collisions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/elastic-inelastic-collisions/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/mcq-practice/",
+      "status": 200,
+      "elapsed_ms": 1454,
+      "bytes_read": 86605,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics MCQ Practice 2027 | 1,722 Questions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/mcq-practice/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/model-exams/",
+      "status": 200,
+      "elapsed_ms": 1762,
+      "bytes_read": 86209,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics Model Exams 2027 | 5 Full Tests",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/model-exams/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/",
+      "status": 200,
+      "elapsed_ms": 1510,
+      "bytes_read": 97055,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 7.1: Defining Simple Harmonic Motion",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/energy-simple-harmonic-oscillators/",
+      "status": 200,
+      "elapsed_ms": 1623,
+      "bytes_read": 113903,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 7.4: Energy of Simple Harmonic Oscillators",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/energy-simple-harmonic-oscillators/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/frequency-period-shm/",
+      "status": 200,
+      "elapsed_ms": 1779,
+      "bytes_read": 113416,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 7.2: Frequency and Period of SHM",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/frequency-period-shm/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/representing-analyzing-shm/",
+      "status": 200,
+      "elapsed_ms": 1627,
+      "bytes_read": 114634,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 7.3: Representing and Analyzing SHM",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/representing-analyzing-shm/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/simple-physical-pendulums/",
+      "status": 200,
+      "elapsed_ms": 1611,
+      "bytes_read": 115594,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 7.5: Simple and Physical Pendulums",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/simple-physical-pendulums/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/",
+      "status": 200,
+      "elapsed_ms": 1886,
+      "bytes_read": 96872,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 5.1: Rotational Kinematics",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/connecting-linear-rotational-motion/",
+      "status": 200,
+      "elapsed_ms": 1770,
+      "bytes_read": 112222,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 5.2: Linear & Rotational Motion",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/connecting-linear-rotational-motion/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/newtons-second-law-rotational-form/",
+      "status": 200,
+      "elapsed_ms": 1708,
+      "bytes_read": 114881,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 5.6: Rotational Newton’s Second Law",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/newtons-second-law-rotational-form/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/rotational-equilibrium-newtons-first-law/",
+      "status": 200,
+      "elapsed_ms": 1566,
+      "bytes_read": 113495,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 5.5: Rotational Equilibrium",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/rotational-equilibrium-newtons-first-law/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/rotational-inertia/",
+      "status": 200,
+      "elapsed_ms": 1562,
+      "bytes_read": 112733,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 5.4: Rotational Inertia",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/rotational-inertia/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/torque/",
+      "status": 200,
+      "elapsed_ms": 1661,
+      "bytes_read": 112445,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 5.3: Torque",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/torque/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-4-linear-momentum/",
+      "status": 200,
+      "elapsed_ms": 1623,
+      "bytes_read": 99168,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics Unit 4: Linear Momentum 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-4-linear-momentum/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-5-torque-rotational-dynamics/",
+      "status": 200,
+      "elapsed_ms": 1726,
+      "bytes_read": 101563,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics Unit 5: Torque & Rotational Dynamics 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-5-torque-rotational-dynamics/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-6-rotating-systems/",
+      "status": 200,
+      "elapsed_ms": 1512,
+      "bytes_read": 101043,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics Unit 6: Rotating Systems 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-6-rotating-systems/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-7-oscillations/",
+      "status": 200,
+      "elapsed_ms": 1656,
+      "bytes_read": 98994,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics Unit 7: Oscillations 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-7-oscillations/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/units/",
+      "status": 200,
+      "elapsed_ms": 1724,
+      "bytes_read": 107646,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics Units 2027: All 7 Units",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/units/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/",
+      "status": 200,
+      "elapsed_ms": 2990,
+      "bytes_read": 113821,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics Unit 3: Work, Energy & Power 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/conservation-energy/",
+      "status": 200,
+      "elapsed_ms": 1991,
+      "bytes_read": 116516,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 3.4: Conservation of Energy",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/conservation-energy/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/potential-energy/",
+      "status": 200,
+      "elapsed_ms": 1976,
+      "bytes_read": 115704,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 3.3: Potential Energy",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/potential-energy/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/power/",
+      "status": 200,
+      "elapsed_ms": 1822,
+      "bytes_read": 112419,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 3.5: Power",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/power/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/translational-kinetic-energy/",
+      "status": 200,
+      "elapsed_ms": 2169,
+      "bytes_read": 109591,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Physics C Mechanics 3.1: Translational Kinetic Energy",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/translational-kinetic-energy/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     }
