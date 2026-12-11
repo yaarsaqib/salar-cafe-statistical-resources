@@ -1,17 +1,18 @@
 {
-  "date": "2026-12-10",
-  "generated_utc": "2026-12-10T18:09:12.780401+00:00",
+  "date": "2026-12-11",
+  "generated_utc": "2026-12-11T19:32:45.906158+00:00",
   "website": "https://onlineinternetcafe.com",
   "catalog_url_count": 3165,
-  "catalog_generated_utc": "2026-12-10T16:56:38+00:00",
+  "catalog_generated_utc": "2026-12-11T18:18:11+00:00",
   "catalog_warnings": [],
-  "batch_slot": 2,
+  "batch_slot": 3,
   "batch_count": 27,
   "checked": 125,
   "http_200": 125,
-  "flagged": 108,
+  "flagged": 13,
   "issue_counts": {
-    "missing_h1": 108
+    "missing_h1": 9,
+    "multiple_h1": 4
   },
   "wordpress": {
     "pages": 2525,
@@ -20,12 +21,12 @@
   "ga4": {
     "status": "not_configured"
   },
-  "previous_report_date": "2026-12-09",
+  "previous_report_date": "2026-12-10",
   "pages": [
     {
       "url": "https://onlineinternetcafe.com/",
       "status": 200,
-      "elapsed_ms": 126,
+      "elapsed_ms": 212,
       "bytes_read": 117343,
       "issues": [],
       "title": "Statistical Analysis Online: Free Tools & Guides | Salar Cafe",
@@ -37,7 +38,7 @@
     {
       "url": "https://onlineinternetcafe.com/statistical-calculators/",
       "status": 200,
-      "elapsed_ms": 5694,
+      "elapsed_ms": 318,
       "bytes_read": 1832859,
       "issues": [],
       "title": "Free Online Statistical Calculators & Analysis Studio",
@@ -49,7 +50,7 @@
     {
       "url": "https://onlineinternetcafe.com/web-calculators/",
       "status": 200,
-      "elapsed_ms": 1181,
+      "elapsed_ms": 319,
       "bytes_read": 113040,
       "issues": [],
       "title": "Web Calculators | Salar Cafe",
@@ -61,7 +62,7 @@
     {
       "url": "https://onlineinternetcafe.com/ap-score-calculator/",
       "status": 200,
-      "elapsed_ms": 1008,
+      "elapsed_ms": 342,
       "bytes_read": 109498,
       "issues": [],
       "title": "AP Score Calculator 2027: 40 Subject Guides | Salar Cafe",
@@ -73,7 +74,7 @@
     {
       "url": "https://onlineinternetcafe.com/differential-equation-solver/",
       "status": 200,
-      "elapsed_ms": 1130,
+      "elapsed_ms": 313,
       "bytes_read": 88496,
       "issues": [],
       "title": "Differential Equation Solver: ODE, PDE & Derivatives",
@@ -83,1660 +84,1470 @@
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/work/",
       "status": 200,
-      "elapsed_ms": 1090,
-      "bytes_read": 96074,
-      "issues": [],
-      "title": "AP Physics 2 Unit 14: Waves, Sound, and Physical Optics",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/boundary-behavior-polarization/",
-      "status": 200,
-      "elapsed_ms": 947,
-      "bytes_read": 99063,
-      "issues": [],
-      "title": "AP Physics 2 14.3: Wave Boundaries & Polarization",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/boundary-behavior-polarization/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/diffraction/",
-      "status": 200,
-      "elapsed_ms": 1092,
-      "bytes_read": 97821,
-      "issues": [],
-      "title": "AP Physics 2 14.7: Diffraction",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/diffraction/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/doppler-effect/",
-      "status": 200,
-      "elapsed_ms": 1013,
-      "bytes_read": 98141,
-      "issues": [],
-      "title": "AP Physics 2 14.5: The Doppler Effect",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/doppler-effect/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/double-slit-diffraction-gratings/",
-      "status": 200,
-      "elapsed_ms": 1099,
-      "bytes_read": 98630,
-      "issues": [],
-      "title": "AP Physics 2 14.8: Double-Slit Interference & Gratings",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/double-slit-diffraction-gratings/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/electromagnetic-waves/",
-      "status": 200,
-      "elapsed_ms": 942,
-      "bytes_read": 98571,
-      "issues": [],
-      "title": "AP Physics 2 14.4: Electromagnetic Waves",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/electromagnetic-waves/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/periodic-waves/",
-      "status": 200,
-      "elapsed_ms": 824,
-      "bytes_read": 97538,
-      "issues": [],
-      "title": "AP Physics 2 14.2: Periodic Waves",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/periodic-waves/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/thin-film-interference/",
-      "status": 200,
-      "elapsed_ms": 977,
-      "bytes_read": 99582,
-      "issues": [],
-      "title": "AP Physics 2 14.9: Thin-Film Interference",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/thin-film-interference/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/wave-interference-standing-waves/",
-      "status": 200,
-      "elapsed_ms": 930,
-      "bytes_read": 99016,
-      "issues": [],
-      "title": "AP Physics 2 14.6: Interference & Standing Waves",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/wave-interference-standing-waves/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/wave-pulses-waves/",
-      "status": 200,
-      "elapsed_ms": 992,
-      "bytes_read": 99312,
-      "issues": [],
-      "title": "AP Physics 2 14.1: Properties of Wave Pulses and Waves",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-2/waves-sound-physical-optics/wave-pulses-waves/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c-electricity-magnetism-score-calculator/",
-      "status": 200,
-      "elapsed_ms": 957,
-      "bytes_read": 99576,
-      "issues": [],
-      "title": "AP Physics C: Electricity and Magnetism Score Calculator 2027 | Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c-electricity-magnetism-score-calculator/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c-mechanics-score-calculator/",
-      "status": 200,
-      "elapsed_ms": 731,
-      "bytes_read": 99133,
-      "issues": [],
-      "title": "AP Physics C: Mechanics Score Calculator 2027 | Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c-mechanics-score-calculator/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/",
-      "status": 200,
-      "elapsed_ms": 1882,
-      "bytes_read": 120893,
+      "elapsed_ms": 302,
+      "bytes_read": 111090,
       "issues": [
         "missing_h1"
       ],
-      "title": "AP Physics C 2027: Mechanics & E&M Guide",
+      "title": "AP Physics C Mechanics 3.2: Work",
       "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/work/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c/practice-test/",
       "status": 200,
-      "elapsed_ms": 1867,
-      "bytes_read": 109029,
+      "elapsed_ms": 336,
+      "bytes_read": 89468,
       "issues": [
         "missing_h1"
       ],
-      "title": "AP Physics C: Electricity & Magnetism 2027 Study Guide",
+      "title": "AP Physics C Practice Test 2027: Mechanics or E&M",
       "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/practice-test/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c/prerequisites/",
       "status": 200,
-      "elapsed_ms": 1877,
-      "bytes_read": 99266,
+      "elapsed_ms": 339,
+      "bytes_read": 101239,
       "issues": [
         "missing_h1"
       ],
-      "title": "AP Physics C E&M 10.1: Electrostatics with Conductors",
+      "title": "AP Physics C Prerequisites 2027: Calculus, Mechanics & Readiness",
       "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/prerequisites/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/capacitors/",
-      "status": 200,
-      "elapsed_ms": 1793,
-      "bytes_read": 114367,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 10.3: Capacitors",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/capacitors/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/dielectrics/",
-      "status": 200,
-      "elapsed_ms": 1698,
-      "bytes_read": 116026,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 10.4: Dielectrics",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/dielectrics/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/redistribution-charge-between-conductors/",
-      "status": 200,
-      "elapsed_ms": 1989,
-      "bytes_read": 114153,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 10.2: Charge Redistribution",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/conductors-capacitors/redistribution-charge-between-conductors/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/",
-      "status": 200,
-      "elapsed_ms": 1794,
-      "bytes_read": 117357,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M Unit 8: Charges, Fields & Gauss’s Law 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/conservation-charge-charging/",
-      "status": 200,
-      "elapsed_ms": 1870,
-      "bytes_read": 108386,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 8.2: Conservation of Charge & Charging",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/conservation-charge-charging/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-charge-force/",
-      "status": 200,
-      "elapsed_ms": 1854,
-      "bytes_read": 109277,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 8.1: Electric Charge and Electric Force",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-charge-force/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-fields-charge-distributions/",
-      "status": 200,
-      "elapsed_ms": 1929,
-      "bytes_read": 109010,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 8.4: Electric Fields of Charge Distributions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-fields-charge-distributions/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-fields/",
-      "status": 200,
-      "elapsed_ms": 1748,
-      "bytes_read": 109483,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 8.3: Electric Fields",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-fields/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-flux/",
-      "status": 200,
-      "elapsed_ms": 1730,
-      "bytes_read": 107101,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 8.5: Electric Flux",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/electric-flux/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/gauss-law/",
-      "status": 200,
-      "elapsed_ms": 1792,
-      "bytes_read": 108864,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 8.6: Gauss's Law",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-charges-fields-gauss-law/gauss-law/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/",
-      "status": 200,
-      "elapsed_ms": 1709,
-      "bytes_read": 99550,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 11.2: Simple Circuits",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/compound-direct-current-circuits/",
-      "status": 200,
-      "elapsed_ms": 1605,
-      "bytes_read": 119975,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 11.5: Compound Direct Current Circuits",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/compound-direct-current-circuits/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/electric-current/",
-      "status": 200,
-      "elapsed_ms": 1615,
-      "bytes_read": 114704,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 11.1: Electric Current",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/electric-current/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/electric-power/",
-      "status": 200,
-      "elapsed_ms": 3702,
-      "bytes_read": 114690,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 11.4: Electric Power",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/electric-power/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/kirchhoffs-junction-rule/",
-      "status": 200,
-      "elapsed_ms": 3102,
-      "bytes_read": 117361,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 11.7: Kirchhoff’s Junction Rule",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/kirchhoffs-junction-rule/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/kirchhoffs-loop-rule/",
-      "status": 200,
-      "elapsed_ms": 2286,
-      "bytes_read": 119549,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 11.6: Kirchhoff’s Loop Rule",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/kirchhoffs-loop-rule/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/resistance-resistivity-ohms-law/",
-      "status": 200,
-      "elapsed_ms": 1895,
-      "bytes_read": 117714,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 11.3: Resistance, Resistivity, and Ohm’s Law",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/resistance-resistivity-ohms-law/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/resistor-capacitor-circuits/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c/review/",
       "status": 200,
       "elapsed_ms": 1813,
-      "bytes_read": 123548,
+      "bytes_read": 85603,
       "issues": [
         "missing_h1"
       ],
-      "title": "AP Physics C E&M 11.8: Resistor-Capacitor (RC) Circuits",
+      "title": "AP Physics C Review 2027 | Adaptive Mastery Dashboard",
       "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-circuits/resistor-capacitor-circuits/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/review/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-potential/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c/score-calculator/",
       "status": 200,
-      "elapsed_ms": 1756,
-      "bytes_read": 99126,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 9.2: Electric Potential",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-potential/",
+      "elapsed_ms": 1781,
+      "bytes_read": 98899,
+      "issues": [],
+      "title": "AP Physics C Score Calculator 2027: Mechanics or E&M",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-potential/conservation-electric-energy/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c/study-plan/",
       "status": 200,
-      "elapsed_ms": 1780,
-      "bytes_read": 114576,
+      "elapsed_ms": 335,
+      "bytes_read": 86159,
       "issues": [
         "missing_h1"
       ],
-      "title": "AP Physics C E&M 9.3: Conservation of Electric Energy",
+      "title": "AP Physics C Study Plan 2027 | Adaptive Mechanics & E&M",
       "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-potential/conservation-electric-energy/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/study-plan/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-potential/electric-potential-energy/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c/study-plan/30-day/",
       "status": 200,
-      "elapsed_ms": 1662,
-      "bytes_read": 113791,
+      "elapsed_ms": 345,
+      "bytes_read": 85393,
       "issues": [
         "missing_h1"
       ],
-      "title": "AP Physics C E&M 9.1: Electric Potential Energy",
+      "title": "AP Physics C 30-Day Study Plan 2027",
       "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electric-potential/electric-potential-energy/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/study-plan/30-day/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/",
-      "status": 200,
-      "elapsed_ms": 1737,
-      "bytes_read": 104359,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 13.1: Magnetic Flux",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/faradays-law-electromagnetic-induction/",
-      "status": 200,
-      "elapsed_ms": 1694,
-      "bytes_read": 123592,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 13.2: Electromagnetic Induction",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/faradays-law-electromagnetic-induction/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/induced-currents-magnetic-forces/",
-      "status": 200,
-      "elapsed_ms": 1840,
-      "bytes_read": 125152,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 13.3: Induced Currents and Magnetic Forces",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/induced-currents-magnetic-forces/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/inductance/",
-      "status": 200,
-      "elapsed_ms": 1615,
-      "bytes_read": 119431,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 13.4: Inductance",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/inductance/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/lc-circuits/",
-      "status": 200,
-      "elapsed_ms": 1708,
-      "bytes_read": 123570,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 13.6: LC Circuits",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/lc-circuits/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/lr-circuits/",
-      "status": 200,
-      "elapsed_ms": 1717,
-      "bytes_read": 119849,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 13.5: LR Circuits",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/electromagnetic-induction/lr-circuits/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/exam-date/",
-      "status": 200,
-      "elapsed_ms": 1700,
-      "bytes_read": 96197,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M Exam Date 2027: May 5",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/exam-date/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/exam-format/",
-      "status": 200,
-      "elapsed_ms": 1682,
-      "bytes_read": 100832,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M Exam Format 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/exam-format/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/formula-sheet/",
-      "status": 200,
-      "elapsed_ms": 1867,
-      "bytes_read": 165502,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M Formula Sheet 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/formula-sheet/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/frq-practice/",
-      "status": 200,
-      "elapsed_ms": 1727,
-      "bytes_read": 87239,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M FRQ Practice 2027 | 124 Questions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/frq-practice/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/",
-      "status": 200,
-      "elapsed_ms": 1606,
-      "bytes_read": 104862,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 12.1: Magnetic Fields",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/amperes-law/",
-      "status": 200,
-      "elapsed_ms": 1553,
-      "bytes_read": 125378,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M 12.4: Ampère’s Law",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/amperes-law/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/magnetic-fields-current-carrying-wires-biot-savart-law/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c/study-plan/last-minute-review/",
       "status": 200,
       "elapsed_ms": 1620,
-      "bytes_read": 123755,
+      "bytes_read": 85617,
       "issues": [
         "missing_h1"
       ],
-      "title": "AP Physics C E&M 12.3: Current-Generated Magnetic Fields",
+      "title": "AP Physics C Last-Minute Review 2027",
       "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/magnetic-fields-current-carrying-wires-biot-savart-law/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/study-plan/last-minute-review/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/magnetism-moving-charges/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c/study-plan/one-week-review/",
       "status": 200,
-      "elapsed_ms": 1597,
-      "bytes_read": 124022,
+      "elapsed_ms": 1575,
+      "bytes_read": 85033,
       "issues": [
         "missing_h1"
       ],
-      "title": "AP Physics C E&M 12.2: Magnetism and Moving Charges",
+      "title": "AP Physics C One-Week Review 2027",
       "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/magnetic-fields-electromagnetism/magnetism-moving-charges/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/study-plan/one-week-review/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/mcq-practice/",
+      "url": "https://onlineinternetcafe.com/ap-physics-c/units/",
       "status": 200,
-      "elapsed_ms": 1479,
-      "bytes_read": 86894,
+      "elapsed_ms": 320,
+      "bytes_read": 102878,
       "issues": [
         "missing_h1"
       ],
-      "title": "AP Physics C E&M MCQ Practice 2027 | 1,302 Questions",
+      "title": "AP Physics C Units 2027: Mechanics + E&M",
       "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/mcq-practice/",
+      "canonical": "https://onlineinternetcafe.com/ap-physics-c/units/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/model-exams/",
+      "url": "https://onlineinternetcafe.com/ap-precalculus-score-calculator/",
       "status": 200,
-      "elapsed_ms": 1508,
-      "bytes_read": 85031,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M Model Exams 2027 | 5 Full Tests",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/model-exams/",
+      "elapsed_ms": 315,
+      "bytes_read": 99331,
+      "issues": [],
+      "title": "AP Precalculus Score Calculator 2027 | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-precalculus-score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-10-conductors-capacitors/",
+      "url": "https://onlineinternetcafe.com/ap-psychology-score-calculator/",
       "status": 200,
-      "elapsed_ms": 1849,
-      "bytes_read": 100639,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M Unit 10: Conductors & Capacitors 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-10-conductors-capacitors/",
+      "elapsed_ms": 306,
+      "bytes_read": 98777,
+      "issues": [],
+      "title": "AP Psychology Score Calculator 2027 | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-psychology-score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-11-electric-circuits/",
+      "url": "https://onlineinternetcafe.com/ap-research-score-calculator/",
       "status": 200,
-      "elapsed_ms": 1586,
-      "bytes_read": 104232,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M Unit 11: Electric Circuits 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-11-electric-circuits/",
+      "elapsed_ms": 335,
+      "bytes_read": 99419,
+      "issues": [],
+      "title": "AP Research Portfolio Scoring 2027 | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-research-score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-12-magnetic-fields-electromagnetism/",
+      "url": "https://onlineinternetcafe.com/ap-seminar-score-calculator/",
       "status": 200,
-      "elapsed_ms": 1467,
-      "bytes_read": 100493,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M Unit 12: Magnetic Fields & Electromagnetism 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-12-magnetic-fields-electromagnetism/",
+      "elapsed_ms": 336,
+      "bytes_read": 100664,
+      "issues": [],
+      "title": "AP Seminar Portfolio Scoring 2027 | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-seminar-score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-13-electromagnetic-induction/",
+      "url": "https://onlineinternetcafe.com/ap-spanish-language-score-calculator/",
       "status": 200,
-      "elapsed_ms": 1483,
-      "bytes_read": 102776,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M Unit 13: Electromagnetic Induction 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-13-electromagnetic-induction/",
+      "elapsed_ms": 345,
+      "bytes_read": 101120,
+      "issues": [],
+      "title": "AP Spanish Language and Culture Score Calculator 2027 | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-spanish-language-score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-9-electric-potential/",
+      "url": "https://onlineinternetcafe.com/ap-spanish-literature-score-calculator/",
       "status": 200,
-      "elapsed_ms": 1527,
-      "bytes_read": 99348,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M Unit 9: Electric Potential 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/unit-9-electric-potential/",
+      "elapsed_ms": 321,
+      "bytes_read": 100853,
+      "issues": [],
+      "title": "AP Spanish Literature and Culture Score Calculator 2027 | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-spanish-literature-score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/units/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-book/",
       "status": 200,
-      "elapsed_ms": 1527,
-      "bytes_read": 107111,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C E&M Units 2027: All 6 Units",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/electricity-magnetism/units/",
+      "elapsed_ms": 335,
+      "bytes_read": 120187,
+      "issues": [],
+      "title": "AP Statistics Book 2027: Free 5-Unit Study Guide & Practice",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-book/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/exam-date/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-course-and-exam-description/",
       "status": 200,
-      "elapsed_ms": 4148,
-      "bytes_read": 96533,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Exam Dates 2027: Mechanics & E&M",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/exam-date/",
+      "elapsed_ms": 345,
+      "bytes_read": 117811,
+      "issues": [],
+      "title": "AP Statistics CED 2026–27: 55 Topics & 2027 Exam",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-course-and-exam-description/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/exam-format/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-exam-2025/",
       "status": 200,
-      "elapsed_ms": 1838,
-      "bytes_read": 98943,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Exam Format 2027: Both Exams",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/exam-format/",
+      "elapsed_ms": 702,
+      "bytes_read": 113922,
+      "issues": [],
+      "title": "AP Statistics Exam 2025 vs 2027: What Changed",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-exam-2025/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/formula-sheet/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-exam-calculator/",
       "status": 200,
-      "elapsed_ms": 1896,
-      "bytes_read": 235525,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Formula & Equation Sheet 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/formula-sheet/",
+      "elapsed_ms": 311,
+      "bytes_read": 136606,
+      "issues": [],
+      "title": "AP Statistics Calculator 2027: 20 Methods, Desmos & TI-84",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-exam-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/frq-self-grader/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-exam-date/",
       "status": 200,
-      "elapsed_ms": 1750,
-      "bytes_read": 85954,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C FRQ Self-Grader 2027 | Rubric Practice",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/frq-self-grader/",
+      "elapsed_ms": 323,
+      "bytes_read": 128027,
+      "issues": [],
+      "title": "AP Statistics Exam Date 2027: May 11, Time & Late Testing",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-exam-date/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/frq/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-exam-format/",
       "status": 200,
-      "elapsed_ms": 1557,
-      "bytes_read": 108004,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C FRQ Guide 2027: All 4 Question Types",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/frq/",
+      "elapsed_ms": 314,
+      "bytes_read": 116822,
+      "issues": [],
+      "title": "AP Statistics Exam Format 2027: 42 MCQs, 4 FRQs & Bluebook",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-exam-format/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/is-it-hard/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-exam-practice-test/",
       "status": 200,
-      "elapsed_ms": 1794,
-      "bytes_read": 100039,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "Is AP Physics C Hard? Mechanics vs E&M 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/is-it-hard/",
+      "elapsed_ms": 334,
+      "bytes_read": 158895,
+      "issues": [],
+      "title": "AP Statistics Practice Test 2027: 42 MCQs + 4 FRQs",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-exam-practice-test/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/labs/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-exam-review/",
       "status": 200,
-      "elapsed_ms": 2009,
-      "bytes_read": 262195,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Labs & Investigations 2027: Mechanics + E&M",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/labs/",
+      "elapsed_ms": 341,
+      "bytes_read": 114910,
+      "issues": [],
+      "title": "AP Statistics Exam Review 2027: Complete 5-Unit Review",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-exam-review/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-exam-score-calculator/",
       "status": 200,
-      "elapsed_ms": 1724,
-      "bytes_read": 105277,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C: Mechanics 2027 Study Guide",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/",
+      "elapsed_ms": 314,
+      "bytes_read": 128413,
+      "issues": [],
+      "title": "AP Statistics Score Calculator 2027: 42 MCQs + 4 FRQs",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-exam-score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-exam/",
       "status": 200,
-      "elapsed_ms": 1473,
-      "bytes_read": 98331,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 6.1: Rotational Kinetic Energy",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/",
+      "elapsed_ms": 350,
+      "bytes_read": 228514,
+      "issues": [],
+      "title": "What Is the AP Statistics Exam? 2027 Dates, Registration, Format, Syllabus, and Scores - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-exam/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/angular-momentum-angular-impulse/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-final-exam-review/",
       "status": 200,
-      "elapsed_ms": 1695,
-      "bytes_read": 115165,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 6.3: Angular Momentum and Angular Impulse",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/angular-momentum-angular-impulse/",
+      "elapsed_ms": 333,
+      "bytes_read": 114594,
+      "issues": [],
+      "title": "AP Statistics Final Exam Review 2027: Semester & Midterm",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-final-exam-review/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/conservation-angular-momentum/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-formula-sheet/",
       "status": 200,
-      "elapsed_ms": 1528,
-      "bytes_read": 114413,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 6.4: Conservation of Angular Momentum",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/conservation-angular-momentum/",
+      "elapsed_ms": 352,
+      "bytes_read": 2289101,
+      "issues": [],
+      "title": "AP Statistics Formula Sheet 2027: Formulas and Tools - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-formula-sheet/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/motion-orbiting-satellites/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-frq-practice/",
       "status": 200,
-      "elapsed_ms": 1463,
-      "bytes_read": 115715,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 6.6: Motion of Orbiting Satellites",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/motion-orbiting-satellites/",
+      "elapsed_ms": 925,
+      "bytes_read": 346793,
+      "issues": [],
+      "title": "AP Statistics FRQ Practice 2027: 12 Sets, 48 FRQs",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-frq-practice/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/rolling/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-multiple-choice-practice/",
       "status": 200,
-      "elapsed_ms": 1733,
-      "bytes_read": 115552,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 6.5: Rolling",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/rolling/",
+      "elapsed_ms": 445,
+      "bytes_read": 113607,
+      "issues": [],
+      "title": "AP Statistics MCQ Practice 2027: 42-Question Sets + Answers",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-multiple-choice-practice/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/torque-work/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-online-resources/",
       "status": 200,
-      "elapsed_ms": 1443,
-      "bytes_read": 113950,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 6.2: Torque and Work",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/energy-momentum-rotating-systems/torque-work/",
+      "elapsed_ms": 1016,
+      "bytes_read": 111879,
+      "issues": [],
+      "title": "AP Statistics Online Resources 2027: Free Study Tools",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-online-resources/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/exam-date/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-past-exams/",
       "status": 200,
-      "elapsed_ms": 2760,
-      "bytes_read": 95892,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics Exam Date 2027: May 3",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/exam-date/",
+      "elapsed_ms": 741,
+      "bytes_read": 113454,
+      "issues": [],
+      "title": "AP Statistics Past Exams: 2027 Crosswalk to Released FRQs",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-past-exams/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/exam-format/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-practice-questions-by-topic/",
       "status": 200,
-      "elapsed_ms": 3864,
-      "bytes_read": 99620,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics Exam Format 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/exam-format/",
+      "elapsed_ms": 345,
+      "bytes_read": 111436,
+      "issues": [],
+      "title": "AP Statistics Practice by Topic 2027: All 55 CED Topics",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-practice-questions-by-topic/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-score-calculator/",
       "status": 200,
-      "elapsed_ms": 2541,
-      "bytes_read": 116296,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics Unit 2: Force & Dynamics 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/",
+      "elapsed_ms": 311,
+      "bytes_read": 98397,
+      "issues": [],
+      "title": "AP Statistics Score Calculator 2027 | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/circular-motion/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-teacher-review-activities/",
       "status": 200,
-      "elapsed_ms": 4276,
-      "bytes_read": 110239,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 2.10: Circular Motion",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/circular-motion/",
+      "elapsed_ms": 336,
+      "bytes_read": 116267,
+      "issues": [],
+      "title": "AP Statistics Teacher Review 2027: 12 Classroom Activities",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-teacher-review-activities/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/forces-free-body-diagrams/",
+      "url": "https://onlineinternetcafe.com/ap-statistics-test-day-rules/",
       "status": 200,
-      "elapsed_ms": 4412,
-      "bytes_read": 107685,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 2.2: Forces and Free-Body Diagrams",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/forces-free-body-diagrams/",
+      "elapsed_ms": 724,
+      "bytes_read": 112686,
+      "issues": [],
+      "title": "AP Statistics Test-Day Rules 2027: Bluebook & Calculator",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-statistics-test-day-rules/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/gravitational-force/",
+      "url": "https://onlineinternetcafe.com/ap-us-government-score-calculator/",
       "status": 200,
-      "elapsed_ms": 1940,
-      "bytes_read": 109394,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 2.6: Gravitational Force",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/gravitational-force/",
+      "elapsed_ms": 320,
+      "bytes_read": 102746,
+      "issues": [],
+      "title": "AP U.S. Government and Politics Score Calculator 2027 | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-us-government-score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/kinetic-static-friction/",
+      "url": "https://onlineinternetcafe.com/ap-us-history-score-calculator/",
       "status": 200,
-      "elapsed_ms": 1744,
-      "bytes_read": 107847,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 2.7: Kinetic and Static Friction",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/kinetic-static-friction/",
+      "elapsed_ms": 330,
+      "bytes_read": 100600,
+      "issues": [],
+      "title": "AP United States History Score Calculator 2027 | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-us-history-score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/newtons-first-law/",
+      "url": "https://onlineinternetcafe.com/ap-world-history-score-calculator/",
       "status": 200,
-      "elapsed_ms": 1607,
-      "bytes_read": 102781,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 2.4: Newton's First Law",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/newtons-first-law/",
+      "elapsed_ms": 306,
+      "bytes_read": 100365,
+      "issues": [],
+      "title": "AP World History: Modern Score Calculator 2027 | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap-world-history-score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/newtons-second-law/",
+      "url": "https://onlineinternetcafe.com/ap/",
       "status": 200,
-      "elapsed_ms": 1543,
-      "bytes_read": 107881,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 2.5: Newton's Second Law",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/newtons-second-law/",
+      "elapsed_ms": 670,
+      "bytes_read": 83635,
+      "issues": [],
+      "title": "AP Courses - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/newtons-third-law/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/",
       "status": 200,
-      "elapsed_ms": 1441,
-      "bytes_read": 107087,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 2.3: Newton's Third Law",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/newtons-third-law/",
+      "elapsed_ms": 1620,
+      "bytes_read": 85918,
+      "issues": [],
+      "title": "AP Biology 2027: Complete Study Guide & Practice - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/resistive-forces/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/calculator-rules/",
       "status": 200,
-      "elapsed_ms": 1611,
-      "bytes_read": 108020,
+      "elapsed_ms": 309,
+      "bytes_read": 81366,
       "issues": [
-        "missing_h1"
+        "multiple_h1"
       ],
-      "title": "AP Physics C Mechanics 2.9: Resistive Forces",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/resistive-forces/",
+      "title": "AP Biology Calculator & Technology Rules 2027 - Salar Cafe",
+      "h1_count": 2,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/calculator-rules/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/spring-forces/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/exam-date/",
       "status": 200,
-      "elapsed_ms": 1721,
-      "bytes_read": 106760,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 2.8: Spring Forces",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/spring-forces/",
+      "elapsed_ms": 1605,
+      "bytes_read": 80034,
+      "issues": [],
+      "title": "AP Biology Exam Date 2027 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/exam-date/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/systems-center-of-mass/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/exam-format/",
       "status": 200,
-      "elapsed_ms": 2583,
-      "bytes_read": 108582,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 2.1: Systems and Center of Mass",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/force-translational-dynamics/systems-center-of-mass/",
+      "elapsed_ms": 1641,
+      "bytes_read": 82300,
+      "issues": [],
+      "title": "AP Biology Exam Format 2027 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/exam-format/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/formula-sheet/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/exam-length/",
       "status": 200,
-      "elapsed_ms": 1865,
-      "bytes_read": 167938,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics Formula Sheet 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/formula-sheet/",
+      "elapsed_ms": 1466,
+      "bytes_read": 80039,
+      "issues": [],
+      "title": "How Long Is the AP Biology Exam in 2027? - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/exam-length/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/frq-practice/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/",
       "status": 200,
-      "elapsed_ms": 1739,
-      "bytes_read": 86959,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics FRQ Practice 2027 | 164 Questions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/frq-practice/",
+      "elapsed_ms": 1620,
+      "bytes_read": 84600,
+      "issues": [],
+      "title": "AP Biology Interactive Labs & Visual Explorations - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/bacterial-transformation-gene-expression-investigation/",
       "status": 200,
-      "elapsed_ms": 1583,
-      "bytes_read": 112445,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics Unit 1: Kinematics 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/",
+      "elapsed_ms": 1701,
+      "bytes_read": 131099,
+      "issues": [],
+      "title": "AP Biology Bacterial Transformation & Gene Expression Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/bacterial-transformation-gene-expression-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/displacement-velocity-acceleration/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/cell-communication-signal-transduction-investigation/",
       "status": 200,
-      "elapsed_ms": 1862,
-      "bytes_read": 111889,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 1.2: Displacement, Velocity & Acceleration",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/displacement-velocity-acceleration/",
+      "elapsed_ms": 2168,
+      "bytes_read": 130008,
+      "issues": [],
+      "title": "AP Biology Cell Communication & Signal Transduction Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/cell-communication-signal-transduction-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/motion-two-three-dimensions/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/cell-cycle-mitosis-microscopy-investigation/",
       "status": 200,
-      "elapsed_ms": 1714,
-      "bytes_read": 103555,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 1.5: Motion in Two or Three Dimensions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/motion-two-three-dimensions/",
+      "elapsed_ms": 4696,
+      "bytes_read": 130847,
+      "issues": [],
+      "title": "AP Biology Cell Cycle & Mitosis Microscopy Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/cell-cycle-mitosis-microscopy-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/reference-frames-relative-motion/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/cell-size-surface-area-diffusion-investigation/",
       "status": 200,
-      "elapsed_ms": 1930,
-      "bytes_read": 103747,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 1.4: Reference Frames and Relative Motion",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/reference-frames-relative-motion/",
+      "elapsed_ms": 2925,
+      "bytes_read": 129798,
+      "issues": [],
+      "title": "AP Biology Cell Size, Surface Area-to-Volume & Diffusion Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/cell-size-surface-area-diffusion-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/representing-motion/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/cellular-energetics-membrane-transport-systems-investigation/",
       "status": 200,
-      "elapsed_ms": 1789,
-      "bytes_read": 106880,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 1.3: Representing Motion",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/representing-motion/",
+      "elapsed_ms": 3706,
+      "bytes_read": 132910,
+      "issues": [],
+      "title": "AP Biology Cellular Energetics & Membrane Transport Systems Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/cellular-energetics-membrane-transport-systems-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/scalars-vectors/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/cellular-respiration-respirometry-evidence-investigation/",
       "status": 200,
-      "elapsed_ms": 1566,
-      "bytes_read": 112675,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 1.1: Scalars and Vectors",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/kinematics/scalars-vectors/",
+      "elapsed_ms": 2600,
+      "bytes_read": 131179,
+      "issues": [],
+      "title": "AP Biology Cellular Respiration, Respirometry & Evidence Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/cellular-respiration-respirometry-evidence-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/chi-square-quantitative-investigation/",
       "status": 200,
-      "elapsed_ms": 1597,
-      "bytes_read": 96911,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 4.1: Linear Momentum",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/",
+      "elapsed_ms": 2203,
+      "bytes_read": 129984,
+      "issues": [],
+      "title": "AP Biology Chi-Square & Quantitative Investigation Lab - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/chi-square-quantitative-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/change-momentum-impulse/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/community-interactions-biodiversity-disturbance-investigation/",
       "status": 200,
-      "elapsed_ms": 1517,
-      "bytes_read": 111637,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 4.2: Change in Momentum and Impulse",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/change-momentum-impulse/",
+      "elapsed_ms": 2049,
+      "bytes_read": 132719,
+      "issues": [],
+      "title": "AP Biology Community Interactions & Biodiversity Disturbance Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/community-interactions-biodiversity-disturbance-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/conservation-linear-momentum/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/dna-mutation-repair-gel-evidence-investigation/",
       "status": 200,
-      "elapsed_ms": 1581,
-      "bytes_read": 113786,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 4.3: Conservation of Linear Momentum",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/conservation-linear-momentum/",
+      "elapsed_ms": 1903,
+      "bytes_read": 129646,
+      "issues": [],
+      "title": "AP Biology DNA Mutation, Repair & Gel Evidence Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/dna-mutation-repair-gel-evidence-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/elastic-inelastic-collisions/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/dna-replication-mutation-cell-cycle-control-investigation/",
       "status": 200,
-      "elapsed_ms": 1569,
-      "bytes_read": 113436,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 4.4: Elastic and Inelastic Collisions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/linear-momentum/elastic-inelastic-collisions/",
+      "elapsed_ms": 1898,
+      "bytes_read": 132444,
+      "issues": [],
+      "title": "AP Biology DNA Replication, Mutation & Cell-Cycle Control Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/dna-replication-mutation-cell-cycle-control-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/mcq-practice/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/ecological-change-population-genetics-investigation/",
       "status": 200,
-      "elapsed_ms": 1454,
-      "bytes_read": 86605,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics MCQ Practice 2027 | 1,722 Questions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/mcq-practice/",
+      "elapsed_ms": 1978,
+      "bytes_read": 132657,
+      "issues": [],
+      "title": "AP Biology Ecological Change & Population Genetics Evidence Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/ecological-change-population-genetics-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/model-exams/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/ecology-field-data-investigation/",
       "status": 200,
       "elapsed_ms": 1762,
-      "bytes_read": 86209,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics Model Exams 2027 | 5 Full Tests",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/model-exams/",
+      "bytes_read": 129291,
+      "issues": [],
+      "title": "AP Biology Ecology Field Data Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/ecology-field-data-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/ecosystem-energy-biogeochemical-cycling-investigation/",
       "status": 200,
-      "elapsed_ms": 1510,
-      "bytes_read": 97055,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 7.1: Defining Simple Harmonic Motion",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/",
+      "elapsed_ms": 1897,
+      "bytes_read": 132380,
+      "issues": [],
+      "title": "AP Biology Ecosystem Energy & Biogeochemical Cycling Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/ecosystem-energy-biogeochemical-cycling-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/energy-simple-harmonic-oscillators/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/enzyme-activity-cellular-energetics-investigation/",
       "status": 200,
-      "elapsed_ms": 1623,
-      "bytes_read": 113903,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 7.4: Energy of Simple Harmonic Oscillators",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/energy-simple-harmonic-oscillators/",
+      "elapsed_ms": 1797,
+      "bytes_read": 129716,
+      "issues": [],
+      "title": "AP Biology Enzyme Activity & Cellular Energetics Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/enzyme-activity-cellular-energetics-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/frequency-period-shm/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/enzyme-kinetics-regulation-experimental-inference-investigation/",
       "status": 200,
-      "elapsed_ms": 1779,
-      "bytes_read": 113416,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 7.2: Frequency and Period of SHM",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/frequency-period-shm/",
+      "elapsed_ms": 1719,
+      "bytes_read": 130546,
+      "issues": [],
+      "title": "AP Biology Enzyme Kinetics, Regulation & Experimental Inference Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/enzyme-kinetics-regulation-experimental-inference-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/representing-analyzing-shm/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/enzyme-regulation-cellular-energy-investigation/",
       "status": 200,
-      "elapsed_ms": 1627,
-      "bytes_read": 114634,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 7.3: Representing and Analyzing SHM",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/representing-analyzing-shm/",
+      "elapsed_ms": 1648,
+      "bytes_read": 131866,
+      "issues": [],
+      "title": "AP Biology Enzyme Regulation & Cellular Energy Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/enzyme-regulation-cellular-energy-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/simple-physical-pendulums/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/evolution-selection-phylogeny-investigation/",
       "status": 200,
-      "elapsed_ms": 1611,
-      "bytes_read": 115594,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 7.5: Simple and Physical Pendulums",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/oscillations/simple-physical-pendulums/",
+      "elapsed_ms": 1701,
+      "bytes_read": 130554,
+      "issues": [],
+      "title": "AP Biology Evolution, Selection & Phylogeny Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/evolution-selection-phylogeny-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/experimental-design-data-analysis/",
       "status": 200,
-      "elapsed_ms": 1886,
-      "bytes_read": 96872,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 5.1: Rotational Kinematics",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/",
+      "elapsed_ms": 1732,
+      "bytes_read": 129580,
+      "issues": [],
+      "title": "AP Biology Experimental Design & Data Analysis Lab - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/experimental-design-data-analysis/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/connecting-linear-rotational-motion/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/experimental-design-data-inference-synthesis/",
       "status": 200,
-      "elapsed_ms": 1770,
-      "bytes_read": 112222,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 5.2: Linear & Rotational Motion",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/connecting-linear-rotational-motion/",
+      "elapsed_ms": 2228,
+      "bytes_read": 131275,
+      "issues": [],
+      "title": "AP Biology Experimental Design & Data Inference Synthesis Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/experimental-design-data-inference-synthesis/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/newtons-second-law-rotational-form/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/feedback-signaling-homeostasis-investigation/",
       "status": 200,
-      "elapsed_ms": 1708,
-      "bytes_read": 114881,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 5.6: Rotational Newton’s Second Law",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/newtons-second-law-rotational-form/",
+      "elapsed_ms": 1897,
+      "bytes_read": 131433,
+      "issues": [],
+      "title": "AP Biology Feedback, Signaling & Homeostasis Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/feedback-signaling-homeostasis-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/rotational-equilibrium-newtons-first-law/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/gene-expression-biotechnology-evidence-investigation/",
       "status": 200,
-      "elapsed_ms": 1566,
-      "bytes_read": 113495,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 5.5: Rotational Equilibrium",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/rotational-equilibrium-newtons-first-law/",
+      "elapsed_ms": 2115,
+      "bytes_read": 132981,
+      "issues": [],
+      "title": "AP Biology Gene Expression & Biotechnology Evidence Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/gene-expression-biotechnology-evidence-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/rotational-inertia/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/gene-expression-regulation-investigation/",
       "status": 200,
-      "elapsed_ms": 1562,
-      "bytes_read": 112733,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 5.4: Rotational Inertia",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/rotational-inertia/",
+      "elapsed_ms": 1739,
+      "bytes_read": 129764,
+      "issues": [],
+      "title": "AP Biology Gene Expression & Regulation Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/gene-expression-regulation-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/torque/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/gene-regulation-biotechnology-quantitative-evidence-investigation/",
       "status": 200,
-      "elapsed_ms": 1661,
-      "bytes_read": 112445,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 5.3: Torque",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/torque-rotational-dynamics/torque/",
+      "elapsed_ms": 1735,
+      "bytes_read": 130752,
+      "issues": [],
+      "title": "AP Biology Gene Regulation, Biotechnology & Quantitative Evidence Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/gene-regulation-biotechnology-quantitative-evidence-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-4-linear-momentum/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/inheritance-meiosis-variation-investigation/",
       "status": 200,
-      "elapsed_ms": 1623,
-      "bytes_read": 99168,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics Unit 4: Linear Momentum 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-4-linear-momentum/",
+      "elapsed_ms": 1699,
+      "bytes_read": 130083,
+      "issues": [],
+      "title": "AP Biology Inheritance, Meiosis & Variation Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/inheritance-meiosis-variation-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-5-torque-rotational-dynamics/",
-      "status": 200,
-      "elapsed_ms": 1726,
-      "bytes_read": 101563,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics Unit 5: Torque & Rotational Dynamics 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-5-torque-rotational-dynamics/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-6-rotating-systems/",
-      "status": 200,
-      "elapsed_ms": 1512,
-      "bytes_read": 101043,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics Unit 6: Rotating Systems 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-6-rotating-systems/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-7-oscillations/",
-      "status": 200,
-      "elapsed_ms": 1656,
-      "bytes_read": 98994,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics Unit 7: Oscillations 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/unit-7-oscillations/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/units/",
-      "status": 200,
-      "elapsed_ms": 1724,
-      "bytes_read": 107646,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics Units 2027: All 7 Units",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/units/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/",
-      "status": 200,
-      "elapsed_ms": 2990,
-      "bytes_read": 113821,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics Unit 3: Work, Energy & Power 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/conservation-energy/",
-      "status": 200,
-      "elapsed_ms": 1991,
-      "bytes_read": 116516,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 3.4: Conservation of Energy",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/conservation-energy/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/potential-energy/",
-      "status": 200,
-      "elapsed_ms": 1976,
-      "bytes_read": 115704,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 3.3: Potential Energy",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/potential-energy/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/power/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/macromolecule-structure-function-evidence-investigation/",
       "status": 200,
       "elapsed_ms": 1822,
-      "bytes_read": 112419,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 3.5: Power",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/power/",
+      "bytes_read": 133124,
+      "issues": [],
+      "title": "AP Biology Macromolecule Structure–Function & Evidence Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/macromolecule-structure-function-evidence-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/translational-kinetic-energy/",
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/meiosis-linkage-chi-square-inference-investigation/",
       "status": 200,
-      "elapsed_ms": 2169,
-      "bytes_read": 109591,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Physics C Mechanics 3.1: Translational Kinetic Energy",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap-physics-c/mechanics/work-energy-power/translational-kinetic-energy/",
+      "elapsed_ms": 1873,
+      "bytes_read": 129699,
+      "issues": [],
+      "title": "AP Biology Meiosis, Linkage & Chi-Square Inference Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/meiosis-linkage-chi-square-inference-investigation/",
       "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/mendelian-genetics-pedigree-investigation/",
+      "status": 200,
+      "elapsed_ms": 2040,
+      "bytes_read": 129660,
+      "issues": [],
+      "title": "AP Biology Mendelian Genetics & Pedigree Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/mendelian-genetics-pedigree-investigation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/mutation-gene-regulation-evolution-evidence-investigation/",
+      "status": 200,
+      "elapsed_ms": 4210,
+      "bytes_read": 133332,
+      "issues": [],
+      "title": "AP Biology Mutation, Gene Regulation & Evolution Evidence Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/mutation-gene-regulation-evolution-evidence-investigation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/natural-selection-population-change-investigation/",
+      "status": 200,
+      "elapsed_ms": 2894,
+      "bytes_read": 131034,
+      "issues": [],
+      "title": "AP Biology Natural Selection & Population Change Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/natural-selection-population-change-investigation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/osmosis-membrane-transport-investigation/",
+      "status": 200,
+      "elapsed_ms": 2759,
+      "bytes_read": 128649,
+      "issues": [],
+      "title": "AP Biology Osmosis & Membrane Transport Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/osmosis-membrane-transport-investigation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/photosynthesis-cellular-respiration-investigation/",
+      "status": 200,
+      "elapsed_ms": 2059,
+      "bytes_read": 129515,
+      "issues": [],
+      "title": "AP Biology Photosynthesis & Cellular Respiration Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/photosynthesis-cellular-respiration-investigation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/phylogeny-cladogram-character-evidence-investigation/",
+      "status": 200,
+      "elapsed_ms": 1837,
+      "bytes_read": 130266,
+      "issues": [],
+      "title": "AP Biology Phylogeny, Cladograms & Character Evidence Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/phylogeny-cladogram-character-evidence-investigation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/population-ecology-energy-flow-investigation/",
+      "status": 200,
+      "elapsed_ms": 2073,
+      "bytes_read": 131613,
+      "issues": [],
+      "title": "AP Biology Population Ecology & Energy Flow Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/population-ecology-energy-flow-investigation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/population-genetics-hardy-weinberg-investigation/",
+      "status": 200,
+      "elapsed_ms": 1777,
+      "bytes_read": 129992,
+      "issues": [],
+      "title": "AP Biology Population Genetics & Hardy–Weinberg Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/population-genetics-hardy-weinberg-investigation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/population-growth-carrying-capacity-investigation/",
+      "status": 200,
+      "elapsed_ms": 1712,
+      "bytes_read": 130743,
+      "issues": [],
+      "title": "AP Biology Population Growth, Carrying Capacity & Density Dependence Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/population-growth-carrying-capacity-investigation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/population-sampling-mark-recapture-inference-investigation/",
+      "status": 200,
+      "elapsed_ms": 1913,
+      "bytes_read": 131626,
+      "issues": [],
+      "title": "AP Biology Population Sampling, Mark–Recapture & Inference Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/population-sampling-mark-recapture-inference-investigation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/protein-structure-ph-denaturation-investigation/",
+      "status": 200,
+      "elapsed_ms": 1672,
+      "bytes_read": 129916,
+      "issues": [],
+      "title": "AP Biology Protein Structure, pH & Denaturation Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/protein-structure-ph-denaturation-investigation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/signal-transduction-feedback-experimental-inference-investigation/",
+      "status": 200,
+      "elapsed_ms": 1846,
+      "bytes_read": 131650,
+      "issues": [],
+      "title": "AP Biology Signal Transduction, Feedback & Experimental Inference Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/signal-transduction-feedback-experimental-inference-investigation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/transpiration-water-potential-investigation/",
+      "status": 200,
+      "elapsed_ms": 1726,
+      "bytes_read": 130560,
+      "issues": [],
+      "title": "AP Biology Transpiration & Water Potential Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/transpiration-water-potential-investigation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/water-potential-transport-homeostasis-investigation/",
+      "status": 200,
+      "elapsed_ms": 1698,
+      "bytes_read": 131716,
+      "issues": [],
+      "title": "AP Biology Water Potential, Transport & Homeostasis Investigation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/interactive-labs/water-potential-transport-homeostasis-investigation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/practice/",
+      "status": 200,
+      "elapsed_ms": 1778,
+      "bytes_read": 128441,
+      "issues": [],
+      "title": "AP Biology Practice 2027: MCQ & FRQ System - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/practice/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/reference-guide/",
+      "status": 200,
+      "elapsed_ms": 1737,
+      "bytes_read": 84054,
+      "issues": [],
+      "title": "AP Biology Reference Guide 2027 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/reference-guide/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/units/",
+      "status": 200,
+      "elapsed_ms": 1865,
+      "bytes_read": 84772,
+      "issues": [],
+      "title": "AP Biology Units 2027: Complete Course Map - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/units/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-1-chemistry-of-life/",
+      "status": 200,
+      "elapsed_ms": 1676,
+      "bytes_read": 85973,
+      "issues": [],
+      "title": "AP Biology Unit 1: Chemistry of Life — Complete Lesson & Practice - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-1-chemistry-of-life/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-2-cells/",
+      "status": 200,
+      "elapsed_ms": 1818,
+      "bytes_read": 84061,
+      "issues": [],
+      "title": "AP Biology Unit 2: Cells — Complete Lesson & Practice - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-2-cells/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-3-cellular-energetics/",
+      "status": 200,
+      "elapsed_ms": 2101,
+      "bytes_read": 84481,
+      "issues": [],
+      "title": "AP Biology Unit 3: Cellular Energetics - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-3-cellular-energetics/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-4-cell-communication-cell-cycle/",
+      "status": 200,
+      "elapsed_ms": 1796,
+      "bytes_read": 132435,
+      "issues": [],
+      "title": "AP Biology Unit 4: Cell Communication and Cell Cycle — Complete Lesson & Practice - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-4-cell-communication-cell-cycle/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-5-heredity/",
+      "status": 200,
+      "elapsed_ms": 2276,
+      "bytes_read": 130985,
+      "issues": [],
+      "title": "AP Biology Unit 5: Heredity — Complete Lesson & Practice - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-5-heredity/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-6-gene-expression-regulation/",
+      "status": 200,
+      "elapsed_ms": 1943,
+      "bytes_read": 131166,
+      "issues": [],
+      "title": "AP Biology Unit 6: Gene Expression and Regulation — Complete Lesson & Practice - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-6-gene-expression-regulation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-7-natural-selection/",
+      "status": 200,
+      "elapsed_ms": 1649,
+      "bytes_read": 130708,
+      "issues": [],
+      "title": "AP Biology Unit 7: Natural Selection — Complete Lesson & Practice - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-7-natural-selection/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-8-ecology/",
+      "status": 200,
+      "elapsed_ms": 1698,
+      "bytes_read": 130584,
+      "issues": [],
+      "title": "AP Biology Unit 8: Ecology — Complete Lesson & Practice - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-biology/units/unit-8-ecology/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/",
+      "status": 200,
+      "elapsed_ms": 1617,
+      "bytes_read": 85461,
+      "issues": [],
+      "title": "AP Calculus AB + BC 2027: Complete Study Guide & Practice - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/calculator-rules/",
+      "status": 200,
+      "elapsed_ms": 1750,
+      "bytes_read": 81412,
+      "issues": [
+        "multiple_h1"
+      ],
+      "title": "AP Calculus AB + BC Calculator & Technology Rules 2027 - Salar Cafe",
+      "h1_count": 2,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/calculator-rules/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/exam-date/",
+      "status": 200,
+      "elapsed_ms": 307,
+      "bytes_read": 80266,
+      "issues": [],
+      "title": "AP Calculus AB + BC Exam Date 2027 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/exam-date/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/exam-format/",
+      "status": 200,
+      "elapsed_ms": 306,
+      "bytes_read": 82625,
+      "issues": [],
+      "title": "AP Calculus AB + BC Exam Format 2027 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/exam-format/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/exam-length/",
+      "status": 200,
+      "elapsed_ms": 1866,
+      "bytes_read": 80271,
+      "issues": [],
+      "title": "How Long Is the AP Calculus AB + BC Exam in 2027? - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/exam-length/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/interactive-labs/",
+      "status": 200,
+      "elapsed_ms": 315,
+      "bytes_read": 83682,
+      "issues": [
+        "multiple_h1"
+      ],
+      "title": "AP Calculus AB + BC Full Graphing & Analysis Calculator - Salar Cafe",
+      "h1_count": 2,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/interactive-labs/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/",
+      "status": 200,
+      "elapsed_ms": 335,
+      "bytes_read": 131684,
+      "issues": [],
+      "title": "AP Calculus AB + BC Practice 2027: MCQ & FRQ System - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/accumulation-differential-equations-synthesis-set-3/",
+      "status": 200,
+      "elapsed_ms": 2618,
+      "bytes_read": 131336,
+      "issues": [],
+      "title": "AP Calculus AB + BC Accumulation & Differential-Equation Synthesis Set 3 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/accumulation-differential-equations-synthesis-set-3/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/applications-of-integration-synthesis-set-1/",
+      "status": 200,
+      "elapsed_ms": 2174,
+      "bytes_read": 131023,
+      "issues": [],
+      "title": "AP Calculus AB + BC Applications of Integration Synthesis Set 1 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/applications-of-integration-synthesis-set-1/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/approximation-error-theorem-conditions-synthesis-set-7/",
+      "status": 200,
+      "elapsed_ms": 2313,
+      "bytes_read": 133759,
+      "issues": [],
+      "title": "AP Calculus AB + BC Approximation, Error & Theorem Conditions Synthesis Set 7 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/approximation-error-theorem-conditions-synthesis-set-7/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/area-volume-average-value-synthesis-set-18/",
+      "status": 200,
+      "elapsed_ms": 1871,
+      "bytes_read": 130195,
+      "issues": [],
+      "title": "AP Calculus AB + BC Area, Volume & Average Value Synthesis Set 18 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/area-volume-average-value-synthesis-set-18/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/bc-convergence-tests-absolute-conditional-synthesis-set-20/",
+      "status": 200,
+      "elapsed_ms": 1876,
+      "bytes_read": 130999,
+      "issues": [],
+      "title": "AP Calculus BC Convergence Tests, Absolute & Conditional Convergence Synthesis Set 20 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/bc-convergence-tests-absolute-conditional-synthesis-set-20/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/bc-parametric-polar-vector-synthesis-set-1/",
+      "status": 200,
+      "elapsed_ms": 1754,
+      "bytes_read": 130289,
+      "issues": [],
+      "title": "AP Calculus BC Parametric, Polar & Vector Synthesis Set 1 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/bc-parametric-polar-vector-synthesis-set-1/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/bc-parametric-polar-vector-synthesis-set-2/",
+      "status": 200,
+      "elapsed_ms": 1814,
+      "bytes_read": 131476,
+      "issues": [],
+      "title": "AP Calculus BC Parametric, Polar & Vector Synthesis Set 2 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/bc-parametric-polar-vector-synthesis-set-2/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/bc-polar-area-parametric-speed-motion-synthesis-set-19/",
+      "status": 200,
+      "elapsed_ms": 430,
+      "bytes_read": 130689,
+      "issues": [],
+      "title": "AP Calculus BC Polar Area, Parametric Speed & Motion Synthesis Set 19 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/bc-polar-area-parametric-speed-motion-synthesis-set-19/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/bc-sequences-series-synthesis-set-1/",
+      "status": 200,
+      "elapsed_ms": 1875,
+      "bytes_read": 130802,
+      "issues": [],
+      "title": "AP Calculus BC Sequences & Series Synthesis Set 1 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/bc-sequences-series-synthesis-set-1/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/bc-series-convergence-approximation-synthesis-set-2/",
+      "status": 200,
+      "elapsed_ms": 2770,
+      "bytes_read": 132883,
+      "issues": [],
+      "title": "AP Calculus BC Series Convergence & Approximation Synthesis Set 2 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/bc-series-convergence-approximation-synthesis-set-2/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/bc-taylor-error-series-modeling-synthesis-set-3/",
+      "status": 200,
+      "elapsed_ms": 3192,
+      "bytes_read": 132782,
+      "issues": [],
+      "title": "AP Calculus BC Taylor Polynomial Error & Series Modeling Synthesis Set 3 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/bc-taylor-error-series-modeling-synthesis-set-3/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/calculator-no-calculator-decision-practice-set-1/",
+      "status": 200,
+      "elapsed_ms": 4193,
+      "bytes_read": 133320,
+      "issues": [
+        "multiple_h1"
+      ],
+      "title": "AP Calculus AB + BC Calculator / No-Calculator Decision Practice Set 1 - Salar Cafe",
+      "h1_count": 2,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/calculator-no-calculator-decision-practice-set-1/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/definite-integrals-riemann-sums-ftc-synthesis-set-16/",
+      "status": 200,
+      "elapsed_ms": 2787,
+      "bytes_read": 130451,
+      "issues": [],
+      "title": "AP Calculus AB + BC Definite Integrals, Riemann Sums & FTC Synthesis Set 16 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/definite-integrals-riemann-sums-ftc-synthesis-set-16/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/derivative-accumulation-justification-synthesis-set-9/",
+      "status": 200,
+      "elapsed_ms": 2821,
+      "bytes_read": 133844,
+      "issues": [],
+      "title": "AP Calculus AB + BC Derivative, Accumulation & Justification Synthesis Set 9 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/derivative-accumulation-justification-synthesis-set-9/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/derivative-integral-connections-synthesis-set-1/",
+      "status": 200,
+      "elapsed_ms": 2393,
+      "bytes_read": 133015,
+      "issues": [],
+      "title": "AP Calculus AB + BC Derivative–Integral Connections Synthesis Set 1 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/derivative-integral-connections-synthesis-set-1/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/differential-equations-slope-fields-euler-synthesis-set-10/",
+      "status": 200,
+      "elapsed_ms": 2854,
+      "bytes_read": 132613,
+      "issues": [],
+      "title": "AP Calculus AB + BC Differential Equations, Slope Fields & Euler Synthesis Set 10 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/differential-equations-slope-fields-euler-synthesis-set-10/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
     }
   ]
 }
