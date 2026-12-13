@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-12",
-  "generated_utc": "2026-12-12T18:11:37.049528+00:00",
+  "date": "2026-12-13",
+  "generated_utc": "2026-12-13T17:39:07.238291+00:00",
   "website": "https://onlineinternetcafe.com",
   "catalog_url_count": 3165,
-  "catalog_generated_utc": "2026-12-12T16:58:34+00:00",
+  "catalog_generated_utc": "2026-12-13T16:06:30+00:00",
   "catalog_warnings": [],
-  "batch_slot": 4,
+  "batch_slot": 5,
   "batch_count": 27,
   "checked": 125,
   "http_200": 125,
-  "flagged": 3,
+  "flagged": 68,
   "issue_counts": {
-    "multiple_h1": 3
+    "missing_h1": 68
   },
   "wordpress": {
     "pages": 2525,
@@ -20,12 +20,12 @@
   "ga4": {
     "status": "not_configured"
   },
-  "previous_report_date": "2026-12-11",
+  "previous_report_date": "2026-12-12",
   "pages": [
     {
       "url": "https://onlineinternetcafe.com/",
       "status": 200,
-      "elapsed_ms": 157,
+      "elapsed_ms": 120,
       "bytes_read": 117343,
       "issues": [],
       "title": "Statistical Analysis Online: Free Tools & Guides | Salar Cafe",
@@ -37,7 +37,7 @@
     {
       "url": "https://onlineinternetcafe.com/statistical-calculators/",
       "status": 200,
-      "elapsed_ms": 2004,
+      "elapsed_ms": 264,
       "bytes_read": 1832859,
       "issues": [],
       "title": "Free Online Statistical Calculators & Analysis Studio",
@@ -49,7 +49,7 @@
     {
       "url": "https://onlineinternetcafe.com/web-calculators/",
       "status": 200,
-      "elapsed_ms": 630,
+      "elapsed_ms": 306,
       "bytes_read": 113040,
       "issues": [],
       "title": "Web Calculators | Salar Cafe",
@@ -61,7 +61,7 @@
     {
       "url": "https://onlineinternetcafe.com/ap-score-calculator/",
       "status": 200,
-      "elapsed_ms": 273,
+      "elapsed_ms": 821,
       "bytes_read": 109498,
       "issues": [],
       "title": "AP Score Calculator 2027: 40 Subject Guides | Salar Cafe",
@@ -73,7 +73,7 @@
     {
       "url": "https://onlineinternetcafe.com/differential-equation-solver/",
       "status": 200,
-      "elapsed_ms": 51,
+      "elapsed_ms": 733,
       "bytes_read": 88496,
       "issues": [],
       "title": "Differential Equation Solver: ODE, PDE & Derivatives",
@@ -83,1450 +83,1580 @@
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/differential-equations-slope-fields-synthesis-set-2/",
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-mixed-frq-design-algorithm-reasoning-set-11/",
       "status": 200,
-      "elapsed_ms": 270,
-      "bytes_read": 133089,
+      "elapsed_ms": 1812,
+      "bytes_read": 153154,
       "issues": [],
-      "title": "AP Calculus AB + BC Differential Equations & Slope Fields Synthesis Set 2 - Salar Cafe",
+      "title": "AP Computer Science A Coding Playground Practice Set 11: Mixed FRQ Design & Algorithm Reasoning - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/differential-equations-slope-fields-synthesis-set-2/",
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-mixed-frq-design-algorithm-reasoning-set-11/",
       "description_present": true,
       "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/fundamental-theorem-accumulation-synthesis-set-4/",
-      "status": 200,
-      "elapsed_ms": 1534,
-      "bytes_read": 133420,
-      "issues": [],
-      "title": "AP Calculus AB + BC Fundamental Theorem & Accumulation Synthesis Set 4 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/fundamental-theorem-accumulation-synthesis-set-4/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/implicit-inverse-composite-differentiation-synthesis-set-15/",
-      "status": 200,
-      "elapsed_ms": 1632,
-      "bytes_read": 130177,
-      "issues": [],
-      "title": "AP Calculus AB + BC Implicit, Inverse & Composite Differentiation Synthesis Set 15 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/implicit-inverse-composite-differentiation-synthesis-set-15/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/integral-applications-representation-synthesis-set-8/",
-      "status": 200,
-      "elapsed_ms": 1618,
-      "bytes_read": 130927,
-      "issues": [],
-      "title": "AP Calculus AB + BC Integral Applications & Representation Synthesis Set 8 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/integral-applications-representation-synthesis-set-8/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/integration-applications-quantitative-interpretation-synthesis-set-11/",
-      "status": 200,
-      "elapsed_ms": 1842,
-      "bytes_read": 132529,
-      "issues": [],
-      "title": "AP Calculus AB + BC Integration Applications & Quantitative Interpretation Synthesis Set 11 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/integration-applications-quantitative-interpretation-synthesis-set-11/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/justification-error-analysis-practice-1/",
-      "status": 200,
-      "elapsed_ms": 1758,
-      "bytes_read": 133188,
-      "issues": [],
-      "title": "AP Calculus AB + BC Justification & Error Analysis Practice Set 1 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/justification-error-analysis-practice-1/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/limits-continuity-differentiability-synthesis-set-13/",
-      "status": 200,
-      "elapsed_ms": 1984,
-      "bytes_read": 131113,
-      "issues": [],
-      "title": "AP Calculus AB + BC Limits, Continuity & Differentiability Synthesis Set 13 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/limits-continuity-differentiability-synthesis-set-13/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/local-linearity-derivative-applications-error-synthesis-set-14/",
-      "status": 200,
-      "elapsed_ms": 3700,
-      "bytes_read": 131898,
-      "issues": [],
-      "title": "AP Calculus AB + BC Local Linearity, Derivative Applications & Error Synthesis Set 14 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/local-linearity-derivative-applications-error-synthesis-set-14/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/mixed-representation-practice-set-1/",
-      "status": 200,
-      "elapsed_ms": 2937,
-      "bytes_read": 128326,
-      "issues": [],
-      "title": "AP Calculus AB + BC Mixed-Representation Practice Set 1 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/mixed-representation-practice-set-1/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/mixed-representation-practice-set-2/",
-      "status": 200,
-      "elapsed_ms": 2827,
-      "bytes_read": 129234,
-      "issues": [],
-      "title": "AP Calculus AB + BC Mixed-Representation Practice Set 2 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/mixed-representation-practice-set-2/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/motion-rates-accumulation-synthesis-set-5/",
-      "status": 200,
-      "elapsed_ms": 1663,
-      "bytes_read": 133248,
-      "issues": [],
-      "title": "AP Calculus AB + BC Motion, Rates & Accumulation Synthesis Set 5 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/motion-rates-accumulation-synthesis-set-5/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/multi-representation-synthesis-practice-set-1/",
-      "status": 200,
-      "elapsed_ms": 1690,
-      "bytes_read": 132849,
-      "issues": [],
-      "title": "AP Calculus AB + BC Multi-Representation Synthesis Practice Set 1 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/multi-representation-synthesis-practice-set-1/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/multi-representation-synthesis-set-2/",
-      "status": 200,
-      "elapsed_ms": 1612,
-      "bytes_read": 82363,
-      "issues": [],
-      "title": "AP Calculus AB + BC Multi-Representation Synthesis Set 2 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/multi-representation-synthesis-set-2/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/mvt-extrema-derivative-sign-analysis-synthesis-set-17/",
-      "status": 200,
-      "elapsed_ms": 1681,
-      "bytes_read": 131546,
-      "issues": [],
-      "title": "AP Calculus AB + BC MVT, Extrema & Derivative Sign Analysis Synthesis Set 17 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/mvt-extrema-derivative-sign-analysis-synthesis-set-17/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/related-rates-optimization-justification-synthesis-set-12/",
-      "status": 200,
-      "elapsed_ms": 1690,
-      "bytes_read": 131177,
-      "issues": [],
-      "title": "AP Calculus AB + BC Related Rates, Optimization & Justification Synthesis Set 12 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/related-rates-optimization-justification-synthesis-set-12/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/related-rates-optimization-synthesis-set-1/",
-      "status": 200,
-      "elapsed_ms": 1698,
-      "bytes_read": 132895,
-      "issues": [],
-      "title": "AP Calculus AB + BC Related Rates & Optimization Synthesis Set 1 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/related-rates-optimization-synthesis-set-1/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/shared-function-analysis-justification-synthesis-set-3/",
-      "status": 200,
-      "elapsed_ms": 1847,
-      "bytes_read": 133955,
-      "issues": [],
-      "title": "AP Calculus AB + BC Function Analysis & Justification Synthesis Set 3 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/shared-function-analysis-justification-synthesis-set-3/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/shared-multi-representation-synthesis-set-2/",
-      "status": 200,
-      "elapsed_ms": 1822,
-      "bytes_read": 131351,
-      "issues": [],
-      "title": "AP Calculus AB + BC Shared Multi-Representation Synthesis Set 2 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/shared-multi-representation-synthesis-set-2/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/shared-theorem-approximation-synthesis-set-1/",
-      "status": 200,
-      "elapsed_ms": 1625,
-      "bytes_read": 132757,
-      "issues": [],
-      "title": "AP Calculus AB + BC Shared Theorem & Approximation Synthesis Set 1 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/shared-theorem-approximation-synthesis-set-1/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/table-model-justification-synthesis-set-6/",
-      "status": 200,
-      "elapsed_ms": 1753,
-      "bytes_read": 134205,
-      "issues": [],
-      "title": "AP Calculus AB + BC Table, Model & Justification Synthesis Set 6 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/table-model-justification-synthesis-set-6/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/practice/theorem-conditions-counterexamples-practice-set-1/",
-      "status": 200,
-      "elapsed_ms": 1904,
-      "bytes_read": 133149,
-      "issues": [
-        "multiple_h1"
-      ],
-      "title": "AP Calculus AB + BC Theorem Conditions & Counterexamples Practice Set 1 - Salar Cafe",
-      "h1_count": 2,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/practice/theorem-conditions-counterexamples-practice-set-1/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/reference-guide/",
-      "status": 200,
-      "elapsed_ms": 2080,
-      "bytes_read": 83423,
-      "issues": [],
-      "title": "AP Calculus AB + BC Reference Guide 2027 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/reference-guide/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/units/",
-      "status": 200,
-      "elapsed_ms": 2108,
-      "bytes_read": 83576,
-      "issues": [],
-      "title": "AP Calculus AB + BC Units 2027: Complete Course Map - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/units/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-1-limits-continuity/",
-      "status": 200,
-      "elapsed_ms": 2028,
-      "bytes_read": 83867,
-      "issues": [],
-      "title": "AP Calculus Unit 1: Limits and Continuity — Complete Lesson & Practice - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-1-limits-continuity/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-10-infinite-sequences-series/",
-      "status": 200,
-      "elapsed_ms": 2494,
-      "bytes_read": 83793,
-      "issues": [],
-      "title": "AP Calculus BC Unit 10: Infinite Sequences and Series — Complete Lesson & Practice - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-10-infinite-sequences-series/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-2-differentiation-definition-properties/",
-      "status": 200,
-      "elapsed_ms": 2001,
-      "bytes_read": 84491,
-      "issues": [],
-      "title": "AP Calculus Unit 2: Differentiation — Definition and Fundamental Properties - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-2-differentiation-definition-properties/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-3-differentiation-composite-implicit-inverse/",
-      "status": 200,
-      "elapsed_ms": 1794,
-      "bytes_read": 84860,
-      "issues": [],
-      "title": "AP Calculus Unit 3: Differentiation — Composite, Implicit, and Inverse Functions - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-3-differentiation-composite-implicit-inverse/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-4-contextual-applications-differentiation/",
-      "status": 200,
-      "elapsed_ms": 1946,
-      "bytes_read": 132388,
-      "issues": [],
-      "title": "AP Calculus Unit 4: Contextual Applications of Differentiation — Complete Lesson & Practice - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-4-contextual-applications-differentiation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-5-analytical-applications-differentiation/",
-      "status": 200,
-      "elapsed_ms": 2009,
-      "bytes_read": 132291,
-      "issues": [],
-      "title": "AP Calculus Unit 5: Analytical Applications of Differentiation — Complete Lesson & Practice - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-5-analytical-applications-differentiation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-6-integration-accumulation-change/",
-      "status": 200,
-      "elapsed_ms": 2044,
-      "bytes_read": 130726,
-      "issues": [],
-      "title": "AP Calculus Unit 6: Integration and Accumulation of Change — Complete Lesson & Practice - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-6-integration-accumulation-change/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-7-differential-equations/",
-      "status": 200,
-      "elapsed_ms": 2167,
-      "bytes_read": 130052,
-      "issues": [],
-      "title": "AP Calculus AB + BC Unit 7: Differential Equations — Complete Lesson & Practice - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-7-differential-equations/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-8-applications-integration/",
-      "status": 200,
-      "elapsed_ms": 2272,
-      "bytes_read": 130347,
-      "issues": [],
-      "title": "AP Calculus AB + BC Unit 8: Applications of Integration — Complete Lesson & Practice - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-8-applications-integration/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-9-parametric-polar-vector-valued-functions/",
-      "status": 200,
-      "elapsed_ms": 2183,
-      "bytes_read": 85107,
-      "issues": [],
-      "title": "AP Calculus BC Unit 9: Parametric Equations, Polar Coordinates, and Vector-Valued Functions — Complete Lesson & Practice - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-calculus/units/unit-9-parametric-polar-vector-valued-functions/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/",
-      "status": 200,
-      "elapsed_ms": 2151,
-      "bytes_read": 85887,
-      "issues": [],
-      "title": "AP Chemistry 2027: Complete Study Guide & Practice - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/calculator-rules/",
-      "status": 200,
-      "elapsed_ms": 286,
-      "bytes_read": 81236,
-      "issues": [
-        "multiple_h1"
-      ],
-      "title": "AP Chemistry Calculator & Technology Rules 2027 - Salar Cafe",
-      "h1_count": 2,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/calculator-rules/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/exam-date/",
-      "status": 200,
-      "elapsed_ms": 4146,
-      "bytes_read": 80134,
-      "issues": [],
-      "title": "AP Chemistry Exam Date 2027 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/exam-date/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/exam-format/",
-      "status": 200,
-      "elapsed_ms": 414,
-      "bytes_read": 82422,
-      "issues": [],
-      "title": "AP Chemistry Exam Format 2027 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/exam-format/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/exam-length/",
-      "status": 200,
-      "elapsed_ms": 3329,
-      "bytes_read": 80140,
-      "issues": [],
-      "title": "How Long Is the AP Chemistry Exam in 2027? - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/exam-length/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/",
-      "status": 200,
-      "elapsed_ms": 287,
-      "bytes_read": 84113,
-      "issues": [],
-      "title": "AP Chemistry Interactive Labs & Visual Explorations - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/acid-base-equivalence-indicator-selection-investigation/",
-      "status": 200,
-      "elapsed_ms": 2340,
-      "bytes_read": 129781,
-      "issues": [],
-      "title": "AP Chemistry Acid–Base Equivalence & Indicator Selection Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/acid-base-equivalence-indicator-selection-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/acid-base-speciation-buffer-design-investigation/",
-      "status": 200,
-      "elapsed_ms": 1856,
-      "bytes_read": 130583,
-      "issues": [],
-      "title": "AP Chemistry Acid–Base Speciation & Buffer Design Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/acid-base-speciation-buffer-design-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/atomic-structure-spectroscopy-composition-investigation/",
-      "status": 200,
-      "elapsed_ms": 1909,
-      "bytes_read": 130101,
-      "issues": [],
-      "title": "AP Chemistry Atomic Structure, Spectroscopy & Composition Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/atomic-structure-spectroscopy-composition-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/buffer-capacity-titration-curve-investigation/",
-      "status": 200,
-      "elapsed_ms": 1880,
-      "bytes_read": 130445,
-      "issues": [],
-      "title": "AP Chemistry Buffer Capacity & Titration Curve Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/buffer-capacity-titration-curve-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/buffer-capacity-titration-equilibrium-investigation/",
-      "status": 200,
-      "elapsed_ms": 2017,
-      "bytes_read": 131469,
-      "issues": [],
-      "title": "AP Chemistry Buffer Capacity, Titration & Equilibrium Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/buffer-capacity-titration-equilibrium-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/calorimetry-hess-law-lab-analysis/",
-      "status": 200,
-      "elapsed_ms": 2016,
-      "bytes_read": 128954,
-      "issues": [],
-      "title": "AP Chemistry Calorimetry & Hess’s Law Lab Analysis - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/calorimetry-hess-law-lab-analysis/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/chromatography-separation-quantitative-evidence-investigation/",
-      "status": 200,
-      "elapsed_ms": 1990,
-      "bytes_read": 131508,
-      "issues": [],
-      "title": "AP Chemistry Chromatography, Separation & Quantitative Evidence Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/chromatography-separation-quantitative-evidence-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/electrochemical-free-energy-equilibrium-investigation/",
-      "status": 200,
-      "elapsed_ms": 1693,
-      "bytes_read": 131471,
-      "issues": [],
-      "title": "AP Chemistry Electrochemical Free Energy & Equilibrium Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/electrochemical-free-energy-equilibrium-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/electrochemistry-cell-potential-investigation/",
-      "status": 200,
-      "elapsed_ms": 1747,
-      "bytes_read": 131024,
-      "issues": [],
-      "title": "AP Chemistry Electrochemistry & Cell Potential Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/electrochemistry-cell-potential-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/electrolysis-faraday-stoichiometry-investigation/",
-      "status": 200,
-      "elapsed_ms": 1786,
-      "bytes_read": 130870,
-      "issues": [],
-      "title": "AP Chemistry Electrolysis, Faraday Stoichiometry & Evidence Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/electrolysis-faraday-stoichiometry-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/equilibrium-ice-table-investigation/",
-      "status": 200,
-      "elapsed_ms": 7622,
-      "bytes_read": 129311,
-      "issues": [],
-      "title": "AP Chemistry Equilibrium & ICE-Table Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/equilibrium-ice-table-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/equilibrium-stress-quantitative-evidence-investigation/",
-      "status": 200,
-      "elapsed_ms": 7710,
-      "bytes_read": 132446,
-      "issues": [],
-      "title": "AP Chemistry Equilibrium Stress & Quantitative Evidence Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/equilibrium-stress-quantitative-evidence-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/galvanic-cell-potential-free-energy-investigation/",
-      "status": 200,
-      "elapsed_ms": 3528,
-      "bytes_read": 129777,
-      "issues": [],
-      "title": "AP Chemistry Galvanic Cell Potential, Free Energy & Evidence Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/galvanic-cell-potential-free-energy-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/gas-laws-kinetic-molecular-experimental-evidence-investigation/",
-      "status": 200,
-      "elapsed_ms": 4292,
-      "bytes_read": 131096,
-      "issues": [],
-      "title": "AP Chemistry Gas Laws, Kinetic Molecular Theory & Experimental Evidence Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/gas-laws-kinetic-molecular-experimental-evidence-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/gas-laws-molar-mass-investigation/",
-      "status": 200,
-      "elapsed_ms": 4417,
-      "bytes_read": 130016,
-      "issues": [],
-      "title": "AP Chemistry Gas Laws & Molar Mass Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/gas-laws-molar-mass-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/gas-stoichiometry-molecular-evidence-investigation/",
-      "status": 200,
-      "elapsed_ms": 6989,
-      "bytes_read": 131540,
-      "issues": [],
-      "title": "AP Chemistry Gas Stoichiometry & Molecular Evidence Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/gas-stoichiometry-molecular-evidence-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/gravimetric-stoichiometry-limiting-reactant-investigation/",
-      "status": 200,
-      "elapsed_ms": 10735,
-      "bytes_read": 130753,
-      "issues": [],
-      "title": "AP Chemistry Gravimetric Stoichiometry & Limiting Reactant Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/gravimetric-stoichiometry-limiting-reactant-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/intermolecular-forces-solutions-spectroscopy-investigation/",
-      "status": 200,
-      "elapsed_ms": 4475,
-      "bytes_read": 132858,
-      "issues": [],
-      "title": "AP Chemistry Intermolecular Forces, Solutions & Spectroscopy Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/intermolecular-forces-solutions-spectroscopy-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/kinetics-mechanism-arrhenius-evidence-investigation/",
-      "status": 200,
-      "elapsed_ms": 3543,
-      "bytes_read": 131469,
-      "issues": [],
-      "title": "AP Chemistry Kinetics, Mechanism & Arrhenius Evidence Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/kinetics-mechanism-arrhenius-evidence-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/kinetics-mechanism-data-synthesis-investigation/",
-      "status": 200,
-      "elapsed_ms": 2804,
-      "bytes_read": 130283,
-      "issues": [],
-      "title": "AP Chemistry Kinetics & Mechanism Data Synthesis Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/kinetics-mechanism-data-synthesis-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/kinetics-rate-law-investigation/",
-      "status": 200,
-      "elapsed_ms": 2608,
-      "bytes_read": 128506,
-      "issues": [],
-      "title": "AP Chemistry Kinetics & Rate Law Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/kinetics-rate-law-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/measurement-uncertainty-data-quality-investigation/",
-      "status": 200,
-      "elapsed_ms": 2028,
-      "bytes_read": 129864,
-      "issues": [],
-      "title": "AP Chemistry Measurement Uncertainty & Data Quality Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/measurement-uncertainty-data-quality-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/molecular-geometry-bonding-evidence-investigation/",
-      "status": 200,
-      "elapsed_ms": 1795,
-      "bytes_read": 129453,
-      "issues": [],
-      "title": "AP Chemistry Molecular Geometry, Bonding & Evidence Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/molecular-geometry-bonding-evidence-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/particulate-stoichiometry-reaction-evidence-investigation/",
-      "status": 200,
-      "elapsed_ms": 1902,
-      "bytes_read": 129906,
-      "issues": [],
-      "title": "AP Chemistry Particulate Stoichiometry & Reaction Evidence Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/particulate-stoichiometry-reaction-evidence-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/photoelectron-spectroscopy-periodic-trends-evidence-investigation/",
-      "status": 200,
-      "elapsed_ms": 1673,
-      "bytes_read": 132144,
-      "issues": [],
-      "title": "AP Chemistry Photoelectron Spectroscopy & Periodic Trends Evidence Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/photoelectron-spectroscopy-periodic-trends-evidence-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/reaction-pathway-energy-investigation/",
-      "status": 200,
-      "elapsed_ms": 271,
-      "bytes_read": 131505,
-      "issues": [],
-      "title": "AP Chemistry Reaction Pathway, Kinetics & Energy Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/reaction-pathway-energy-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/reaction-stoichiometry-precipitation-gravimetric-evidence-investigation/",
-      "status": 200,
-      "elapsed_ms": 1529,
-      "bytes_read": 130057,
-      "issues": [],
-      "title": "AP Chemistry Reaction Stoichiometry, Precipitation & Gravimetric Evidence Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/reaction-stoichiometry-precipitation-gravimetric-evidence-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/redox-electrochemistry-thermodynamics-synthesis-investigation/",
-      "status": 200,
-      "elapsed_ms": 1794,
-      "bytes_read": 131956,
-      "issues": [],
-      "title": "AP Chemistry Redox, Electrochemistry & Thermodynamics Synthesis Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/redox-electrochemistry-thermodynamics-synthesis-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/solubility-equilibrium-common-ion-investigation/",
-      "status": 200,
-      "elapsed_ms": 1913,
-      "bytes_read": 129297,
-      "issues": [],
-      "title": "AP Chemistry Solubility Equilibrium & Common-Ion Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/solubility-equilibrium-common-ion-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/solubility-equilibrium-precipitation-investigation/",
-      "status": 200,
-      "elapsed_ms": 272,
-      "bytes_read": 129207,
-      "issues": [],
-      "title": "AP Chemistry Solubility Equilibrium & Precipitation Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/solubility-equilibrium-precipitation-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/solution-concentration-dilution-preparation-investigation/",
-      "status": 200,
-      "elapsed_ms": 1716,
-      "bytes_read": 129533,
-      "issues": [],
-      "title": "AP Chemistry Solution Concentration, Dilution & Quantitative Preparation Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/solution-concentration-dilution-preparation-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/spectrophotometry-beer-lambert-investigation/",
-      "status": 200,
-      "elapsed_ms": 1822,
-      "bytes_read": 128714,
-      "issues": [],
-      "title": "AP Chemistry Spectrophotometry & Beer-Lambert Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/spectrophotometry-beer-lambert-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/stoichiometric-yield-energy-efficiency-investigation/",
-      "status": 200,
-      "elapsed_ms": 1788,
-      "bytes_read": 132159,
-      "issues": [],
-      "title": "AP Chemistry Stoichiometric Yield & Energy Efficiency Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/stoichiometric-yield-energy-efficiency-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/structure-bonding-intermolecular-forces-evidence-investigation/",
-      "status": 200,
-      "elapsed_ms": 2035,
-      "bytes_read": 132824,
-      "issues": [],
-      "title": "AP Chemistry Structure, Bonding & Intermolecular Forces Evidence Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/structure-bonding-intermolecular-forces-evidence-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/thermochemical-cycles-reaction-coupling-investigation/",
-      "status": 200,
-      "elapsed_ms": 1846,
-      "bytes_read": 132083,
-      "issues": [],
-      "title": "AP Chemistry Thermochemical Cycles & Reaction Coupling Evidence Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/thermochemical-cycles-reaction-coupling-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/thermodynamic-favorability-entropy-coupled-reactions-investigation/",
-      "status": 200,
-      "elapsed_ms": 1673,
-      "bytes_read": 130390,
-      "issues": [],
-      "title": "AP Chemistry Thermodynamic Favorability, Entropy & Coupled Reactions Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/thermodynamic-favorability-entropy-coupled-reactions-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/thermodynamics-equilibrium-synthesis-investigation/",
-      "status": 200,
-      "elapsed_ms": 3603,
-      "bytes_read": 130372,
-      "issues": [],
-      "title": "AP Chemistry Thermodynamics & Equilibrium Synthesis Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/thermodynamics-equilibrium-synthesis-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/titration-endpoint-indicator-pka-evidence-investigation/",
-      "status": 200,
-      "elapsed_ms": 4388,
-      "bytes_read": 130209,
-      "issues": [],
-      "title": "AP Chemistry Titration Endpoint, Indicator Choice & pKa Evidence Investigation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/titration-endpoint-indicator-pka-evidence-investigation/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/titration-equilibrium-lab-analysis/",
-      "status": 200,
-      "elapsed_ms": 3707,
-      "bytes_read": 130281,
-      "issues": [],
-      "title": "AP Chemistry Titration & Equilibrium Lab Analysis - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/interactive-labs/titration-equilibrium-lab-analysis/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/practice/",
-      "status": 200,
-      "elapsed_ms": 3923,
-      "bytes_read": 129446,
-      "issues": [],
-      "title": "AP Chemistry Practice 2027: MCQ & FRQ System - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/practice/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/reference-guide/",
-      "status": 200,
-      "elapsed_ms": 2378,
-      "bytes_read": 83923,
-      "issues": [],
-      "title": "AP Chemistry Reference Guide 2027 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/reference-guide/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/units/",
-      "status": 200,
-      "elapsed_ms": 283,
-      "bytes_read": 85033,
-      "issues": [],
-      "title": "AP Chemistry Units 2027: Complete Course Map - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/units/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-1-atomic-structure-properties/",
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-nested-traversal-data-aggregation-set-21/",
       "status": 200,
       "elapsed_ms": 1995,
-      "bytes_read": 84426,
+      "bytes_read": 155308,
       "issues": [],
-      "title": "AP Chemistry Unit 1: Atomic Structure and Properties — Complete Lesson & Practice - Salar Cafe",
+      "title": "AP Computer Science A Coding Playground Practice Set 21: Nested Traversal & Data Aggregation - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-1-atomic-structure-properties/",
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-nested-traversal-data-aggregation-set-21/",
       "description_present": true,
       "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-2-compound-structure-properties/",
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-object-collaboration-collection-processing-set-17/",
       "status": 200,
-      "elapsed_ms": 1966,
-      "bytes_read": 84611,
+      "elapsed_ms": 2139,
+      "bytes_read": 155954,
       "issues": [],
-      "title": "AP Chemistry Unit 2: Compound Structure and Properties - Salar Cafe",
+      "title": "AP Computer Science A Coding Playground Practice Set 17: Object Collaboration & Collection Processing - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-2-compound-structure-properties/",
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-object-collaboration-collection-processing-set-17/",
       "description_present": true,
       "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-3-properties-substances-mixtures/",
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-object-collaboration-encapsulation-data-collections-set-28/",
       "status": 200,
-      "elapsed_ms": 1811,
-      "bytes_read": 84674,
+      "elapsed_ms": 2078,
+      "bytes_read": 155199,
       "issues": [],
-      "title": "AP Chemistry Unit 3: Properties of Substances and Mixtures - Salar Cafe",
+      "title": "AP Computer Science A Coding Playground Set 28: Object Collaboration, Encapsulation & Data Collections - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-3-properties-substances-mixtures/",
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-object-collaboration-encapsulation-data-collections-set-28/",
       "description_present": true,
       "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-4-chemical-reactions/",
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-recursive-reasoning-collection-processing-set-27/",
       "status": 200,
-      "elapsed_ms": 1637,
-      "bytes_read": 131374,
+      "elapsed_ms": 2006,
+      "bytes_read": 153136,
       "issues": [],
-      "title": "AP Chemistry Unit 4: Chemical Reactions — Complete Lesson & Practice - Salar Cafe",
+      "title": "AP Computer Science A Coding Playground Set 27: Recursive Reasoning & Collection Processing - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-4-chemical-reactions/",
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-recursive-reasoning-collection-processing-set-27/",
       "description_present": true,
       "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-5-kinetics/",
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-search-sort-data-representation-set-19/",
       "status": 200,
-      "elapsed_ms": 1527,
-      "bytes_read": 130854,
+      "elapsed_ms": 1911,
+      "bytes_read": 155970,
       "issues": [],
-      "title": "AP Chemistry Unit 5: Kinetics — Complete Lesson & Practice - Salar Cafe",
+      "title": "AP Computer Science A Coding Playground Practice Set 19: Search, Sort & Data Representation - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-5-kinetics/",
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-search-sort-data-representation-set-19/",
       "description_present": true,
       "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-6-thermochemistry/",
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-searching-sorting-recursion-set-7/",
       "status": 200,
-      "elapsed_ms": 1741,
-      "bytes_read": 129960,
+      "elapsed_ms": 1621,
+      "bytes_read": 150749,
       "issues": [],
-      "title": "AP Chemistry Unit 6: Thermochemistry — Complete Lesson & Practice - Salar Cafe",
+      "title": "AP Computer Science A Coding Playground Practice Set 7: Searching, Sorting & Recursion - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-6-thermochemistry/",
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-searching-sorting-recursion-set-7/",
       "description_present": true,
       "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-7-equilibrium/",
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-simulation-invariants-data-structures-set-24/",
       "status": 200,
-      "elapsed_ms": 1755,
-      "bytes_read": 129696,
+      "elapsed_ms": 1854,
+      "bytes_read": 155567,
       "issues": [],
-      "title": "AP Chemistry Unit 7: Equilibrium — Complete Lesson & Practice - Salar Cafe",
+      "title": "AP Computer Science A Coding Playground Practice Set 24: Simulation, Invariants & Data Structures - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-7-equilibrium/",
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-simulation-invariants-data-structures-set-24/",
       "description_present": true,
       "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-8-acids-bases/",
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-specification-testing-debugging-set-9/",
       "status": 200,
-      "elapsed_ms": 1818,
-      "bytes_read": 129518,
+      "elapsed_ms": 1604,
+      "bytes_read": 152285,
       "issues": [],
-      "title": "AP Chemistry Unit 8: Acids and Bases — Complete Lesson & Practice - Salar Cafe",
+      "title": "AP Computer Science A Coding Playground Practice Set 9: Specification, Testing & Debugging - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-8-acids-bases/",
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-specification-testing-debugging-set-9/",
       "description_present": true,
       "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-9-applications-thermodynamics/",
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-specification-testing-refactoring-set-20/",
       "status": 200,
-      "elapsed_ms": 1904,
-      "bytes_read": 130202,
+      "elapsed_ms": 1787,
+      "bytes_read": 154072,
       "issues": [],
-      "title": "AP Chemistry Unit 9: Applications of Thermodynamics — Complete Lesson & Practice - Salar Cafe",
+      "title": "AP Computer Science A Coding Playground Practice Set 20: Specification, Testing & Refactoring - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-chemistry/units/unit-9-applications-thermodynamics/",
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-specification-testing-refactoring-set-20/",
       "description_present": true,
       "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/",
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-static-instance-overloading-method-selection-set-34/",
       "status": 200,
-      "elapsed_ms": 273,
-      "bytes_read": 85886,
+      "elapsed_ms": 1969,
+      "bytes_read": 153230,
       "issues": [],
-      "title": "AP Computer Science A 2027: Complete Study Guide & Practice - Salar Cafe",
+      "title": "AP Computer Science A Coding Playground Set 34: Static vs Instance Methods, Overloading & Method Selection - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/",
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-static-instance-overloading-method-selection-set-34/",
       "description_present": true,
       "robots": "index,follow,max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/calculator-rules/",
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-string-algorithms-nested-iteration-robust-testing-set-29/",
       "status": 200,
-      "elapsed_ms": 269,
-      "bytes_read": 81761,
+      "elapsed_ms": 5027,
+      "bytes_read": 152625,
+      "issues": [],
+      "title": "AP Computer Science A Coding Playground Set 29: String Algorithms, Nested Iteration & Robust Testing - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-string-algorithms-nested-iteration-robust-testing-set-29/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-strings-control-structures-set-3/",
+      "status": 200,
+      "elapsed_ms": 3462,
+      "bytes_read": 151219,
+      "issues": [],
+      "title": "AP Computer Science A Coding Playground Practice Set 3: Strings & Control Structures - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-strings-control-structures-set-3/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-traversal-mutation-correctness-set-16/",
+      "status": 200,
+      "elapsed_ms": 3780,
+      "bytes_read": 155695,
+      "issues": [],
+      "title": "AP Computer Science A Coding Playground Practice Set 16: Traversal, Mutation & Correctness - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-traversal-mutation-correctness-set-16/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/frq-blueprint-lab/",
+      "status": 200,
+      "elapsed_ms": 282,
+      "bytes_read": 82732,
+      "issues": [],
+      "title": "AP Computer Science A FRQ Blueprint Practice 2027 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/frq-blueprint-lab/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/mixed-diagnostic/",
+      "status": 200,
+      "elapsed_ms": 271,
+      "bytes_read": 139371,
+      "issues": [],
+      "title": "AP Computer Science A Mixed Diagnostic: Units 1–4 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/mixed-diagnostic/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/timed-frq-practice-set-1/",
+      "status": 200,
+      "elapsed_ms": 2047,
+      "bytes_read": 121324,
+      "issues": [],
+      "title": "AP Computer Science A Timed FRQ Practice Set 1 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/timed-frq-practice-set-1/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/timed-frq-practice-set-2/",
+      "status": 200,
+      "elapsed_ms": 2323,
+      "bytes_read": 120447,
+      "issues": [],
+      "title": "AP Computer Science A Timed FRQ Practice Set 2 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/timed-frq-practice-set-2/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/timed-frq-practice-set-3/",
+      "status": 200,
+      "elapsed_ms": 1761,
+      "bytes_read": 119708,
+      "issues": [],
+      "title": "AP Computer Science A Timed FRQ Practice Set 3 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/timed-frq-practice-set-3/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/reference-guide/",
+      "status": 200,
+      "elapsed_ms": 272,
+      "bytes_read": 84924,
+      "issues": [],
+      "title": "AP Computer Science A Reference Guide 2027 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/reference-guide/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/reference-guide/java-quick-reference-mastery/",
+      "status": 200,
+      "elapsed_ms": 1599,
+      "bytes_read": 129248,
+      "issues": [],
+      "title": "AP Computer Science A Java Quick Reference Mastery 2027 - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/reference-guide/java-quick-reference-mastery/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/",
+      "status": 200,
+      "elapsed_ms": 272,
+      "bytes_read": 84861,
+      "issues": [],
+      "title": "AP Computer Science A Units 2027: Complete Course Map - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-1-using-objects-methods/",
+      "status": 200,
+      "elapsed_ms": 1775,
+      "bytes_read": 86025,
+      "issues": [],
+      "title": "AP Computer Science A Unit 1: Using Objects and Methods — Complete Lesson & Practice - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-1-using-objects-methods/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-2-selection-iteration/",
+      "status": 200,
+      "elapsed_ms": 2049,
+      "bytes_read": 84714,
+      "issues": [],
+      "title": "AP Computer Science A Unit 2: Selection and Iteration - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-2-selection-iteration/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-3-class-creation/",
+      "status": 200,
+      "elapsed_ms": 1621,
+      "bytes_read": 84591,
+      "issues": [],
+      "title": "AP Computer Science A Unit 3: Class Creation - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-3-class-creation/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-4-data-collections/",
+      "status": 200,
+      "elapsed_ms": 1659,
+      "bytes_read": 131776,
+      "issues": [],
+      "title": "AP Computer Science A Unit 4: Data Collections — Complete Lesson & Practice - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-4-data-collections/",
+      "description_present": true,
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/",
+      "status": 200,
+      "elapsed_ms": 1744,
+      "bytes_read": 97155,
       "issues": [
-        "multiple_h1"
+        "missing_h1"
       ],
-      "title": "AP Computer Science A Calculator & Technology Rules 2027 - Salar Cafe",
-      "h1_count": 2,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/calculator-rules/",
+      "title": "AP Precalculus 2027: Complete Study Guide, Functions & Practice",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/exam-date/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/calculator-policy/",
       "status": 200,
-      "elapsed_ms": 1869,
-      "bytes_read": 80583,
+      "elapsed_ms": 325,
+      "bytes_read": 93038,
       "issues": [],
-      "title": "AP Computer Science A Exam Date 2027 - Salar Cafe",
+      "title": "AP Precalculus Calculator Policy 2027: When a Graphing Calculator Is Required",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/exam-date/",
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/calculator-policy/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/exam-format/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exam-date/",
       "status": 200,
-      "elapsed_ms": 285,
-      "bytes_read": 82992,
-      "issues": [],
-      "title": "AP Computer Science A Exam Format 2027 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/exam-format/",
+      "elapsed_ms": 1847,
+      "bytes_read": 91740,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Exam Date 2027: May 11, Session 1",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exam-date/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/exam-length/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exam-format/",
       "status": 200,
-      "elapsed_ms": 2000,
-      "bytes_read": 80587,
-      "issues": [],
-      "title": "How Long Is the AP Computer Science A Exam in 2027? - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/exam-length/",
+      "elapsed_ms": 1753,
+      "bytes_read": 94862,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Exam Format 2027: 42 MCQs, 4 FRQs & Calculator Split",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exam-format/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/interactive-labs/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exam-length/",
       "status": 200,
-      "elapsed_ms": 283,
-      "bytes_read": 85296,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground & Trace Explorer - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/interactive-labs/",
+      "elapsed_ms": 266,
+      "bytes_read": 92173,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "How Long Is the AP Precalculus Exam 2027? Timing & Pacing",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exam-length/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/interactive-labs/coding-playground-practice-set-10/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/",
       "status": 200,
-      "elapsed_ms": 1994,
-      "bytes_read": 151183,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 10: Data Collections Algorithms & Responsible Computing - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/interactive-labs/coding-playground-practice-set-10/",
+      "elapsed_ms": 1612,
+      "bytes_read": 95602,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Unit 2: Exponential and Logarithmic Functions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/competing-function-model-validation/",
       "status": 200,
-      "elapsed_ms": 277,
-      "bytes_read": 137959,
-      "issues": [],
-      "title": "AP Computer Science A Practice 2027: MCQ & FRQ System - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/",
+      "elapsed_ms": 1694,
+      "bytes_read": 107483,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus 2.6 Competing Function Model Validation: Residuals & Regression",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/competing-function-model-validation/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/code-analysis-debugging-lab/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/exponential-logarithmic-equations-inequalities/",
       "status": 200,
-      "elapsed_ms": 1851,
-      "bytes_read": 82659,
-      "issues": [],
-      "title": "AP Computer Science A Code Analysis & Debugging Practice - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/code-analysis-debugging-lab/",
+      "elapsed_ms": 266,
+      "bytes_read": 102698,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus 2.13 Exponential & Logarithmic Equations and Inequalities",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/exponential-logarithmic-equations-inequalities/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/code-tracing-program-reasoning-set-1/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/logarithmic-function-context-data-modeling/",
       "status": 200,
-      "elapsed_ms": 2055,
-      "bytes_read": 148450,
-      "issues": [],
-      "title": "AP Computer Science A Code Tracing & Program Reasoning Set 1 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/code-tracing-program-reasoning-set-1/",
+      "elapsed_ms": 1776,
+      "bytes_read": 110211,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus 2.14 Logarithmic Function Context & Data Modeling",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/logarithmic-function-context-data-modeling/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/code-tracing-program-reasoning-set-2/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/logarithmic-function-manipulation/",
       "status": 200,
-      "elapsed_ms": 1953,
-      "bytes_read": 150268,
-      "issues": [],
-      "title": "AP Computer Science A Code Tracing & Program Reasoning Set 2 - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/code-tracing-program-reasoning-set-2/",
+      "elapsed_ms": 265,
+      "bytes_read": 97140,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus 2.12: Logarithmic Function Manipulation",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/logarithmic-function-manipulation/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-2d-array-traversal-testing-set-31/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/semi-log-plots/",
       "status": 200,
-      "elapsed_ms": 1875,
-      "bytes_read": 152346,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Set 31: 2D Array Traversal, Aliasing & Boundary Testing - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-2d-array-traversal-testing-set-31/",
+      "elapsed_ms": 268,
+      "bytes_read": 103160,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus 2.15 Semi-Log Plots: Graphs, Models & Practice",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/semi-log-plots/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-2d-arrays-nested-traversal-set-6/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/formula-reference/",
       "status": 200,
-      "elapsed_ms": 1858,
-      "bytes_read": 149826,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 6: 2D Arrays & Nested Traversal - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-2d-arrays-nested-traversal-set-6/",
+      "elapsed_ms": 1725,
+      "bytes_read": 95221,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Formula & Function Reference Guide 2027",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/formula-reference/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-arraylist-2d-arrays-set-1/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/modeling-labs/",
       "status": 200,
-      "elapsed_ms": 2046,
-      "bytes_read": 150659,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 1: ArrayList & 2D Arrays - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-arraylist-2d-arrays-set-1/",
+      "elapsed_ms": 263,
+      "bytes_read": 94724,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Full Graphing Calculator & Function Explorer",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/modeling-labs/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-arraylist-data-analysis-set-5/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/parameters-vectors-matrices/",
       "status": 200,
-      "elapsed_ms": 1742,
-      "bytes_read": 150101,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 5: ArrayList Data Analysis - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-arraylist-data-analysis-set-5/",
+      "elapsed_ms": 268,
+      "bytes_read": 94832,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Unit 4: Parameters, Vectors, and Matrices",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/parameters-vectors-matrices/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-arraylist-mutation-index-invariants-set-32/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/polynomial-rational-functions/",
       "status": 200,
-      "elapsed_ms": 4137,
-      "bytes_read": 152211,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Set 32: ArrayList Mutation, Index Invariants & Filtering - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-arraylist-mutation-index-invariants-set-32/",
+      "elapsed_ms": 264,
+      "bytes_read": 95118,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Unit 1: Polynomial and Rational Functions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/polynomial-rational-functions/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-arrays-traversal-set-4/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/polynomial-rational-functions/function-model-construction-and-application/",
       "status": 200,
-      "elapsed_ms": 2887,
-      "bytes_read": 149870,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 4: Arrays & Traversal Algorithms - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-arrays-traversal-set-4/",
+      "elapsed_ms": 276,
+      "bytes_read": 114063,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus 1.14 Function Model Construction & Application",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/polynomial-rational-functions/function-model-construction-and-application/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-class-design-arraylist-data-analysis-set-22/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/polynomial-rational-functions/function-model-selection-and-assumption-articulation/",
       "status": 200,
-      "elapsed_ms": 2543,
-      "bytes_read": 156007,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 22: Class Design & ArrayList Data Analysis - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-class-design-arraylist-data-analysis-set-22/",
+      "elapsed_ms": 261,
+      "bytes_read": 109318,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus 1.13 Function Model Selection & Assumptions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/polynomial-rational-functions/function-model-selection-and-assumption-articulation/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-class-design-object-collaboration-set-8/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/",
       "status": 200,
-      "elapsed_ms": 2465,
-      "bytes_read": 152238,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 8: Class Design & Object Collaboration - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-class-design-object-collaboration-set-8/",
+      "elapsed_ms": 267,
+      "bytes_read": 139330,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Practice Test 2027: Topic Practice & Diagnostics",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-classes-methods-set-2/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-1/",
       "status": 200,
-      "elapsed_ms": 2368,
-      "bytes_read": 151401,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 2: Classes & Methods - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-classes-methods-set-2/",
+      "elapsed_ms": 1902,
+      "bytes_read": 164000,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Assessed Units 1–3 Mixed Synthesis Set 1",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-1/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-collection-transformation-contract-design-set-25/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-2/",
       "status": 200,
-      "elapsed_ms": 1674,
-      "bytes_read": 155198,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 25: Collection Transformation & Contract-Driven Design - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-collection-transformation-contract-design-set-25/",
+      "elapsed_ms": 1749,
+      "bytes_read": 162606,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Assessed Units 1–3 Mixed Synthesis Set 2",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-2/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-collections-helper-methods-set-12/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-3/",
       "status": 200,
-      "elapsed_ms": 1842,
-      "bytes_read": 153233,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 12: Collections & Helper-Method Design - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-collections-helper-methods-set-12/",
+      "elapsed_ms": 1899,
+      "bytes_read": 165845,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Assessed Units 1–3 Mixed Synthesis Set 3",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-3/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-constructors-encapsulation-object-state-set-33/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-4/",
       "status": 200,
-      "elapsed_ms": 1901,
-      "bytes_read": 153197,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Set 33: Constructors, Encapsulation & Object State - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-constructors-encapsulation-object-state-set-33/",
+      "elapsed_ms": 1454,
+      "bytes_read": 164333,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Assessed Units 1–3 Mixed Synthesis Set 4",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-4/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-decomposition-invariants-data-transformation-set-18/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/composition-inverse-domain-synthesis-set-18/",
       "status": 200,
-      "elapsed_ms": 1774,
-      "bytes_read": 156471,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 18: Decomposition, Invariants & Data Transformation - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-decomposition-invariants-data-transformation-set-18/",
+      "elapsed_ms": 2070,
+      "bytes_read": 166396,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Composition, Inverses & Domain Reasoning Synthesis Set 18",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/composition-inverse-domain-synthesis-set-18/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-efficiency-aliasing-robust-collections-set-26/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/decision-justification-synthesis-set-11/",
       "status": 200,
-      "elapsed_ms": 1834,
-      "bytes_read": 152694,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Set 26: Algorithmic Efficiency, Aliasing & Robust Collection Processing - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-efficiency-aliasing-robust-collections-set-26/",
+      "elapsed_ms": 4485,
+      "bytes_read": 165937,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Decision & Justification Synthesis Set 11",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/decision-justification-synthesis-set-11/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-four-frq-blueprint-set-14/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/evidence-assumptions-communication-synthesis-set-10/",
       "status": 200,
-      "elapsed_ms": 1600,
-      "bytes_read": 154609,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 14: Four-FRQ Blueprint - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-four-frq-blueprint-set-14/",
+      "elapsed_ms": 2511,
+      "bytes_read": 167605,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Evidence, Assumptions & Communication Synthesis Set 10",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/evidence-assumptions-communication-synthesis-set-10/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-frq-testing-repair-set-15/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/exponential-growth-logarithmic-scales-data-linearization-synthesis-set-23/",
       "status": 200,
-      "elapsed_ms": 1685,
-      "bytes_read": 156091,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 15: FRQ Testing & Repair - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-frq-testing-repair-set-15/",
+      "elapsed_ms": 2754,
+      "bytes_read": 164445,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Exponential Growth, Logarithmic Scales & Data Linearization Synthesis Set 23",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/exponential-growth-logarithmic-scales-data-linearization-synthesis-set-23/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-helper-methods-decomposition-testing-set-30/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/exponential-logarithmic-model-validation-synthesis-set-19/",
       "status": 200,
-      "elapsed_ms": 1714,
-      "bytes_read": 152688,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Set 30: Helper Methods, Decomposition & Test-Oriented Design - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-helper-methods-decomposition-testing-set-30/",
+      "elapsed_ms": 2828,
+      "bytes_read": 165709,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Exponential, Logarithmic & Model Validation Synthesis Set 19",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/exponential-logarithmic-model-validation-synthesis-set-19/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-method-contracts-testing-data-collections-set-23/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/frq-practice/",
       "status": 200,
-      "elapsed_ms": 1762,
-      "bytes_read": 157235,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 23: Method Contracts, Testing & Data Collections - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-method-contracts-testing-data-collections-set-23/",
+      "elapsed_ms": 263,
+      "bytes_read": 98597,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus FRQ Practice 2027: Original Free-Response Questions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/frq-practice/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-methods-control-collections-set-13/",
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/function-families-parameter-inference-synthesis-set-7/",
+      "status": 200,
+      "elapsed_ms": 264,
+      "bytes_read": 166370,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Function Families & Parameter Inference Synthesis Set 7",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/function-families-parameter-inference-synthesis-set-7/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/graphical-numerical-algebraic-reasoning-synthesis-set-6/",
+      "status": 200,
+      "elapsed_ms": 4042,
+      "bytes_read": 165564,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Graphical, Numerical & Algebraic Reasoning Synthesis Set 6",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/graphical-numerical-algebraic-reasoning-synthesis-set-6/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/inverse-trigonometric-reasoning-restricted-domains-synthesis-set-25/",
+      "status": 200,
+      "elapsed_ms": 2580,
+      "bytes_read": 163128,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Inverse Trigonometric Reasoning & Restricted Domains Synthesis Set 25",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/inverse-trigonometric-reasoning-restricted-domains-synthesis-set-25/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/mcq-practice/",
+      "status": 200,
+      "elapsed_ms": 270,
+      "bytes_read": 95442,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus MCQ Practice 2027: Original Questions with Explanations",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/mcq-practice/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-comparison-constraints-synthesis-set-8/",
+      "status": 200,
+      "elapsed_ms": 2113,
+      "bytes_read": 166201,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Model Comparison & Constraint Reasoning Synthesis Set 8",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-comparison-constraints-synthesis-set-8/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-diagnostics-decision-thresholds-synthesis-set-15/",
+      "status": 200,
+      "elapsed_ms": 368,
+      "bytes_read": 164962,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Model Diagnostics & Decision Thresholds Synthesis Set 15",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-diagnostics-decision-thresholds-synthesis-set-15/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-reconciliation-assumption-stress-test-synthesis-set-17/",
+      "status": 200,
+      "elapsed_ms": 2254,
+      "bytes_read": 167408,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Model Reconciliation & Assumption Stress-Test Synthesis Set 17",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-reconciliation-assumption-stress-test-synthesis-set-17/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-selection-under-constraints-synthesis-set-12/",
+      "status": 200,
+      "elapsed_ms": 2298,
+      "bytes_read": 166444,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Model Selection Under Constraints Synthesis Set 12",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-selection-under-constraints-synthesis-set-12/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/modeling-technology-reasoning-synthesis-set-5/",
+      "status": 200,
+      "elapsed_ms": 1825,
+      "bytes_read": 162613,
+      "issues": [],
+      "title": "AP Precalculus Modeling & Technology Reasoning Synthesis Set 5",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/modeling-technology-reasoning-synthesis-set-5/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/multi-representation-error-detection-synthesis-set-16/",
       "status": 200,
       "elapsed_ms": 1738,
-      "bytes_read": 153160,
-      "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 13: Methods, Control & Collections Integration - Salar Cafe",
-      "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-methods-control-collections-set-13/",
+      "bytes_read": 167310,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Multi-Representation Error Detection Synthesis Set 16",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/multi-representation-error-detection-synthesis-set-16/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/parameter-sensitivity-robustness-synthesis-set-14/",
+      "status": 200,
+      "elapsed_ms": 1945,
+      "bytes_read": 167288,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Parameter Sensitivity & Robustness Synthesis Set 14",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/parameter-sensitivity-robustness-synthesis-set-14/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/piecewise-functions-continuity-model-selection-synthesis-set-29/",
+      "status": 200,
+      "elapsed_ms": 263,
+      "bytes_read": 163847,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Piecewise Functions, Continuity & Model Selection Synthesis Set 29",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/piecewise-functions-continuity-model-selection-synthesis-set-29/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/polar-functions-rates-change-synthesis-set-21/",
+      "status": 200,
+      "elapsed_ms": 2008,
+      "bytes_read": 162574,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Polar Functions & Rates of Change Synthesis Set 21",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/polar-functions-rates-change-synthesis-set-21/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/polynomial-rational-asymptotic-behavior-synthesis-set-22/",
+      "status": 200,
+      "elapsed_ms": 2033,
+      "bytes_read": 162325,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Polynomial, Rational & Asymptotic Behavior Synthesis Set 22",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/polynomial-rational-asymptotic-behavior-synthesis-set-22/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/polynomial-transformation-zeros-parameter-estimation-synthesis-set-24/",
+      "status": 200,
+      "elapsed_ms": 1901,
+      "bytes_read": 163051,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Polynomial Transformation, Zeros & Parameter Estimation Synthesis Set 24",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/polynomial-transformation-zeros-parameter-estimation-synthesis-set-24/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/quantitative-reasoning-error-analysis-synthesis-set-9/",
+      "status": 200,
+      "elapsed_ms": 2402,
+      "bytes_read": 165387,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Quantitative Reasoning & Error Analysis Synthesis Set 9",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/quantitative-reasoning-error-analysis-synthesis-set-9/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/rational-equations-extraneous-domain-constraints-synthesis-set-28/",
+      "status": 200,
+      "elapsed_ms": 2473,
+      "bytes_read": 164841,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Rational Equations, Extraneous Solutions & Domain Constraints Synthesis Set 28",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/rational-equations-extraneous-domain-constraints-synthesis-set-28/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/representation-translation-validation-synthesis-set-13/",
+      "status": 200,
+      "elapsed_ms": 2242,
+      "bytes_read": 167570,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Representation Translation & Validation Synthesis Set 13",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/representation-translation-validation-synthesis-set-13/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/tables-differences-function-family-classification-synthesis-set-26/",
+      "status": 200,
+      "elapsed_ms": 2134,
+      "bytes_read": 164678,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Tables, Differences & Function Family Classification Synthesis Set 26",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/tables-differences-function-family-classification-synthesis-set-26/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/trigonometric-modeling-periodic-validation-synthesis-set-20/",
+      "status": 200,
+      "elapsed_ms": 264,
+      "bytes_read": 164878,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Trigonometric Modeling & Periodic Validation Synthesis Set 20",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/trigonometric-modeling-periodic-validation-synthesis-set-20/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/trigonometric-transformations-equation-solving-synthesis-set-27/",
+      "status": 200,
+      "elapsed_ms": 2136,
+      "bytes_read": 161984,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Trigonometric Transformations & Equation Solving Synthesis Set 27",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/trigonometric-transformations-equation-solving-synthesis-set-27/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/unit-1-mastery-check/",
+      "status": 200,
+      "elapsed_ms": 263,
+      "bytes_read": 93159,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Unit 1 Mastery Check: Polynomial & Rational Functions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/unit-1-mastery-check/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/unit-2-mastery-check/",
+      "status": 200,
+      "elapsed_ms": 266,
+      "bytes_read": 93178,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Unit 2 Mastery Check: Exponential & Logarithmic Functions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/unit-2-mastery-check/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/unit-3-mastery-check/",
+      "status": 200,
+      "elapsed_ms": 1792,
+      "bytes_read": 93785,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Unit 3 Mastery Check: Trigonometric & Polar Functions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/unit-3-mastery-check/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/score-calculator/",
+      "status": 200,
+      "elapsed_ms": 266,
+      "bytes_read": 92121,
+      "issues": [],
+      "title": "AP Precalculus Score Calculator 2027: Section-Weighted Estimate",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/score-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/syllabus/",
+      "status": 200,
+      "elapsed_ms": 1952,
+      "bytes_read": 99141,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Syllabus 2026–27: 58 Official Topics",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/syllabus/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/",
+      "status": 200,
+      "elapsed_ms": 278,
+      "bytes_read": 95348,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Unit 3: Trigonometric and Polar Functions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/equivalent-representations-trigonometric-functions/",
+      "status": 200,
+      "elapsed_ms": 285,
+      "bytes_read": 94638,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.12: Equivalent Representations of Trigonometric Functions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/equivalent-representations-trigonometric-functions/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/inverse-trigonometric-functions/",
+      "status": 200,
+      "elapsed_ms": 273,
+      "bytes_read": 93721,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.9: Inverse Trigonometric Functions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/inverse-trigonometric-functions/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/periodic-phenomena/",
+      "status": 200,
+      "elapsed_ms": 337,
+      "bytes_read": 94337,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.1: Periodic Phenomena",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/periodic-phenomena/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/polar-function-graphs/",
+      "status": 200,
+      "elapsed_ms": 3356,
+      "bytes_read": 94806,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.14: Polar Function Graphs",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/polar-function-graphs/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/rates-of-change-in-polar-functions/",
+      "status": 200,
+      "elapsed_ms": 263,
+      "bytes_read": 98430,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.15: Rates of Change in Polar Functions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/rates-of-change-in-polar-functions/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/secant-cosecant-cotangent-functions/",
+      "status": 200,
+      "elapsed_ms": 3165,
+      "bytes_read": 94238,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.11: The Secant, Cosecant, and Cotangent Functions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/secant-cosecant-cotangent-functions/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sine-cosine-and-tangent/",
+      "status": 200,
+      "elapsed_ms": 274,
+      "bytes_read": 94509,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.2: Sine, Cosine, and Tangent",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sine-cosine-and-tangent/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sine-cosine-function-graphs/",
+      "status": 200,
+      "elapsed_ms": 281,
+      "bytes_read": 95472,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.4: Sine and Cosine Function Graphs",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sine-cosine-function-graphs/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sine-cosine-function-values/",
+      "status": 200,
+      "elapsed_ms": 291,
+      "bytes_read": 95548,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.3: Sine and Cosine Function Values",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sine-cosine-function-values/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sinusoidal-function-context-data-modeling/",
+      "status": 200,
+      "elapsed_ms": 274,
+      "bytes_read": 96451,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.7: Sinusoidal Function Context and Data Modeling",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sinusoidal-function-context-data-modeling/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sinusoidal-function-transformations/",
+      "status": 200,
+      "elapsed_ms": 263,
+      "bytes_read": 96105,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.6: Sinusoidal Function Transformations",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sinusoidal-function-transformations/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sinusoidal-functions/",
+      "status": 200,
+      "elapsed_ms": 297,
+      "bytes_read": 95125,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.5: Sinusoidal Functions",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sinusoidal-functions/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/the-tangent-function/",
+      "status": 200,
+      "elapsed_ms": 283,
+      "bytes_read": 94571,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.8: The Tangent Function",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/the-tangent-function/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/trigonometric-equations-and-inequalities/",
+      "status": 200,
+      "elapsed_ms": 2460,
+      "bytes_read": 94292,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.10: Trigonometric Equations and Inequalities",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/trigonometric-equations-and-inequalities/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/trigonometry-and-polar-coordinates/",
+      "status": 200,
+      "elapsed_ms": 2920,
+      "bytes_read": 94872,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Topic 3.13: Trigonometry and Polar Coordinates",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/trigonometry-and-polar-coordinates/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/units/",
+      "status": 200,
+      "elapsed_ms": 2611,
+      "bytes_read": 96043,
+      "issues": [
+        "missing_h1"
+      ],
+      "title": "AP Precalculus Units 2027: All 4 Units & 58 Topics",
+      "h1_count": 0,
+      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/units/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/appliance-energy-cost-calculator/",
+      "status": 200,
+      "elapsed_ms": 3749,
+      "bytes_read": 92526,
+      "issues": [],
+      "title": "Appliance Energy Cost Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/appliance-energy-cost-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/aquarium-dose-calculator/",
+      "status": 200,
+      "elapsed_ms": 3448,
+      "bytes_read": 91216,
+      "issues": [],
+      "title": "Aquarium Dosing Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/aquarium-dose-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/aquarium-salinity-calculator/",
+      "status": 200,
+      "elapsed_ms": 4448,
+      "bytes_read": 90114,
+      "issues": [],
+      "title": "Aquarium Salinity Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/aquarium-salinity-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/aquarium-volume-calculator/",
+      "status": 200,
+      "elapsed_ms": 309,
+      "bytes_read": 97827,
+      "issues": [],
+      "title": "Aquarium Volume Calculator: Formula, Units & Results",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/aquarium-volume-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/ar-model/",
+      "status": 200,
+      "elapsed_ms": 290,
+      "bytes_read": 189184,
+      "issues": [],
+      "title": "AR Model: Formula, Worked Example & Interpretation",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/ar-model/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/arch-test/",
+      "status": 200,
+      "elapsed_ms": 2097,
+      "bytes_read": 188786,
+      "issues": [],
+      "title": "ARCH Test: Formula, Worked Example & Interpretation",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/arch-test/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/area-between-curves-calculator/",
+      "status": 200,
+      "elapsed_ms": 268,
+      "bytes_read": 89896,
+      "issues": [],
+      "title": "Area Under Curve Calculator: Formula, Steps & Results",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/area-between-curves-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/area-calculator/",
+      "status": 200,
+      "elapsed_ms": 270,
+      "bytes_read": 91435,
+      "issues": [],
+      "title": "Area Calculator: 10 Shapes, Perimeter & Unit Conversion",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/area-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/arima-model/",
+      "status": 200,
+      "elapsed_ms": 271,
+      "bytes_read": 190110,
+      "issues": [],
+      "title": "ARIMA Model: Formula, Worked Example & Interpretation",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/arima-model/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/aristocrat-cipher-solver/",
+      "status": 200,
+      "elapsed_ms": 1391,
+      "bytes_read": 90253,
+      "issues": [],
+      "title": "Aristocrat Cipher Solver | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/aristocrat-cipher-solver/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/arma-model/",
+      "status": 200,
+      "elapsed_ms": 280,
+      "bytes_read": 183921,
+      "issues": [],
+      "title": "ARMA Model: Formula, Worked Example & Interpretation",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/arma-model/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/arrhenius-rate-calculator/",
+      "status": 200,
+      "elapsed_ms": 5101,
+      "bytes_read": 92497,
+      "issues": [],
+      "title": "Arrhenius Equation Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/arrhenius-rate-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/arrow-spine-calculator/",
+      "status": 200,
+      "elapsed_ms": 281,
+      "bytes_read": 94388,
+      "issues": [],
+      "title": "Arrow Spine Calculator with FOC and Arrow Weight",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/arrow-spine-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/asbestos-abatement-cost-calculator/",
+      "status": 200,
+      "elapsed_ms": 4284,
+      "bytes_read": 91052,
+      "issues": [],
+      "title": "Asbestos Abatement Cost Calculator | U.S. Estimator",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/asbestos-abatement-cost-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/aspect-ratio-calculator/",
+      "status": 200,
+      "elapsed_ms": 266,
+      "bytes_read": 97352,
+      "issues": [],
+      "title": "Aspect Ratio Calculator: Formula & Results",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/aspect-ratio-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/asphalt-calculator/",
+      "status": 200,
+      "elapsed_ms": 266,
+      "bytes_read": 94036,
+      "issues": [],
+      "title": "Asphalt Calculator for Tons, Truckloads and Cost",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/asphalt-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/atbash-cipher-calculator/",
+      "status": 200,
+      "elapsed_ms": 906,
+      "bytes_read": 89806,
+      "issues": [],
+      "title": "Atbash Cipher Calculator | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/atbash-cipher-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/atom-economy-calculator/",
+      "status": 200,
+      "elapsed_ms": 266,
+      "bytes_read": 90734,
+      "issues": [],
+      "title": "Atom Economy Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/atom-economy-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/attic-ventilation-calculator/",
+      "status": 200,
+      "elapsed_ms": 3901,
+      "bytes_read": 94892,
+      "issues": [],
+      "title": "Attic Ventilation Calculator: Net Free Area and Vent Count",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/attic-ventilation-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/audio-file-size-calculator/",
+      "status": 200,
+      "elapsed_ms": 5958,
+      "bytes_read": 94022,
+      "issues": [],
+      "title": "Audio File Size Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/audio-file-size-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/augmented-dickey-fuller-test/",
+      "status": 200,
+      "elapsed_ms": 283,
+      "bytes_read": 190218,
+      "issues": [],
+      "title": "Augmented Dickey Fuller Test: Formula, Results & Guide",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/augmented-dickey-fuller-test/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/auto-glass-business-roi-calculator/",
+      "status": 200,
+      "elapsed_ms": 291,
+      "bytes_read": 88503,
+      "issues": [],
+      "title": "Auto Glass Business ROI Calculator: Formula, Units & Results",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/auto-glass-business-roi-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/auto-glass-lead-conversion-calculator/",
+      "status": 200,
+      "elapsed_ms": 274,
+      "bytes_read": 88241,
+      "issues": [],
+      "title": "Auto Glass Lead Conversion Calculator",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/auto-glass-lead-conversion-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     }
   ]
 }
