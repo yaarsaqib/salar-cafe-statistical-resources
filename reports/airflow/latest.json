@@ -1,31 +1,32 @@
 {
-  "date": "2026-12-13",
-  "generated_utc": "2026-12-13T17:39:07.238291+00:00",
+  "date": "2026-12-14",
+  "generated_utc": "2026-12-14T19:12:42.429153+00:00",
   "website": "https://onlineinternetcafe.com",
   "catalog_url_count": 3165,
-  "catalog_generated_utc": "2026-12-13T16:06:30+00:00",
+  "catalog_generated_utc": "2026-12-14T17:33:51+00:00",
   "catalog_warnings": [],
-  "batch_slot": 5,
+  "batch_slot": 6,
   "batch_count": 27,
   "checked": 125,
-  "http_200": 125,
-  "flagged": 68,
+  "http_200": 119,
+  "flagged": 7,
   "issue_counts": {
-    "missing_h1": 68
+    "http_504": 6,
+    "multiple_h1": 1
   },
   "wordpress": {
-    "pages": 2525,
-    "posts": 529
+    "pages": null,
+    "posts": null
   },
   "ga4": {
     "status": "not_configured"
   },
-  "previous_report_date": "2026-12-12",
+  "previous_report_date": "2026-12-13",
   "pages": [
     {
       "url": "https://onlineinternetcafe.com/",
       "status": 200,
-      "elapsed_ms": 120,
+      "elapsed_ms": 181,
       "bytes_read": 117343,
       "issues": [],
       "title": "Statistical Analysis Online: Free Tools & Guides | Salar Cafe",
@@ -37,7 +38,7 @@
     {
       "url": "https://onlineinternetcafe.com/statistical-calculators/",
       "status": 200,
-      "elapsed_ms": 264,
+      "elapsed_ms": 321,
       "bytes_read": 1832859,
       "issues": [],
       "title": "Free Online Statistical Calculators & Analysis Studio",
@@ -49,7 +50,7 @@
     {
       "url": "https://onlineinternetcafe.com/web-calculators/",
       "status": 200,
-      "elapsed_ms": 306,
+      "elapsed_ms": 319,
       "bytes_read": 113040,
       "issues": [],
       "title": "Web Calculators | Salar Cafe",
@@ -61,7 +62,7 @@
     {
       "url": "https://onlineinternetcafe.com/ap-score-calculator/",
       "status": 200,
-      "elapsed_ms": 821,
+      "elapsed_ms": 319,
       "bytes_read": 109498,
       "issues": [],
       "title": "AP Score Calculator 2027: 40 Subject Guides | Salar Cafe",
@@ -73,7 +74,7 @@
     {
       "url": "https://onlineinternetcafe.com/differential-equation-solver/",
       "status": 200,
-      "elapsed_ms": 733,
+      "elapsed_ms": 317,
       "bytes_read": 88496,
       "issues": [],
       "title": "Differential Equation Solver: ODE, PDE & Derivatives",
@@ -83,1580 +84,1428 @@
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-mixed-frq-design-algorithm-reasoning-set-11/",
+      "url": "https://onlineinternetcafe.com/auto-glass-repair-pricing-calculator/",
       "status": 200,
-      "elapsed_ms": 1812,
-      "bytes_read": 153154,
+      "elapsed_ms": 628,
+      "bytes_read": 89076,
       "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 11: Mixed FRQ Design & Algorithm Reasoning - Salar Cafe",
+      "title": "Auto Glass Repair Pricing Calculator",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-mixed-frq-design-algorithm-reasoning-set-11/",
+      "canonical": "https://onlineinternetcafe.com/auto-glass-repair-pricing-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-nested-traversal-data-aggregation-set-21/",
+      "url": "https://onlineinternetcafe.com/autocorrelation-function/",
       "status": 200,
-      "elapsed_ms": 1995,
-      "bytes_read": 155308,
+      "elapsed_ms": 851,
+      "bytes_read": 192737,
       "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 21: Nested Traversal & Data Aggregation - Salar Cafe",
+      "title": "Autocorrelation Function: Formula, Results & Guide",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-nested-traversal-data-aggregation-set-21/",
+      "canonical": "https://onlineinternetcafe.com/autocorrelation-function/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-object-collaboration-collection-processing-set-17/",
+      "url": "https://onlineinternetcafe.com/autocorrelation-test/",
       "status": 200,
-      "elapsed_ms": 2139,
-      "bytes_read": 155954,
+      "elapsed_ms": 798,
+      "bytes_read": 148760,
       "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 17: Object Collaboration & Collection Processing - Salar Cafe",
+      "title": "Autocorrelation Test: Formula, Interpretation, SPSS, Python, R and Excel Guide - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-object-collaboration-collection-processing-set-17/",
+      "canonical": "https://onlineinternetcafe.com/autocorrelation-test/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-object-collaboration-encapsulation-data-collections-set-28/",
+      "url": "https://onlineinternetcafe.com/autokey-cipher-calculator/",
       "status": 200,
-      "elapsed_ms": 2078,
-      "bytes_read": 155199,
+      "elapsed_ms": 314,
+      "bytes_read": 89890,
       "issues": [],
-      "title": "AP Computer Science A Coding Playground Set 28: Object Collaboration, Encapsulation & Data Collections - Salar Cafe",
+      "title": "Autokey Cipher Calculator | Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-object-collaboration-encapsulation-data-collections-set-28/",
+      "canonical": "https://onlineinternetcafe.com/autokey-cipher-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-recursive-reasoning-collection-processing-set-27/",
+      "url": "https://onlineinternetcafe.com/autokey-decipher-calculator/",
       "status": 200,
-      "elapsed_ms": 2006,
-      "bytes_read": 153136,
+      "elapsed_ms": 1063,
+      "bytes_read": 90355,
       "issues": [],
-      "title": "AP Computer Science A Coding Playground Set 27: Recursive Reasoning & Collection Processing - Salar Cafe",
+      "title": "Autokey Decipher Calculator | Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-recursive-reasoning-collection-processing-set-27/",
+      "canonical": "https://onlineinternetcafe.com/autokey-decipher-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-search-sort-data-representation-set-19/",
+      "url": "https://onlineinternetcafe.com/average-atomic-mass-calculator/",
       "status": 200,
-      "elapsed_ms": 1911,
-      "bytes_read": 155970,
+      "elapsed_ms": 2846,
+      "bytes_read": 96394,
       "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 19: Search, Sort & Data Representation - Salar Cafe",
+      "title": "Average Atomic Mass Calculator: Calculator and Guide",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-search-sort-data-representation-set-19/",
+      "canonical": "https://onlineinternetcafe.com/average-atomic-mass-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-searching-sorting-recursion-set-7/",
+      "url": "https://onlineinternetcafe.com/average-variance-extracted/",
       "status": 200,
-      "elapsed_ms": 1621,
-      "bytes_read": 150749,
+      "elapsed_ms": 764,
+      "bytes_read": 180035,
       "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 7: Searching, Sorting & Recursion - Salar Cafe",
+      "title": "Average Variance Extracted: Results & Interpretation",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-searching-sorting-recursion-set-7/",
+      "canonical": "https://onlineinternetcafe.com/average-variance-extracted/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-simulation-invariants-data-structures-set-24/",
+      "url": "https://onlineinternetcafe.com/bac-calculator/",
       "status": 200,
-      "elapsed_ms": 1854,
-      "bytes_read": 155567,
+      "elapsed_ms": 341,
+      "bytes_read": 92369,
       "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 24: Simulation, Invariants & Data Structures - Salar Cafe",
+      "title": "BAC Calculator with Drink Size, ABV and Time",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-simulation-invariants-data-structures-set-24/",
+      "canonical": "https://onlineinternetcafe.com/bac-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-specification-testing-debugging-set-9/",
+      "url": "https://onlineinternetcafe.com/backfill-volume-calculator/",
       "status": 200,
-      "elapsed_ms": 1604,
-      "bytes_read": 152285,
+      "elapsed_ms": 2752,
+      "bytes_read": 94156,
       "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 9: Specification, Testing & Debugging - Salar Cafe",
+      "title": "Backfill Volume Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-specification-testing-debugging-set-9/",
+      "canonical": "https://onlineinternetcafe.com/backfill-volume-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-specification-testing-refactoring-set-20/",
+      "url": "https://onlineinternetcafe.com/backsplash-tile-calculator/",
       "status": 200,
-      "elapsed_ms": 1787,
-      "bytes_read": 154072,
+      "elapsed_ms": 313,
+      "bytes_read": 95800,
       "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 20: Specification, Testing & Refactoring - Salar Cafe",
+      "title": "Backsplash Tile Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-specification-testing-refactoring-set-20/",
+      "canonical": "https://onlineinternetcafe.com/backsplash-tile-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-static-instance-overloading-method-selection-set-34/",
+      "url": "https://onlineinternetcafe.com/baconian-cipher-calculator/",
       "status": 200,
-      "elapsed_ms": 1969,
-      "bytes_read": 153230,
+      "elapsed_ms": 674,
+      "bytes_read": 90367,
       "issues": [],
-      "title": "AP Computer Science A Coding Playground Set 34: Static vs Instance Methods, Overloading & Method Selection - Salar Cafe",
+      "title": "Baconian Cipher Calculator | Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-static-instance-overloading-method-selection-set-34/",
+      "canonical": "https://onlineinternetcafe.com/baconian-cipher-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-string-algorithms-nested-iteration-robust-testing-set-29/",
+      "url": "https://onlineinternetcafe.com/baconian-decipher-calculator/",
       "status": 200,
-      "elapsed_ms": 5027,
-      "bytes_read": 152625,
+      "elapsed_ms": 639,
+      "bytes_read": 90853,
       "issues": [],
-      "title": "AP Computer Science A Coding Playground Set 29: String Algorithms, Nested Iteration & Robust Testing - Salar Cafe",
+      "title": "Baconian Decipher Calculator | Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-string-algorithms-nested-iteration-robust-testing-set-29/",
+      "canonical": "https://onlineinternetcafe.com/baconian-decipher-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-strings-control-structures-set-3/",
+      "url": "https://onlineinternetcafe.com/bacterial-growth-calculator/",
       "status": 200,
-      "elapsed_ms": 3462,
-      "bytes_read": 151219,
+      "elapsed_ms": 2430,
+      "bytes_read": 90803,
       "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 3: Strings & Control Structures - Salar Cafe",
+      "title": "Bacterial Growth Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-strings-control-structures-set-3/",
+      "canonical": "https://onlineinternetcafe.com/bacterial-growth-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-traversal-mutation-correctness-set-16/",
+      "url": "https://onlineinternetcafe.com/bakers-percentage-calculator/",
       "status": 200,
-      "elapsed_ms": 3780,
-      "bytes_read": 155695,
+      "elapsed_ms": 1031,
+      "bytes_read": 90749,
       "issues": [],
-      "title": "AP Computer Science A Coding Playground Practice Set 16: Traversal, Mutation & Correctness - Salar Cafe",
+      "title": "Baker's Percentage Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/coding-playground-traversal-mutation-correctness-set-16/",
+      "canonical": "https://onlineinternetcafe.com/bakers-percentage-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/frq-blueprint-lab/",
+      "url": "https://onlineinternetcafe.com/baking-pan-volume-calculator/",
       "status": 200,
-      "elapsed_ms": 282,
-      "bytes_read": 82732,
+      "elapsed_ms": 1027,
+      "bytes_read": 92192,
       "issues": [],
-      "title": "AP Computer Science A FRQ Blueprint Practice 2027 - Salar Cafe",
+      "title": "Baking Pan Volume Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/frq-blueprint-lab/",
+      "canonical": "https://onlineinternetcafe.com/baking-pan-volume-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/mixed-diagnostic/",
+      "url": "https://onlineinternetcafe.com/baking-soda-pool-calculator/",
       "status": 200,
-      "elapsed_ms": 271,
-      "bytes_read": 139371,
+      "elapsed_ms": 1027,
+      "bytes_read": 90455,
       "issues": [],
-      "title": "AP Computer Science A Mixed Diagnostic: Units 1–4 - Salar Cafe",
+      "title": "Baking Soda Pool Calculator: Formula, Steps & Results",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/mixed-diagnostic/",
+      "canonical": "https://onlineinternetcafe.com/baking-soda-pool-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/timed-frq-practice-set-1/",
+      "url": "https://onlineinternetcafe.com/balanced-anova-formula-equal-group-sizes-spss-python-r-and-excel-guide/",
       "status": 200,
-      "elapsed_ms": 2047,
-      "bytes_read": 121324,
+      "elapsed_ms": 1096,
+      "bytes_read": 155427,
       "issues": [],
-      "title": "AP Computer Science A Timed FRQ Practice Set 1 - Salar Cafe",
+      "title": "Balanced ANOVA: Formula, Equal Group Sizes, SPSS, Python, R and Excel Guide - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/timed-frq-practice-set-1/",
+      "canonical": "https://onlineinternetcafe.com/balanced-anova-formula-equal-group-sizes-spss-python-r-and-excel-guide/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/timed-frq-practice-set-2/",
+      "url": "https://onlineinternetcafe.com/balanced-anova/",
       "status": 200,
-      "elapsed_ms": 2323,
-      "bytes_read": 120447,
+      "elapsed_ms": 1646,
+      "bytes_read": 154407,
       "issues": [],
-      "title": "AP Computer Science A Timed FRQ Practice Set 2 - Salar Cafe",
+      "title": "Balanced ANOVA: Formula, Equal Group Sizes, SPSS, Python, R and Excel Guide - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/timed-frq-practice-set-2/",
+      "canonical": "https://onlineinternetcafe.com/balanced-anova/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/timed-frq-practice-set-3/",
+      "url": "https://onlineinternetcafe.com/baluster-spacing-calculator/",
       "status": 200,
-      "elapsed_ms": 1761,
-      "bytes_read": 119708,
+      "elapsed_ms": 1018,
+      "bytes_read": 96061,
       "issues": [],
-      "title": "AP Computer Science A Timed FRQ Practice Set 3 - Salar Cafe",
+      "title": "Baluster Spacing Calculator – Stair, Deck & Templates",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/practice/timed-frq-practice-set-3/",
+      "canonical": "https://onlineinternetcafe.com/baluster-spacing-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/reference-guide/",
+      "url": "https://onlineinternetcafe.com/bark-mulch-calculator/",
       "status": 200,
-      "elapsed_ms": 272,
-      "bytes_read": 84924,
+      "elapsed_ms": 4348,
+      "bytes_read": 95905,
       "issues": [],
-      "title": "AP Computer Science A Reference Guide 2027 - Salar Cafe",
+      "title": "Bark Mulch Calculator: Coverage, Bags, Yards & Cost",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/reference-guide/",
+      "canonical": "https://onlineinternetcafe.com/bark-mulch-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/reference-guide/java-quick-reference-mastery/",
+      "url": "https://onlineinternetcafe.com/barnards-exact-test/",
       "status": 200,
-      "elapsed_ms": 1599,
-      "bytes_read": 129248,
+      "elapsed_ms": 1256,
+      "bytes_read": 184898,
       "issues": [],
-      "title": "AP Computer Science A Java Quick Reference Mastery 2027 - Salar Cafe",
+      "title": "Barnard's Exact Test: Formula, Interpretation, Python, R, SPSS and Excel Guide - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/reference-guide/java-quick-reference-mastery/",
+      "canonical": "https://onlineinternetcafe.com/barnards-exact-test/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/",
+      "url": "https://onlineinternetcafe.com/barndominium-build-cost-calculator/",
       "status": 200,
-      "elapsed_ms": 272,
-      "bytes_read": 84861,
+      "elapsed_ms": 4319,
+      "bytes_read": 91570,
       "issues": [],
-      "title": "AP Computer Science A Units 2027: Complete Course Map - Salar Cafe",
+      "title": "Barndominium Build Cost Calculator | U.S. Estimator",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/",
+      "canonical": "https://onlineinternetcafe.com/barndominium-build-cost-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-1-using-objects-methods/",
+      "url": "https://onlineinternetcafe.com/bartlett-s-test/",
       "status": 200,
-      "elapsed_ms": 1775,
-      "bytes_read": 86025,
+      "elapsed_ms": 1705,
+      "bytes_read": 154709,
       "issues": [],
-      "title": "AP Computer Science A Unit 1: Using Objects and Methods — Complete Lesson & Practice - Salar Cafe",
+      "title": "Bartlett's Test: Assumptions, Interpretation, SPSS, Python, R and Excel Guide - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-1-using-objects-methods/",
+      "canonical": "https://onlineinternetcafe.com/bartlett-s-test/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-2-selection-iteration/",
+      "url": "https://onlineinternetcafe.com/bartletts-test-of-sphericity/",
       "status": 200,
-      "elapsed_ms": 2049,
-      "bytes_read": 84714,
+      "elapsed_ms": 1722,
+      "bytes_read": 178511,
       "issues": [],
-      "title": "AP Computer Science A Unit 2: Selection and Iteration - Salar Cafe",
+      "title": "Bartletts Test of Sphericity: Results & Interpretation",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-2-selection-iteration/",
+      "canonical": "https://onlineinternetcafe.com/bartletts-test-of-sphericity/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-3-class-creation/",
+      "url": "https://onlineinternetcafe.com/baseboard-material-calculator/",
       "status": 200,
-      "elapsed_ms": 1621,
-      "bytes_read": 84591,
+      "elapsed_ms": 1031,
+      "bytes_read": 95876,
       "issues": [],
-      "title": "AP Computer Science A Unit 3: Class Creation - Salar Cafe",
+      "title": "Baseboard Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-3-class-creation/",
+      "canonical": "https://onlineinternetcafe.com/baseboard-material-calculator/",
       "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-4-data-collections/",
+      "url": "https://onlineinternetcafe.com/basement-finish-excavation-cost-calculator/",
       "status": 200,
-      "elapsed_ms": 1659,
-      "bytes_read": 131776,
+      "elapsed_ms": 1045,
+      "bytes_read": 91741,
       "issues": [],
-      "title": "AP Computer Science A Unit 4: Data Collections — Complete Lesson & Practice - Salar Cafe",
+      "title": "Basement Cost Calculator: Formula, Steps & Results",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-computer-science-a/units/unit-4-data-collections/",
-      "description_present": true,
-      "robots": "index,follow,max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/",
-      "status": 200,
-      "elapsed_ms": 1744,
-      "bytes_read": 97155,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus 2027: Complete Study Guide, Functions & Practice",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/",
+      "canonical": "https://onlineinternetcafe.com/basement-finish-excavation-cost-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/calculator-policy/",
+      "url": "https://onlineinternetcafe.com/bathroom-remodel-cost-calculator/",
       "status": 200,
-      "elapsed_ms": 325,
-      "bytes_read": 93038,
+      "elapsed_ms": 1072,
+      "bytes_read": 91113,
       "issues": [],
-      "title": "AP Precalculus Calculator Policy 2027: When a Graphing Calculator Is Required",
+      "title": "Bathroom Renovation Cost Calculator: Formula & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/calculator-policy/",
+      "canonical": "https://onlineinternetcafe.com/bathroom-remodel-cost-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exam-date/",
+      "url": "https://onlineinternetcafe.com/battery-c-rate-calculator/",
       "status": 200,
-      "elapsed_ms": 1847,
-      "bytes_read": 91740,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Exam Date 2027: May 11, Session 1",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exam-date/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exam-format/",
-      "status": 200,
-      "elapsed_ms": 1753,
-      "bytes_read": 94862,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Exam Format 2027: 42 MCQs, 4 FRQs & Calculator Split",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exam-format/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exam-length/",
-      "status": 200,
-      "elapsed_ms": 266,
-      "bytes_read": 92173,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "How Long Is the AP Precalculus Exam 2027? Timing & Pacing",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exam-length/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/",
-      "status": 200,
-      "elapsed_ms": 1612,
-      "bytes_read": 95602,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Unit 2: Exponential and Logarithmic Functions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/competing-function-model-validation/",
-      "status": 200,
-      "elapsed_ms": 1694,
-      "bytes_read": 107483,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus 2.6 Competing Function Model Validation: Residuals & Regression",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/competing-function-model-validation/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/exponential-logarithmic-equations-inequalities/",
-      "status": 200,
-      "elapsed_ms": 266,
-      "bytes_read": 102698,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus 2.13 Exponential & Logarithmic Equations and Inequalities",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/exponential-logarithmic-equations-inequalities/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/logarithmic-function-context-data-modeling/",
-      "status": 200,
-      "elapsed_ms": 1776,
-      "bytes_read": 110211,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus 2.14 Logarithmic Function Context & Data Modeling",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/logarithmic-function-context-data-modeling/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/logarithmic-function-manipulation/",
-      "status": 200,
-      "elapsed_ms": 265,
-      "bytes_read": 97140,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus 2.12: Logarithmic Function Manipulation",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/logarithmic-function-manipulation/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/semi-log-plots/",
-      "status": 200,
-      "elapsed_ms": 268,
-      "bytes_read": 103160,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus 2.15 Semi-Log Plots: Graphs, Models & Practice",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/exponential-logarithmic-functions/semi-log-plots/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/formula-reference/",
-      "status": 200,
-      "elapsed_ms": 1725,
-      "bytes_read": 95221,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Formula & Function Reference Guide 2027",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/formula-reference/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/modeling-labs/",
-      "status": 200,
-      "elapsed_ms": 263,
-      "bytes_read": 94724,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Full Graphing Calculator & Function Explorer",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/modeling-labs/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/parameters-vectors-matrices/",
-      "status": 200,
-      "elapsed_ms": 268,
-      "bytes_read": 94832,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Unit 4: Parameters, Vectors, and Matrices",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/parameters-vectors-matrices/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/polynomial-rational-functions/",
-      "status": 200,
-      "elapsed_ms": 264,
-      "bytes_read": 95118,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Unit 1: Polynomial and Rational Functions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/polynomial-rational-functions/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/polynomial-rational-functions/function-model-construction-and-application/",
-      "status": 200,
-      "elapsed_ms": 276,
-      "bytes_read": 114063,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus 1.14 Function Model Construction & Application",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/polynomial-rational-functions/function-model-construction-and-application/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/polynomial-rational-functions/function-model-selection-and-assumption-articulation/",
-      "status": 200,
-      "elapsed_ms": 261,
-      "bytes_read": 109318,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus 1.13 Function Model Selection & Assumptions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/polynomial-rational-functions/function-model-selection-and-assumption-articulation/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/",
-      "status": 200,
-      "elapsed_ms": 267,
-      "bytes_read": 139330,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Practice Test 2027: Topic Practice & Diagnostics",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-1/",
-      "status": 200,
-      "elapsed_ms": 1902,
-      "bytes_read": 164000,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Assessed Units 1–3 Mixed Synthesis Set 1",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-1/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-2/",
-      "status": 200,
-      "elapsed_ms": 1749,
-      "bytes_read": 162606,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Assessed Units 1–3 Mixed Synthesis Set 2",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-2/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-3/",
-      "status": 200,
-      "elapsed_ms": 1899,
-      "bytes_read": 165845,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Assessed Units 1–3 Mixed Synthesis Set 3",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-3/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-4/",
-      "status": 200,
-      "elapsed_ms": 1454,
-      "bytes_read": 164333,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Assessed Units 1–3 Mixed Synthesis Set 4",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/assessed-units-1-3-mixed-synthesis-set-4/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/composition-inverse-domain-synthesis-set-18/",
-      "status": 200,
-      "elapsed_ms": 2070,
-      "bytes_read": 166396,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Composition, Inverses & Domain Reasoning Synthesis Set 18",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/composition-inverse-domain-synthesis-set-18/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/decision-justification-synthesis-set-11/",
-      "status": 200,
-      "elapsed_ms": 4485,
-      "bytes_read": 165937,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Decision & Justification Synthesis Set 11",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/decision-justification-synthesis-set-11/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/evidence-assumptions-communication-synthesis-set-10/",
-      "status": 200,
-      "elapsed_ms": 2511,
-      "bytes_read": 167605,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Evidence, Assumptions & Communication Synthesis Set 10",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/evidence-assumptions-communication-synthesis-set-10/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/exponential-growth-logarithmic-scales-data-linearization-synthesis-set-23/",
-      "status": 200,
-      "elapsed_ms": 2754,
-      "bytes_read": 164445,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Exponential Growth, Logarithmic Scales & Data Linearization Synthesis Set 23",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/exponential-growth-logarithmic-scales-data-linearization-synthesis-set-23/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/exponential-logarithmic-model-validation-synthesis-set-19/",
-      "status": 200,
-      "elapsed_ms": 2828,
-      "bytes_read": 165709,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Exponential, Logarithmic & Model Validation Synthesis Set 19",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/exponential-logarithmic-model-validation-synthesis-set-19/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/frq-practice/",
-      "status": 200,
-      "elapsed_ms": 263,
-      "bytes_read": 98597,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus FRQ Practice 2027: Original Free-Response Questions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/frq-practice/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/function-families-parameter-inference-synthesis-set-7/",
-      "status": 200,
-      "elapsed_ms": 264,
-      "bytes_read": 166370,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Function Families & Parameter Inference Synthesis Set 7",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/function-families-parameter-inference-synthesis-set-7/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/graphical-numerical-algebraic-reasoning-synthesis-set-6/",
-      "status": 200,
-      "elapsed_ms": 4042,
-      "bytes_read": 165564,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Graphical, Numerical & Algebraic Reasoning Synthesis Set 6",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/graphical-numerical-algebraic-reasoning-synthesis-set-6/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/inverse-trigonometric-reasoning-restricted-domains-synthesis-set-25/",
-      "status": 200,
-      "elapsed_ms": 2580,
-      "bytes_read": 163128,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Inverse Trigonometric Reasoning & Restricted Domains Synthesis Set 25",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/inverse-trigonometric-reasoning-restricted-domains-synthesis-set-25/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/mcq-practice/",
-      "status": 200,
-      "elapsed_ms": 270,
-      "bytes_read": 95442,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus MCQ Practice 2027: Original Questions with Explanations",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/mcq-practice/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-comparison-constraints-synthesis-set-8/",
-      "status": 200,
-      "elapsed_ms": 2113,
-      "bytes_read": 166201,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Model Comparison & Constraint Reasoning Synthesis Set 8",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-comparison-constraints-synthesis-set-8/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-diagnostics-decision-thresholds-synthesis-set-15/",
-      "status": 200,
-      "elapsed_ms": 368,
-      "bytes_read": 164962,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Model Diagnostics & Decision Thresholds Synthesis Set 15",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-diagnostics-decision-thresholds-synthesis-set-15/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-reconciliation-assumption-stress-test-synthesis-set-17/",
-      "status": 200,
-      "elapsed_ms": 2254,
-      "bytes_read": 167408,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Model Reconciliation & Assumption Stress-Test Synthesis Set 17",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-reconciliation-assumption-stress-test-synthesis-set-17/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-selection-under-constraints-synthesis-set-12/",
-      "status": 200,
-      "elapsed_ms": 2298,
-      "bytes_read": 166444,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Model Selection Under Constraints Synthesis Set 12",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/model-selection-under-constraints-synthesis-set-12/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/modeling-technology-reasoning-synthesis-set-5/",
-      "status": 200,
-      "elapsed_ms": 1825,
-      "bytes_read": 162613,
+      "elapsed_ms": 329,
+      "bytes_read": 90662,
       "issues": [],
-      "title": "AP Precalculus Modeling & Technology Reasoning Synthesis Set 5",
+      "title": "Battery C-Rate Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/modeling-technology-reasoning-synthesis-set-5/",
+      "canonical": "https://onlineinternetcafe.com/battery-c-rate-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/multi-representation-error-detection-synthesis-set-16/",
+      "url": "https://onlineinternetcafe.com/battery-capacity-runtime-calculator/",
       "status": 200,
-      "elapsed_ms": 1738,
-      "bytes_read": 167310,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Multi-Representation Error Detection Synthesis Set 16",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/multi-representation-error-detection-synthesis-set-16/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/parameter-sensitivity-robustness-synthesis-set-14/",
-      "status": 200,
-      "elapsed_ms": 1945,
-      "bytes_read": 167288,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Parameter Sensitivity & Robustness Synthesis Set 14",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/parameter-sensitivity-robustness-synthesis-set-14/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/piecewise-functions-continuity-model-selection-synthesis-set-29/",
-      "status": 200,
-      "elapsed_ms": 263,
-      "bytes_read": 163847,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Piecewise Functions, Continuity & Model Selection Synthesis Set 29",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/piecewise-functions-continuity-model-selection-synthesis-set-29/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/polar-functions-rates-change-synthesis-set-21/",
-      "status": 200,
-      "elapsed_ms": 2008,
-      "bytes_read": 162574,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Polar Functions & Rates of Change Synthesis Set 21",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/polar-functions-rates-change-synthesis-set-21/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/polynomial-rational-asymptotic-behavior-synthesis-set-22/",
-      "status": 200,
-      "elapsed_ms": 2033,
-      "bytes_read": 162325,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Polynomial, Rational & Asymptotic Behavior Synthesis Set 22",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/polynomial-rational-asymptotic-behavior-synthesis-set-22/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/polynomial-transformation-zeros-parameter-estimation-synthesis-set-24/",
-      "status": 200,
-      "elapsed_ms": 1901,
-      "bytes_read": 163051,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Polynomial Transformation, Zeros & Parameter Estimation Synthesis Set 24",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/polynomial-transformation-zeros-parameter-estimation-synthesis-set-24/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/quantitative-reasoning-error-analysis-synthesis-set-9/",
-      "status": 200,
-      "elapsed_ms": 2402,
-      "bytes_read": 165387,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Quantitative Reasoning & Error Analysis Synthesis Set 9",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/quantitative-reasoning-error-analysis-synthesis-set-9/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/rational-equations-extraneous-domain-constraints-synthesis-set-28/",
-      "status": 200,
-      "elapsed_ms": 2473,
-      "bytes_read": 164841,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Rational Equations, Extraneous Solutions & Domain Constraints Synthesis Set 28",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/rational-equations-extraneous-domain-constraints-synthesis-set-28/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/representation-translation-validation-synthesis-set-13/",
-      "status": 200,
-      "elapsed_ms": 2242,
-      "bytes_read": 167570,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Representation Translation & Validation Synthesis Set 13",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/representation-translation-validation-synthesis-set-13/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/tables-differences-function-family-classification-synthesis-set-26/",
-      "status": 200,
-      "elapsed_ms": 2134,
-      "bytes_read": 164678,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Tables, Differences & Function Family Classification Synthesis Set 26",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/tables-differences-function-family-classification-synthesis-set-26/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/trigonometric-modeling-periodic-validation-synthesis-set-20/",
-      "status": 200,
-      "elapsed_ms": 264,
-      "bytes_read": 164878,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Trigonometric Modeling & Periodic Validation Synthesis Set 20",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/trigonometric-modeling-periodic-validation-synthesis-set-20/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/trigonometric-transformations-equation-solving-synthesis-set-27/",
-      "status": 200,
-      "elapsed_ms": 2136,
-      "bytes_read": 161984,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Trigonometric Transformations & Equation Solving Synthesis Set 27",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/trigonometric-transformations-equation-solving-synthesis-set-27/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/unit-1-mastery-check/",
-      "status": 200,
-      "elapsed_ms": 263,
-      "bytes_read": 93159,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Unit 1 Mastery Check: Polynomial & Rational Functions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/unit-1-mastery-check/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/unit-2-mastery-check/",
-      "status": 200,
-      "elapsed_ms": 266,
-      "bytes_read": 93178,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Unit 2 Mastery Check: Exponential & Logarithmic Functions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/unit-2-mastery-check/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/unit-3-mastery-check/",
-      "status": 200,
-      "elapsed_ms": 1792,
-      "bytes_read": 93785,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Unit 3 Mastery Check: Trigonometric & Polar Functions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/practice-test/unit-3-mastery-check/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/score-calculator/",
-      "status": 200,
-      "elapsed_ms": 266,
-      "bytes_read": 92121,
+      "elapsed_ms": 7535,
+      "bytes_read": 96606,
       "issues": [],
-      "title": "AP Precalculus Score Calculator 2027: Section-Weighted Estimate",
+      "title": "Battery Runtime Calculator: Ah, Watts and Peukert",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/score-calculator/",
+      "canonical": "https://onlineinternetcafe.com/battery-capacity-runtime-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/syllabus/",
+      "url": "https://onlineinternetcafe.com/battery-charge-time-calculator/",
       "status": 200,
-      "elapsed_ms": 1952,
-      "bytes_read": 99141,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Syllabus 2026–27: 58 Official Topics",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/syllabus/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/",
-      "status": 200,
-      "elapsed_ms": 278,
-      "bytes_read": 95348,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Unit 3: Trigonometric and Polar Functions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/equivalent-representations-trigonometric-functions/",
-      "status": 200,
-      "elapsed_ms": 285,
-      "bytes_read": 94638,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.12: Equivalent Representations of Trigonometric Functions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/equivalent-representations-trigonometric-functions/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/inverse-trigonometric-functions/",
-      "status": 200,
-      "elapsed_ms": 273,
-      "bytes_read": 93721,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.9: Inverse Trigonometric Functions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/inverse-trigonometric-functions/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/periodic-phenomena/",
-      "status": 200,
-      "elapsed_ms": 337,
-      "bytes_read": 94337,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.1: Periodic Phenomena",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/periodic-phenomena/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/polar-function-graphs/",
-      "status": 200,
-      "elapsed_ms": 3356,
-      "bytes_read": 94806,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.14: Polar Function Graphs",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/polar-function-graphs/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/rates-of-change-in-polar-functions/",
-      "status": 200,
-      "elapsed_ms": 263,
-      "bytes_read": 98430,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.15: Rates of Change in Polar Functions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/rates-of-change-in-polar-functions/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/secant-cosecant-cotangent-functions/",
-      "status": 200,
-      "elapsed_ms": 3165,
-      "bytes_read": 94238,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.11: The Secant, Cosecant, and Cotangent Functions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/secant-cosecant-cotangent-functions/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sine-cosine-and-tangent/",
-      "status": 200,
-      "elapsed_ms": 274,
-      "bytes_read": 94509,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.2: Sine, Cosine, and Tangent",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sine-cosine-and-tangent/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sine-cosine-function-graphs/",
-      "status": 200,
-      "elapsed_ms": 281,
-      "bytes_read": 95472,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.4: Sine and Cosine Function Graphs",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sine-cosine-function-graphs/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sine-cosine-function-values/",
-      "status": 200,
-      "elapsed_ms": 291,
-      "bytes_read": 95548,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.3: Sine and Cosine Function Values",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sine-cosine-function-values/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sinusoidal-function-context-data-modeling/",
-      "status": 200,
-      "elapsed_ms": 274,
-      "bytes_read": 96451,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.7: Sinusoidal Function Context and Data Modeling",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sinusoidal-function-context-data-modeling/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sinusoidal-function-transformations/",
-      "status": 200,
-      "elapsed_ms": 263,
-      "bytes_read": 96105,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.6: Sinusoidal Function Transformations",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sinusoidal-function-transformations/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sinusoidal-functions/",
-      "status": 200,
-      "elapsed_ms": 297,
-      "bytes_read": 95125,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.5: Sinusoidal Functions",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/sinusoidal-functions/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/the-tangent-function/",
-      "status": 200,
-      "elapsed_ms": 283,
-      "bytes_read": 94571,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.8: The Tangent Function",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/the-tangent-function/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/trigonometric-equations-and-inequalities/",
-      "status": 200,
-      "elapsed_ms": 2460,
-      "bytes_read": 94292,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.10: Trigonometric Equations and Inequalities",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/trigonometric-equations-and-inequalities/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/trigonometry-and-polar-coordinates/",
-      "status": 200,
-      "elapsed_ms": 2920,
-      "bytes_read": 94872,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Topic 3.13: Trigonometry and Polar Coordinates",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/trigonometric-polar-functions/trigonometry-and-polar-coordinates/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/ap/ap-precalculus/units/",
-      "status": 200,
-      "elapsed_ms": 2611,
-      "bytes_read": 96043,
-      "issues": [
-        "missing_h1"
-      ],
-      "title": "AP Precalculus Units 2027: All 4 Units & 58 Topics",
-      "h1_count": 0,
-      "canonical": "https://onlineinternetcafe.com/ap/ap-precalculus/units/",
-      "description_present": true,
-      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-    },
-    {
-      "url": "https://onlineinternetcafe.com/appliance-energy-cost-calculator/",
-      "status": 200,
-      "elapsed_ms": 3749,
-      "bytes_read": 92526,
+      "elapsed_ms": 4963,
+      "bytes_read": 92386,
       "issues": [],
-      "title": "Appliance Energy Cost Calculator: Formula, Units & Steps",
+      "title": "Battery Charging Time Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/appliance-energy-cost-calculator/",
+      "canonical": "https://onlineinternetcafe.com/battery-charge-time-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/aquarium-dose-calculator/",
+      "url": "https://onlineinternetcafe.com/batting-average-calculator/",
       "status": 200,
-      "elapsed_ms": 3448,
-      "bytes_read": 91216,
+      "elapsed_ms": 1082,
+      "bytes_read": 95571,
       "issues": [],
-      "title": "Aquarium Dosing Calculator: Formula, Units & Steps",
+      "title": "Batting Average Calculator with OBP, SLG and OPS",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/aquarium-dose-calculator/",
+      "canonical": "https://onlineinternetcafe.com/batting-average-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/aquarium-salinity-calculator/",
+      "url": "https://onlineinternetcafe.com/bayesian-regression/",
       "status": 200,
-      "elapsed_ms": 4448,
-      "bytes_read": 90114,
+      "elapsed_ms": 1716,
+      "bytes_read": 154764,
       "issues": [],
-      "title": "Aquarium Salinity Calculator: Formula, Units & Steps",
+      "title": "Bayesian Regression: Interpretation, Python, R, SPSS and Excel Guide - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/aquarium-salinity-calculator/",
+      "canonical": "https://onlineinternetcafe.com/bayesian-regression/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/aquarium-volume-calculator/",
+      "url": "https://onlineinternetcafe.com/beale-cipher-analysis-helper/",
       "status": 200,
-      "elapsed_ms": 309,
-      "bytes_read": 97827,
+      "elapsed_ms": 1683,
+      "bytes_read": 90979,
       "issues": [],
-      "title": "Aquarium Volume Calculator: Formula, Units & Results",
+      "title": "Beale Cipher Analysis Helper | Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/aquarium-volume-calculator/",
+      "canonical": "https://onlineinternetcafe.com/beale-cipher-analysis-helper/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/ar-model/",
+      "url": "https://onlineinternetcafe.com/beam-bending-stress-calculator/",
       "status": 200,
-      "elapsed_ms": 290,
-      "bytes_read": 189184,
+      "elapsed_ms": 1061,
+      "bytes_read": 91479,
       "issues": [],
-      "title": "AR Model: Formula, Worked Example & Interpretation",
+      "title": "Beam Bending Stress Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/ar-model/",
+      "canonical": "https://onlineinternetcafe.com/beam-bending-stress-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/arch-test/",
+      "url": "https://onlineinternetcafe.com/beam-calculator/",
       "status": 200,
-      "elapsed_ms": 2097,
-      "bytes_read": 188786,
+      "elapsed_ms": 1020,
+      "bytes_read": 94767,
       "issues": [],
-      "title": "ARCH Test: Formula, Worked Example & Interpretation",
+      "title": "Beam Calculator: Formula, Steps & Results",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/arch-test/",
+      "canonical": "https://onlineinternetcafe.com/beam-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/area-between-curves-calculator/",
+      "url": "https://onlineinternetcafe.com/beaufort-cipher-calculator/",
       "status": 200,
-      "elapsed_ms": 268,
-      "bytes_read": 89896,
+      "elapsed_ms": 1452,
+      "bytes_read": 89881,
       "issues": [],
-      "title": "Area Under Curve Calculator: Formula, Steps & Results",
+      "title": "Beaufort Cipher Calculator | Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/area-between-curves-calculator/",
+      "canonical": "https://onlineinternetcafe.com/beaufort-cipher-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/area-calculator/",
+      "url": "https://onlineinternetcafe.com/beaufort-decipher-calculator/",
       "status": 200,
-      "elapsed_ms": 270,
-      "bytes_read": 91435,
+      "elapsed_ms": 1443,
+      "bytes_read": 90363,
       "issues": [],
-      "title": "Area Calculator: 10 Shapes, Perimeter & Unit Conversion",
+      "title": "Beaufort Decipher Calculator | Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/area-calculator/",
+      "canonical": "https://onlineinternetcafe.com/beaufort-decipher-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/arima-model/",
+      "url": "https://onlineinternetcafe.com/bed-height-calculator/",
       "status": 200,
-      "elapsed_ms": 271,
-      "bytes_read": 190110,
+      "elapsed_ms": 1033,
+      "bytes_read": 91642,
       "issues": [],
-      "title": "ARIMA Model: Formula, Worked Example & Interpretation",
+      "title": "Bed Height Calculator: Frame, Mattress, Riser & Knee Fit",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/arima-model/",
+      "canonical": "https://onlineinternetcafe.com/bed-height-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/aristocrat-cipher-solver/",
+      "url": "https://onlineinternetcafe.com/beef-hanging-weight-calculator/",
       "status": 200,
-      "elapsed_ms": 1391,
-      "bytes_read": 90253,
+      "elapsed_ms": 3294,
+      "bytes_read": 90501,
       "issues": [],
-      "title": "Aristocrat Cipher Solver | Salar Cafe",
+      "title": "Hanging Weight Beef Calculator: Formula, Steps & Results",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/aristocrat-cipher-solver/",
+      "canonical": "https://onlineinternetcafe.com/beef-hanging-weight-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/arma-model/",
+      "url": "https://onlineinternetcafe.com/beer-color-srm-calculator/",
       "status": 200,
-      "elapsed_ms": 280,
-      "bytes_read": 183921,
+      "elapsed_ms": 3348,
+      "bytes_read": 89156,
       "issues": [],
-      "title": "ARMA Model: Formula, Worked Example & Interpretation",
+      "title": "Beer Color Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/arma-model/",
+      "canonical": "https://onlineinternetcafe.com/beer-color-srm-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/arrhenius-rate-calculator/",
+      "url": "https://onlineinternetcafe.com/beer-ibu-calculator/",
       "status": 200,
-      "elapsed_ms": 5101,
-      "bytes_read": 92497,
+      "elapsed_ms": 3514,
+      "bytes_read": 91295,
       "issues": [],
-      "title": "Arrhenius Equation Calculator: Formula, Units & Steps",
+      "title": "Beer IBU Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/arrhenius-rate-calculator/",
+      "canonical": "https://onlineinternetcafe.com/beer-ibu-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/arrow-spine-calculator/",
+      "url": "https://onlineinternetcafe.com/beer-lambert-calculator/",
       "status": 200,
-      "elapsed_ms": 281,
-      "bytes_read": 94388,
+      "elapsed_ms": 3809,
+      "bytes_read": 91479,
       "issues": [],
-      "title": "Arrow Spine Calculator with FOC and Arrow Weight",
+      "title": "Beer-Lambert Law Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/arrow-spine-calculator/",
+      "canonical": "https://onlineinternetcafe.com/beer-lambert-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/asbestos-abatement-cost-calculator/",
+      "url": "https://onlineinternetcafe.com/beneish-m-score-calculator/",
       "status": 200,
-      "elapsed_ms": 4284,
-      "bytes_read": 91052,
+      "elapsed_ms": 3959,
+      "bytes_read": 90977,
       "issues": [],
-      "title": "Asbestos Abatement Cost Calculator | U.S. Estimator",
+      "title": "Beneish M Score Calculator: Formula, Steps & Results",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/asbestos-abatement-cost-calculator/",
+      "canonical": "https://onlineinternetcafe.com/beneish-m-score-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/aspect-ratio-calculator/",
+      "url": "https://onlineinternetcafe.com/bernoulli-pressure-calculator/",
       "status": 200,
-      "elapsed_ms": 266,
-      "bytes_read": 97352,
+      "elapsed_ms": 3669,
+      "bytes_read": 95949,
       "issues": [],
-      "title": "Aspect Ratio Calculator: Formula & Results",
+      "title": "Bernoulli Pressure Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/aspect-ratio-calculator/",
+      "canonical": "https://onlineinternetcafe.com/bernoulli-pressure-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/asphalt-calculator/",
+      "url": "https://onlineinternetcafe.com/best-ap-statistics-review-books/",
       "status": 200,
-      "elapsed_ms": 266,
-      "bytes_read": 94036,
+      "elapsed_ms": 1530,
+      "bytes_read": 117260,
       "issues": [],
-      "title": "Asphalt Calculator for Tons, Truckloads and Cost",
+      "title": "Best AP Statistics Review Books 2027: New-Format Picks",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/asphalt-calculator/",
+      "canonical": "https://onlineinternetcafe.com/best-ap-statistics-review-books/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/atbash-cipher-calculator/",
+      "url": "https://onlineinternetcafe.com/bicycle-gear-inches-calculator/",
       "status": 200,
-      "elapsed_ms": 906,
-      "bytes_read": 89806,
+      "elapsed_ms": 3489,
+      "bytes_read": 91597,
       "issues": [],
-      "title": "Atbash Cipher Calculator | Salar Cafe",
+      "title": "Bicycle Gear Inches Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/atbash-cipher-calculator/",
+      "canonical": "https://onlineinternetcafe.com/bicycle-gear-inches-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/atom-economy-calculator/",
+      "url": "https://onlineinternetcafe.com/bicycle-power-calculator/",
       "status": 200,
-      "elapsed_ms": 266,
+      "elapsed_ms": 1070,
+      "bytes_read": 91180,
+      "issues": [],
+      "title": "Cycling Power Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bicycle-power-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bicycle-speed-cadence-calculator/",
+      "status": 200,
+      "elapsed_ms": 6548,
+      "bytes_read": 92967,
+      "issues": [],
+      "title": "Bicycle Speed from Cadence Calculator",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bicycle-speed-cadence-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bifid-cipher-calculator/",
+      "status": 200,
+      "elapsed_ms": 2206,
+      "bytes_read": 90481,
+      "issues": [],
+      "title": "Bifid Cipher Calculator | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bifid-cipher-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bifid-decipher-calculator/",
+      "status": 200,
+      "elapsed_ms": 2342,
+      "bytes_read": 90999,
+      "issues": [],
+      "title": "Bifid Decipher Calculator | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bifid-decipher-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bike-seat-height-calculator/",
+      "status": 200,
+      "elapsed_ms": 340,
+      "bytes_read": 93954,
+      "issues": [],
+      "title": "Bike Seat Height Calculator: Inseam, Crank and Saddle Setup",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bike-seat-height-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/binary-calculator/",
+      "status": 200,
+      "elapsed_ms": 330,
+      "bytes_read": 90883,
+      "issues": [],
+      "title": "Binary Calculator for Arithmetic and Base Conversion",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/binary-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/binary-logistic-regression/",
+      "status": 200,
+      "elapsed_ms": 1561,
+      "bytes_read": 188764,
+      "issues": [],
+      "title": "Binary Logistic Regression: Formula, Interpretation, SPSS, Python, R and Excel Guide - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/binary-logistic-regression/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/binary-to-morse-code/",
+      "status": 200,
+      "elapsed_ms": 1748,
+      "bytes_read": 90020,
+      "issues": [],
+      "title": "Binary to Morse Code Converter | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/binary-to-morse-code/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/binomial-distribution-2/",
+      "status": 200,
+      "elapsed_ms": 1057,
+      "bytes_read": 197240,
+      "issues": [],
+      "title": "Binomial Distribution: Conditions, Formula, Mean, and SD - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/binomial-distribution-2/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/binomial-expansion-calculator/",
+      "status": 200,
+      "elapsed_ms": 1070,
+      "bytes_read": 93406,
+      "issues": [],
+      "title": "Binomial Expansion Calculator with Exact Coefficients",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/binomial-expansion-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/binomial-geometric-practice-problems-2/",
+      "status": 200,
+      "elapsed_ms": 1226,
+      "bytes_read": 189916,
+      "issues": [],
+      "title": "Binomial and Geometric Practice Problems: Legacy Comparison - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/binomial-geometric-practice-problems-2/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/binomial-test/",
+      "status": 200,
+      "elapsed_ms": 2290,
+      "bytes_read": 182439,
+      "issues": [],
+      "title": "Binomial Test: Formula, Interpretation, Python, R, SPSS and Excel Guide - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/binomial-test/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/binomial-vs-geometric-distribution-2/",
+      "status": 200,
+      "elapsed_ms": 1186,
+      "bytes_read": 187735,
+      "issues": [],
+      "title": "Binomial vs Geometric Distribution: How to Choose - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/binomial-vs-geometric-distribution-2/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bird-cage-size-calculator/",
+      "status": 200,
+      "elapsed_ms": 1094,
+      "bytes_read": 90936,
+      "issues": [],
+      "title": "Bird Cage Size Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bird-cage-size-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/biserial-correlation/",
+      "status": 200,
+      "elapsed_ms": 1150,
+      "bytes_read": 147335,
+      "issues": [],
+      "title": "Biserial Correlation: Formula, Interpretation, SPSS, Python, R and Excel Guide - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/biserial-correlation/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bitumen-calculator/",
+      "status": 200,
+      "elapsed_ms": 1177,
+      "bytes_read": 146630,
+      "issues": [
+        "multiple_h1"
+      ],
+      "title": "Bitumen Calculator: Asphalt Quantity, Road Bitumen, Spray Rate and Roofing Calculator - Salar Cafe",
+      "h1_count": 2,
+      "canonical": "https://onlineinternetcafe.com/bitumen-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/black-scholes-calculator/",
+      "status": 200,
+      "elapsed_ms": 3335,
+      "bytes_read": 96685,
+      "issues": [],
+      "title": "Black-scholes Calculator: Formula, Steps & Results",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/black-scholes-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bland-altman-plot/",
+      "status": 200,
+      "elapsed_ms": 1785,
+      "bytes_read": 197706,
+      "issues": [],
+      "title": "Bland Altman Plot: Formula, Interpretation, Python, R, SPSS and Excel Guide - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bland-altman-plot/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/blog/",
+      "status": 200,
+      "elapsed_ms": 1056,
+      "bytes_read": 93149,
+      "issues": [],
+      "title": "Blog - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/blog/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bmi-calculator/",
+      "status": 200,
+      "elapsed_ms": 1102,
+      "bytes_read": 106785,
+      "issues": [],
+      "title": "BMI Calculator: Adult, Child Percentile & BMI Chart",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bmi-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bmr-calculator/",
+      "status": 200,
+      "elapsed_ms": 1113,
+      "bytes_read": 91978,
+      "issues": [],
+      "title": "BMR Calculator with Three Established Equations",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bmr-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/board-and-batten-calculator/",
+      "status": 200,
+      "elapsed_ms": 1138,
+      "bytes_read": 96952,
+      "issues": [],
+      "title": "Board and Batten Calculator: Formula, Units & Results",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/board-and-batten-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/board-foot-calculator/",
+      "status": 200,
+      "elapsed_ms": 1129,
+      "bytes_read": 95057,
+      "issues": [],
+      "title": "Board Foot Calculator for Lumber Quantity and Cost",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/board-foot-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/body-fat-calculator/",
+      "status": 200,
+      "elapsed_ms": 4648,
+      "bytes_read": 92932,
+      "issues": [],
+      "title": "Body Fat Calculator: Formula & Results",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/body-fat-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/body-surface-area-calculator/",
+      "status": 200,
+      "elapsed_ms": 1047,
+      "bytes_read": 93427,
+      "issues": [],
+      "title": "Body Surface Area Calculator: Mosteller and More",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/body-surface-area-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/boil-off-rate-calculator/",
+      "status": 200,
+      "elapsed_ms": 1044,
+      "bytes_read": 92082,
+      "issues": [],
+      "title": "Boil-Off Rate Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/boil-off-rate-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/boiler-feed-pump-calculator/",
+      "status": 200,
+      "elapsed_ms": 693,
+      "bytes_read": 99598,
+      "issues": [],
+      "title": "Boiler Feed Pump Calculator: Flow, Head, NPSH & kW",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/boiler-feed-pump-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/boiler-size-calculator/",
+      "status": 200,
+      "elapsed_ms": 3906,
+      "bytes_read": 90781,
+      "issues": [],
+      "title": "Boiler Size Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/boiler-size-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/boiling-point-elevation-calculator/",
+      "status": 200,
+      "elapsed_ms": 5035,
+      "bytes_read": 92025,
+      "issues": [],
+      "title": "Boiling Point Elevation Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/boiling-point-elevation-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bond-convexity-calculator/",
+      "status": 200,
+      "elapsed_ms": 3454,
+      "bytes_read": 91153,
+      "issues": [],
+      "title": "Bond Convexity Approximation Calculator",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bond-convexity-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bond-current-yield-calculator/",
+      "status": 200,
+      "elapsed_ms": 10637,
+      "bytes_read": 91296,
+      "issues": [],
+      "title": "Bond Current Yield Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bond-current-yield-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bond-duration-calculator/",
+      "status": 200,
+      "elapsed_ms": 3785,
+      "bytes_read": 91188,
+      "issues": [],
+      "title": "Bond Duration Approximation Calculator",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bond-duration-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bond-order-calculator/",
+      "status": 200,
+      "elapsed_ms": 3336,
+      "bytes_read": 93915,
+      "issues": [],
+      "title": "Bond Order Calculator for Molecular Orbital Electron Counts",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bond-order-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bond-price-calculator/",
+      "status": 200,
+      "elapsed_ms": 2824,
+      "bytes_read": 97210,
+      "issues": [],
+      "title": "Bond Price Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bond-price-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bonferroni-correction/",
+      "status": 200,
+      "elapsed_ms": 1769,
+      "bytes_read": 147046,
+      "issues": [],
+      "title": "Bonferroni Correction: Formula, Interpretation, SPSS, Python, R and Excel Guide - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bonferroni-correction/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bonus-withholding-calculator/",
+      "status": 200,
+      "elapsed_ms": 1002,
+      "bytes_read": 90380,
+      "issues": [],
+      "title": "Bonus Withholding Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bonus-withholding-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/book-cipher-calculator/",
+      "status": 200,
+      "elapsed_ms": 1463,
+      "bytes_read": 90196,
+      "issues": [],
+      "title": "Book Cipher Calculator | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/book-cipher-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/book-decipher-calculator/",
+      "status": 200,
+      "elapsed_ms": 1415,
+      "bytes_read": 90674,
+      "issues": [],
+      "title": "Book Decipher Calculator | Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/book-decipher-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/book-store/",
+      "status": 200,
+      "elapsed_ms": 1350,
+      "bytes_read": 85436,
+      "issues": [],
+      "title": "Book Store - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/book-store/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/boschloo-test/",
+      "status": 200,
+      "elapsed_ms": 1885,
+      "bytes_read": 190207,
+      "issues": [],
+      "title": "Boschloo Test: Formula, Statistic, Calculator, Python, R, SPSS and Excel Guide - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/boschloo-test/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bowkers-test/",
+      "status": 200,
+      "elapsed_ms": 1110,
+      "bytes_read": 218050,
+      "issues": [],
+      "title": "Bowker's Test of Symmetry: Formula, Calculator, Example, Python, R, SPSS and Excel Guide - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bowkers-test/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bowling-score-calculator/",
+      "status": 200,
+      "elapsed_ms": 1373,
+      "bytes_read": 93287,
+      "issues": [],
+      "title": "Bowling Calculator: Score Frames, Strikes and Handicap",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bowling-score-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/box-cox-transformation/",
+      "status": 200,
+      "elapsed_ms": 1144,
+      "bytes_read": 150664,
+      "issues": [],
+      "title": "Box-Cox Transformation: Formula, Lambda & Examples - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/box-cox-transformation/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/box-pierce-test/",
+      "status": 200,
+      "elapsed_ms": 1048,
+      "bytes_read": 190530,
+      "issues": [],
+      "title": "Box Pierce Test: Formula, Worked Example & Interpretation",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/box-pierce-test/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/box-plot-interpretation/",
+      "status": 200,
+      "elapsed_ms": 1696,
+      "bytes_read": 149046,
+      "issues": [],
+      "title": "Box Plot Interpretation: How to Read Box Plots with R, Python, SPSS and Excel - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/box-plot-interpretation/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/boyles-law-calculator/",
+      "status": 200,
+      "elapsed_ms": 4565,
+      "bytes_read": 92519,
+      "issues": [],
+      "title": "Boyle's Law Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/boyles-law-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bra-size-calculator/",
+      "status": 200,
+      "elapsed_ms": 1024,
+      "bytes_read": 90381,
+      "issues": [],
+      "title": "Bra Size Calculator | Free Online Tool",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bra-size-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/break-even-units-calculator/",
+      "status": 200,
+      "elapsed_ms": 1326,
       "bytes_read": 90734,
       "issues": [],
-      "title": "Atom Economy Calculator: Formula, Units & Steps",
+      "title": "Break-Even Units Calculator: Formula, Units & Steps",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/atom-economy-calculator/",
+      "canonical": "https://onlineinternetcafe.com/break-even-units-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/attic-ventilation-calculator/",
+      "url": "https://onlineinternetcafe.com/breast-implant-weight-calculator/",
       "status": 200,
-      "elapsed_ms": 3901,
-      "bytes_read": 94892,
+      "elapsed_ms": 3826,
+      "bytes_read": 89646,
       "issues": [],
-      "title": "Attic Ventilation Calculator: Net Free Area and Vent Count",
+      "title": "Breast Implant Weight Calculator: Formula, Units & Results",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/attic-ventilation-calculator/",
+      "canonical": "https://onlineinternetcafe.com/breast-implant-weight-calculator/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/audio-file-size-calculator/",
+      "url": "https://onlineinternetcafe.com/breslow-day-test/",
       "status": 200,
-      "elapsed_ms": 5958,
-      "bytes_read": 94022,
+      "elapsed_ms": 329,
+      "bytes_read": 210129,
       "issues": [],
-      "title": "Audio File Size Calculator: Formula, Units & Steps",
+      "title": "Breslow-Day Test: Formula, Interpretation, Python, R, SPSS and Excel Guide - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/audio-file-size-calculator/",
+      "canonical": "https://onlineinternetcafe.com/breslow-day-test/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/augmented-dickey-fuller-test/",
+      "url": "https://onlineinternetcafe.com/breslow-test/",
       "status": 200,
-      "elapsed_ms": 283,
-      "bytes_read": 190218,
+      "elapsed_ms": 1127,
+      "bytes_read": 177476,
       "issues": [],
-      "title": "Augmented Dickey Fuller Test: Formula, Results & Guide",
+      "title": "Breslow Test: Formula, Example & Software Guide",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/augmented-dickey-fuller-test/",
+      "canonical": "https://onlineinternetcafe.com/breslow-test/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/auto-glass-business-roi-calculator/",
+      "url": "https://onlineinternetcafe.com/breusch-godfrey-test/",
       "status": 200,
-      "elapsed_ms": 291,
-      "bytes_read": 88503,
+      "elapsed_ms": 1525,
+      "bytes_read": 192312,
       "issues": [],
-      "title": "Auto Glass Business ROI Calculator: Formula, Units & Results",
+      "title": "Breusch Godfrey Test: Formula, Results & Guide",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/auto-glass-business-roi-calculator/",
+      "canonical": "https://onlineinternetcafe.com/breusch-godfrey-test/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
     },
     {
-      "url": "https://onlineinternetcafe.com/auto-glass-lead-conversion-calculator/",
+      "url": "https://onlineinternetcafe.com/breusch-pagan-test/",
       "status": 200,
-      "elapsed_ms": 274,
-      "bytes_read": 88241,
+      "elapsed_ms": 1068,
+      "bytes_read": 152377,
       "issues": [],
-      "title": "Auto Glass Lead Conversion Calculator",
+      "title": "Breusch Pagan Test: Assumptions, Interpretation, SPSS, Python, R and Excel Guide - Salar Cafe",
       "h1_count": 1,
-      "canonical": "https://onlineinternetcafe.com/auto-glass-lead-conversion-calculator/",
+      "canonical": "https://onlineinternetcafe.com/breusch-pagan-test/",
       "description_present": true,
       "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/brewing-strike-mash-water-calculator/",
+      "status": 200,
+      "elapsed_ms": 3850,
+      "bytes_read": 91025,
+      "issues": [],
+      "title": "Strike Water Calculator: Formula, Steps & Results",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/brewing-strike-mash-water-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/brick-calculator/",
+      "status": 200,
+      "elapsed_ms": 16624,
+      "bytes_read": 96556,
+      "issues": [],
+      "title": "Brick Calculator: Accurate Formula, Inputs and Results",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/brick-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bridge-loan-calculator/",
+      "status": 200,
+      "elapsed_ms": 1034,
+      "bytes_read": 95868,
+      "issues": [],
+      "title": "Bridge Loan Calculator: Payment, Payoff, Fees & Cost",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bridge-loan-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/brine-concentration-calculator/",
+      "status": 200,
+      "elapsed_ms": 1057,
+      "bytes_read": 89648,
+      "issues": [],
+      "title": "Brine Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/brine-concentration-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/brown-forsythe-anova/",
+      "status": 200,
+      "elapsed_ms": 368,
+      "bytes_read": 157113,
+      "issues": [],
+      "title": "Brown Forsythe ANOVA: Formula, Robust ANOVA, Homogeneity Test, SPSS, Python, R and Excel Guide - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/brown-forsythe-anova/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/brown-forsythe-test/",
+      "status": 200,
+      "elapsed_ms": 997,
+      "bytes_read": 110039,
+      "issues": [],
+      "title": "Brown-Forsythe Test: Assumptions, Interpretation, SPSS, Python, R and Excel Guide - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/brown-forsythe-test/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/brunner-munzel-test/",
+      "status": 200,
+      "elapsed_ms": 1648,
+      "bytes_read": 139614,
+      "issues": [],
+      "title": "Brunner Munzel Test: Formula, Interpretation, R, Python, SPSS, SAS and Excel Guide - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/brunner-munzel-test/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/btd6-paragon-degree-calculator/",
+      "status": 200,
+      "elapsed_ms": 1077,
+      "bytes_read": 87336,
+      "issues": [],
+      "title": "Btd6 Paragon Calculator: Formula, Steps & Results",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/btd6-paragon-degree-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/buffer-ph-calculator/",
+      "status": 200,
+      "elapsed_ms": 320,
+      "bytes_read": 91093,
+      "issues": [],
+      "title": "Henderson-Hasselbalch Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/buffer-ph-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/buoyant-force-calculator/",
+      "status": 200,
+      "elapsed_ms": 1024,
+      "bytes_read": 91916,
+      "issues": [],
+      "title": "Buoyant Force Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/buoyant-force-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/business-commercial-loan-calculator/",
+      "status": 200,
+      "elapsed_ms": 315,
+      "bytes_read": 95486,
+      "issues": [],
+      "title": "Business Loan Calculator with Balloon and DSCR",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/business-commercial-loan-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/business-data-analysis-service/",
+      "status": 200,
+      "elapsed_ms": 1060,
+      "bytes_read": 85226,
+      "issues": [],
+      "title": "Business Data Analysis Service - Salar Cafe",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/business-data-analysis-service/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/business-line-of-credit-calculator/",
+      "status": 200,
+      "elapsed_ms": 1100,
+      "bytes_read": 93877,
+      "issues": [],
+      "title": "Business Line of Credit Monthly Payment Calculator",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/business-line-of-credit-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/bust-waist-hip-calculator/",
+      "status": 200,
+      "elapsed_ms": 3500,
+      "bytes_read": 89898,
+      "issues": [],
+      "title": "Bust-Waist-Hip Calculator with Body Measurement Visual",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/bust-waist-hip-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/cabinet-box-calculator/",
+      "status": 200,
+      "elapsed_ms": 1274,
+      "bytes_read": 96698,
+      "issues": [],
+      "title": "Cabinet Box Calculator: Formula, Units & Steps",
+      "h1_count": 1,
+      "canonical": "https://onlineinternetcafe.com/cabinet-box-calculator/",
+      "description_present": true,
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://onlineinternetcafe.com/cabinet-door-calculator/",
+      "status": 504,
+      "elapsed_ms": 2649,
+      "bytes_read": 0,
+      "issues": [
+        "http_504"
+      ]
+    },
+    {
+      "url": "https://onlineinternetcafe.com/caesar-cipher-brute-force-solver/",
+      "status": 504,
+      "elapsed_ms": 945,
+      "bytes_read": 0,
+      "issues": [
+        "http_504"
+      ]
+    },
+    {
+      "url": "https://onlineinternetcafe.com/caesar-cipher-calculator/",
+      "status": 504,
+      "elapsed_ms": 963,
+      "bytes_read": 0,
+      "issues": [
+        "http_504"
+      ]
+    },
+    {
+      "url": "https://onlineinternetcafe.com/caesar-decipher-calculator/",
+      "status": 504,
+      "elapsed_ms": 314,
+      "bytes_read": 0,
+      "issues": [
+        "http_504"
+      ]
+    },
+    {
+      "url": "https://onlineinternetcafe.com/cagr-annualized-return-calculator/",
+      "status": 504,
+      "elapsed_ms": 317,
+      "bytes_read": 0,
+      "issues": [
+        "http_504"
+      ]
+    },
+    {
+      "url": "https://onlineinternetcafe.com/cake-pan-conversion-calculator/",
+      "status": 504,
+      "elapsed_ms": 333,
+      "bytes_read": 0,
+      "issues": [
+        "http_504"
+      ]
     }
   ]
 }
