@@ -1,19 +1,19 @@
-# Salar Cafe daily health report — 2026-12-17
+# Salar Cafe daily health report — 2026-12-18
 
-- Catalog URLs: **3165** (snapshot 2026-12-17T08:31:43+00:00)
-- Checked today: **125** (rotating batch 10/27)
+- Catalog URLs: **3165** (snapshot 2026-12-18T08:24:18+00:00)
+- Checked today: **125** (rotating batch 11/27)
 - HTTP 200: **125**; other/no response: **0**
-- Pages with one or more flags: **0**
+- Pages with one or more flags: **1**
 - WordPress public pages/posts: **2525 / 529**
 - GA4: **not_configured**
 
 ## Issue counts
 
-No issues detected in sampled pages.
+- multiple_h1: 1
 
 ## Flagged pages (first 40)
 
-No flagged pages in this batch.
+- HTTP 200 | https://onlineinternetcafe.com/electronics-formulas/ | multiple_h1
 
 ## Coverage and interpretation
 
