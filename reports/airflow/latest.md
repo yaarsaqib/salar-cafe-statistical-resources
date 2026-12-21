@@ -1,22 +1,19 @@
-# Salar Cafe daily health report — 2026-12-19
+# Salar Cafe daily health report — 2026-12-21
 
-- Catalog URLs: **3165** (snapshot 2026-12-19T07:59:50+00:00)
-- Checked today: **125** (rotating batch 12/27)
-- HTTP 200: **123**; other/no response: **2**
-- Pages with one or more flags: **3**
+- Catalog URLs: **3165** (snapshot 2026-12-21T09:02:37+00:00)
+- Checked today: **125** (rotating batch 14/27)
+- HTTP 200: **125**; other/no response: **0**
+- Pages with one or more flags: **0**
 - WordPress public pages/posts: **2525 / 529**
 - GA4: **not_configured**
 
 ## Issue counts
 
-- request_failure: 2
-- missing_h1: 1
+No issues detected in sampled pages.
 
 ## Flagged pages (first 40)
 
-- HTTP 200 | https://onlineinternetcafe.com/friedman-test/ | missing_h1
-- HTTP unknown | https://onlineinternetcafe.com/fuel-cost-calculator/ | request_failure
-- HTTP unknown | https://onlineinternetcafe.com/furnace-size-calculator/ | request_failure
+No flagged pages in this batch.
 
 ## Coverage and interpretation
 
