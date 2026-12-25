@@ -1,19 +1,19 @@
-# Salar Cafe daily health report — 2026-12-24
+# Salar Cafe daily health report — 2026-12-25
 
-- Catalog URLs: **3165** (snapshot 2026-12-24T08:57:00+00:00)
-- Checked today: **125** (rotating batch 17/27)
+- Catalog URLs: **3165** (snapshot 2026-12-25T09:06:55+00:00)
+- Checked today: **125** (rotating batch 18/27)
 - HTTP 200: **125**; other/no response: **0**
-- Pages with one or more flags: **1**
+- Pages with one or more flags: **0**
 - WordPress public pages/posts: **2525 / 529**
 - GA4: **not_configured**
 
 ## Issue counts
 
-- canonical_mismatch: 1
+No issues detected in sampled pages.
 
 ## Flagged pages (first 40)
 
-- HTTP 200 | https://onlineinternetcafe.com/ppm-solution-calculator/ | canonical_mismatch
+No flagged pages in this batch.
 
 ## Coverage and interpretation
 
